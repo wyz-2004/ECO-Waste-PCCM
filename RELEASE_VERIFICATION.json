@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "scope": "Final Consensus source-only publication verification; not a full benchmark rerun.",
+  "python": "3.12.16",
+  "core_dependency_versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "openpyxl": "3.1.5",
+    "threadpoolctl": "3.7.0"
+  },
+  "scientific_source_files": 40,
+  "scientific_source_bytes_unchanged": true,
+  "compiled_python_files": 42,
+  "ast_local_import_closure": "passed",
+  "entrypoint_import_checks": [
+    {
+      "entrypoint": "city_runner.py",
+      "exit_code": 0,
+      "fit_count": 0
+    },
+    {
+      "entrypoint": "audit_runner.py",
+      "exit_code": 0,
+      "fit_count": 0
+    },
+    {
+      "entrypoint": "external_runner.py",
+      "exit_code": 0,
+      "fit_count": 0
+    },
+    {
+      "entrypoint": "run.py --help",
+      "exit_code": 0,
+      "fit_count": 0
+    },
+    {
+      "entrypoint": "run.py --input --preflight",
+      "exit_code": 0,
+      "fit_count": 0
+    }
+  ],
+  "root_entrypoint_routes_to_final_consensus": true,
+  "preexisting_repository_city_workbook": {
+    "checked_commit": "51fdb706072ec72114d1143aa57e78cfd540712a",
+    "git_blob_sha": "9b59d64e7f8726b1495f17f7605977dc6d32f505",
+    "bytes": 1170573,
+    "local_sha256": "e714edabb34808985539a368b30638216326a08ae211898a63f16614374e6fc9",
+    "byte_identical_to_paper_input": true,
+    "binary_updated": false,
+    "third_party_terms_unchanged": true
+  },
+  "smoke": {
+    "rows": 32,
+    "fields": 231,
+    "test_cells": 188,
+    "elapsed_seconds": 5.699357400008012,
+    "smoke_only": true,
+    "formal_result": false,
+    "fixed_observation_max_change": 0.0
+  },
+  "full_dataset_single_mask": {
+    "rows": 262,
+    "fields": 231,
+    "seed": 11,
+    "model_seed": 28,
+    "test_cells": 3772,
+    "elapsed_seconds": 18.914211000010255,
+    "fixed_observation_max_change": 0.0,
+    "continuous_nmae": 0.7044049161100071,
+    "continuous_nrmse": 1.3743928973778567,
+    "archived_single_seed_agreement": {
+      "raw_prediction_bitwise_equal": true,
+      "delivered_source_unit_workbook_exactly_equal_after_readback": true,
+      "normalized_prediction_within_roundtrip_tolerance_5e_16": true,
+      "uncertainty_bitwise_equal": true
+    },
+    "normalized_before_vs_after_csv_roundtrip_max_difference": 4.440892098500626e-16,
+    "archived_record_sha256": "e187709a9bac624b877226b76652c0475f3a0ffdbfe95cd0a9446792441288ef",
+    "manuscript_multi_mask_mean_reproduced": false
+  },
+  "raw_data_uploaded": false,
+  "generated_predictions_uploaded": false,
+  "license": "MIT; user-authorized project code only; third-party terms unchanged"
+}

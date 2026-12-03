@@ -1,70 +1,52 @@
-# ECO-Waste-PCCM: final Consensus implementation
+# ECO-Waste-PCCM — final manuscript sources
 
-This repository provides the final **Ours / Consensus** operator used in the manuscript: separately fit reconstruction and shallow-forest branches, correct each branch with fixed observations, average continuous predictions with weights 1/2 and 1/2, and apply the final accounting correction. Encoded columns retain the reconstruction branch before final bounds. `code/consensus_suite_20261202/suite_core.py` is the algorithm entry point; its scientific dependencies are included unchanged.
+The final model, **semantic_joint_router**, combines training-held-out expert banks, learned field routing and a conditional encoded branch, followed by retained-category and native source-preserving delivery. Each point fit uses one full bank and two training-only meta banks.
 
-Both **`run.py`** and **`run_consensus.py`** launch this same final manuscript algorithm. `run.py` is a compatibility shim that calls `run_consensus.main`; it no longer selects the earlier model. The earlier `src/ecowaste_pccm/` toolkit remains as historical source.
+Source units follow the frozen Excel-format/Codebook metadata map. Values enter fit-only preprocessing in canonical coordinates and return to source units during evaluator-owned export. Source unit factors and hidden responses are not predictor inputs.
 
-## Install and execute
+## Method and verified results
 
-Python 3.12 was used for the archived experiments. The dependency versions below were checked in the local release verification environment. Keep the environment, temporary files and outputs on the drive where this repository is located.
+![Final workflow](assets/figures/workflow.png)
+
+The released model uses the final production configuration recorded in [final_model.json](config/final_model.json). Source integrity and the completed numerical evidence are bound by [RELEASE_VERIFICATION.json](RELEASE_VERIFICATION.json).
+
+Across the two primary ten-mask protocols, Ours has lower means in **seven of eight** metric/protocol comparisons against the strongest admitted controls. Across six canonical cross-mechanism settings, its combined all-entry NMAE/NRMSE mean rank is **1.33** over twelve setting/metric rankings. At a review budget of sixty cells, the formal queue captures **34.8** initially high-error cells on average versus **9.8** for random review.
+
+The [publication results](results/publication/) retain all per-seed and aggregate comparisons. See [primary controls](results/publication/primary_control_comparisons.json), [cross-mechanism rank scope](results/publication/cross_ours_summary.json), [formal review](results/publication/audit_summary.csv) and the [numerical manifest](results/publication/publication_numbers_manifest.json). Sample SD, matched seed groups and ranking definitions are recorded with the results. Workflow graphics are provided in [PNG](assets/figures/workflow.png) and [PDF](assets/figures/workflow.pdf); this repository overlay does not include the manuscript text or manuscript PDF.
+
+## Production API
+
+The implementation is `code/model_revision_20261203_round2/model.py::predict`, with `candidate='semantic_joint_router'`. `config/final_model.json` records the exact API configuration and unit identity.
+
+The City pipeline uses `projection=None` and three callbacks: `canonical_split`, `canonical_sanitize` and `view_signature`. The first two must come from one shared instance of `code/model_revision_20261203_units/protocol.py`; the signature function comes from `code/model_revision_20261203/protocol_guard.py`. The predictor receives a strictly sanitized Bundle. The source-unit view remains with the evaluator.
+
+## Environment and preflight
+
+Install `requirements.txt` in an E-drive Python environment. `environment.json` records the author environment; optional external-domain and figure dependencies are listed separately.
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-$env:TMP = "$PWD\tmp"
-$env:TEMP = $env:TMP
+Set-Location E:\path\to\this\repository
+$env:PYTHONDONTWRITEBYTECODE='1'
+$env:TMP="$PWD\tmp"
+$env:TEMP=$env:TMP
 New-Item -ItemType Directory -Force $env:TMP | Out-Null
-python -m pip install --no-cache-dir -r requirements.txt
-python run_consensus.py --input "X:\datasets\What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx" --preflight
+python -B prepare_metadata.py
+python -B run_final.py --preflight
+python -B run_final.py --show-entrypoint
 ```
 
-Acquire the original city workbook through its publisher under the applicable data terms; see `data/README.md`. An existing local copy can be passed using `--input` and is not copied into the repository.
+`prepare_metadata.py` restores the five frozen unit metadata files from the checked archive without changing their bytes.
 
-The repository's pre-existing city workbook matches the archived paper input byte-for-byte: Git blob SHA-1 `9b59d64e7f8726b1495f17f7605977dc6d32f505`, 1,170,573 bytes. Its SHA-256 is recorded in `data/README.md`. This update does not add or relicense that workbook; the publisher's data terms continue to apply.
+Preflight verifies source integrity, the canonical metadata document, dependencies and selected-model/callback imports. It does not run completion or reproduce experiment tables. `run.py` provides the same preflight interface.
 
-```powershell
-# Smoke execution: first 32 rows, frozen 231-column schema, final operator.
-python run_consensus.py --input "X:\datasets\What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx" --task single-mask --seed 11 --max-rows 32
+## Formal experiment sources
 
-# Fresh individual-cell mask over the complete city workbook.
-python run_consensus.py --input "X:\datasets\What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx" --task single-mask --seed 11
+`research_archive/` preserves the formal point, review and serialization sources without edits. Complete experimental reproduction requires the full author-side frozen archive: publisher inputs, masks, pinned authorities, dependency records and the relevant fitted records. Requirements are described in `research_archive/REQUIREMENTS.md`. This compact source package does not provide a validated standalone full-experiment runner.
 
-# Complete naturally missing entries while retaining all supplied observations.
-python run_consensus.py --input "X:\datasets\What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx" --task complete --seed 11
-```
+The formal review sources retain the four-cue acquisition policy, budgets of 0/20/40/60 cells, five-seed roles, reveal/refit steps and remaining-pool/reference accounting.
 
-The wrapper uses one CPU thread and writes under `outputs/consensus_entry/`; `--output` must stay inside the repository. Temporary files also stay inside the repository. The program saves source-unit CSV output, read-back metrics and accounting checks, preprocessing, predictions, a branch trace and a source-hash run summary. Fixed source values are checked after CSV read-back. `complete` has no artificial holdout accuracy score because naturally missing values have no supplied ground truth.
+## Integrity and licensing
 
-`--max-rows` explicitly marks the run as smoke-only. A single fresh mask does not reproduce the manuscript's aggregate means. `config/consensus.json` records the wrapper seed/mask settings and documents the fixed operator; the unchanged scientific source files define the estimator settings.
+`SOURCE_MANIFEST.json` records each unchanged source and its original path. `RELEASE_MANIFEST.json` binds this source package. `metadata/units/canonical_codec_document.json` matches the formal unit identity.
 
-## Reproduction scope
-
-| Task | Included executable source | Additional inputs | Scope |
-|---|---|---|---|
-| Final Consensus, one city mask or complete workbook | `run_consensus.py`, core and complete local import closure | Original city XLSX; core requirements | Fresh fitting; no archived predictions required |
-| Review/reveal/refit experiment | `code/consensus_suite_20261202/audit_runner.py` and helpers | Original city XLSX; core requirements | Can create new frozen protocol, probe and five-seed review runs; computationally more substantial than the smoke |
-| City component experiment | `city_runner.py` | Original city XLSX plus the indexed prior masks used by the historical protocol | Exact archival protocol depends on external frozen records |
-| Cross-mechanism ranking | `city_runner.py` | Prior masks and independent-comparator records/workbooks, including the separately executed TabImpute results | Exact full comparison depends on external frozen records and upstream method environments |
-| Defra external validation and component test | `external_runner.py`, `code/rerun_20261202/defra.py`, original Defra adapter | Publisher CSVs, sealed construction/schema, prior masks and independent-comparator outputs | Exact archival comparison depends on external data and frozen records |
-| CEADs external validation | `external_ceads_domain.py`, `external_runner.py`, original CEADs adapter | Publisher carbon/energy XLSX, prior masks and independent-comparator outputs; `clarabel` | Exact archival comparison depends on external data and frozen records |
-| Verification and paper figures | Included verification/plot scripts | Their indexed full fitted arrays, source-unit exports, masks and supporting records | The source-only update is not a standalone frozen-result archive |
-
-The original experiment runners preserve their path layout and safety checks. Commands for a new city review run, after placing the city workbook at `data/raw/What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx`, are:
-
-```powershell
-python code/consensus_suite_20261202/audit_runner.py --prepare
-python code/consensus_suite_20261202/audit_runner.py --probe
-python code/consensus_suite_20261202/audit_runner.py --seeds 11 23 37 53 71
-python code/consensus_suite_20261202/audit_runner.py --merge
-python code/consensus_suite_20261202/audit_verify.py
-```
-
-For exact historical comparisons, restore the corresponding data and `outputs/` trees from the authors' full frozen records. The scripts reject changed source hashes and masks instead of silently substituting new controls. The compact manuscript companion contains scripts and summaries; it is **not** a standalone training-data or fitted-record release. Third-party recent-model checkpoints and training environments are not redistributed here.
-
-`requirements-optional.txt` covers the CEADs solver and figure utilities. Archived comparison adapters also contain lazy imports for optional upstream packages (`xgboost`, `lightgbm`, `ngboost`, `catboost`); these are not required by the minimal final-Consensus runner. Recreating those methods requires their recorded environments, rather than adding arbitrary current package versions.
-
-## Verification and licensing
-
-`RELEASE_MANIFEST.json` records SHA-256 for the final-source update; `RELEASE_VERIFICATION.json` records local checks and clearly labels smoke runs. Their scope is this code update, not replacement of the full experimental archive. No raw workbook, checkpoint, fitted array or giant result folder was copied into this source update.
-
-Project code is licensed under the [MIT License](LICENSE). Third-party datasets, libraries and checkpoints retain their own terms. The MIT grant does not relicense third-party data.
+Project code uses the MIT licence. Publisher data and third-party materials retain their own terms; see `data/README.md` and `THIRD_PARTY_NOTICES.md`.

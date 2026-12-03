@@ -1,0 +1,244 @@
+{
+  "status": "original_bytes_preserved",
+  "selected": "semantic_joint_router",
+  "files": [
+    {
+      "path": "code/ecowaste_core.py",
+      "origin": "code/ecowaste_core.py",
+      "sha256": "a17d67bc32769c954083633ed60563b17b98400d6b91efa815aaf541c73d21c7",
+      "bytes": 77578,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/run_experiment.py",
+      "origin": "code/run_experiment.py",
+      "sha256": "60f25babda695f01c9bdecc47ecc2e009e3bc566eae0ede2186f5012b3edd866",
+      "bytes": 86983,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/run_topvenue_method_comparison.py",
+      "origin": "code/run_topvenue_method_comparison.py",
+      "sha256": "9d9414a2abe205fda8a963c89abad5cb0c74a268bf394fee03ae11736bdf2357",
+      "bytes": 33496,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/supplemental_20261030/common.py",
+      "origin": "code/supplemental_20261030/common.py",
+      "sha256": "46f30a9db999ef281ed6e7d63a811d8cbd2a6dadde4b3447a815bf093ec06466",
+      "bytes": 20586,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/supplemental_20261030/models.py",
+      "origin": "code/supplemental_20261030/models.py",
+      "sha256": "c3bac627e4172017ee8513d0a5be8a3c1b61740b41ea5a12c40a30b2611bf644",
+      "bytes": 13424,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/supplemental_20261030/fields.py",
+      "origin": "code/supplemental_20261030/fields.py",
+      "sha256": "3364e5d009ddffb8f431dfebbf3eac6faa520db759df94cb4c0d31db1b0aeb76",
+      "bytes": 10371,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/consensus_suite_20261202/suite_core.py",
+      "origin": "code/consensus_suite_20261202/suite_core.py",
+      "sha256": "163531d27e3cf1e1991cb1586c25c41a2f8a99439cd6a4c434ecf59d0a451b50",
+      "bytes": 8946,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/consensus_suite_20261202/ablation_controls.py",
+      "origin": "code/consensus_suite_20261202/ablation_controls.py",
+      "sha256": "4e29ec4c2077cdbf34dd498f084d1621b217a002e0f74ccf7768d733d5fdce74",
+      "bytes": 7543,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203/protocol_guard.py",
+      "origin": "code/model_revision_20261203/protocol_guard.py",
+      "sha256": "7f85abaaa4399716276eb1507e5a4da4145f10973fc24ba888e8db6f30a2cfc4",
+      "bytes": 14841,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203/masked_knn.py",
+      "origin": "code/model_revision_20261203/masked_knn.py",
+      "sha256": "39b81bf71e81cffe7167594c7d5b8fba0585ae5a7616b4bbc2d6a7b4443947a5",
+      "bytes": 2845,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_round2/model.py",
+      "origin": "code/model_revision_20261203_round2/model.py",
+      "sha256": "370a9baf4b6ac22c2b423c3c2a6b66442a860dddf9d45678b8265b649fe18893",
+      "bytes": 24810,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_round2/validation.py",
+      "origin": "code/model_revision_20261203_round2/validation.py",
+      "sha256": "53f36e3916c2fc9686ef77632eb9a6846b84bfbe7ef4ad8781bdffaa24fe552f",
+      "bytes": 7553,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_round2/encoded_projection.py",
+      "origin": "code/model_revision_20261203_round2/encoded_projection.py",
+      "sha256": "d16c4e34d1a1dcd625871573753a3f3be9300fb912c6d866b41bd5a31a9101f7",
+      "bytes": 5352,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_round2/expert_bank.py",
+      "origin": "code/model_revision_20261203_round2/expert_bank.py",
+      "sha256": "10b406e6924671446f4c661cc0c22c49e383eacd90c918f0c0d290c5bd76eb6d",
+      "bytes": 18838,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_round2/encoded_classifier.py",
+      "origin": "code/model_revision_20261203_round2/encoded_classifier.py",
+      "sha256": "2ad176d3da86268729163a8ced0b86af8a932703554a4a346c925ad13e65fabe",
+      "bytes": 13302,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_improvement_20261202/tree_experts.py",
+      "origin": "code/model_improvement_20261202/tree_experts.py",
+      "sha256": "b0e9ebf67c8996ba9dd2b3d038bb05e8eb5df5b59418b290d9837a6ce9e4e9f1",
+      "bytes": 17838,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_units/codec.py",
+      "origin": "code/model_revision_20261203_units/codec.py",
+      "sha256": "15785c9e92e96b1115dcacf5713e3c9976bbe5da7a277c8927dfc857d8371ef9",
+      "bytes": 12858,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "code/model_revision_20261203_units/protocol.py",
+      "origin": "code/model_revision_20261203_units/protocol.py",
+      "sha256": "69eb75e73d72fa8d54be891a567a6e1629c6650f6df2389bcd8e80c8f37df668",
+      "bytes": 9170,
+      "role": "selected_point_and_canonical_runtime",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "research_archive/code/model_revision_20261203_units/audit_runner.py",
+      "origin": "code/model_revision_20261203_units/audit_runner.py",
+      "sha256": "85ed8d1e29c26dccf25f9ac0260898f93855b104b154d99ea5a33a7439bac8fd",
+      "bytes": 15645,
+      "role": "byte_identical_formal_review_archive_requires_full_author_archive",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "research_archive/code/model_revision_20261203_units/formal_runner.py",
+      "origin": "code/model_revision_20261203_units/formal_runner.py",
+      "sha256": "46024ab0d0e4e0fe22753175fb6862d40fa867d71371989daf2263f227ec78b4",
+      "bytes": 38622,
+      "role": "byte_identical_formal_review_archive_requires_full_author_archive",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "research_archive/code/model_revision_20261203_units/serialization_adapter.py",
+      "origin": "code/model_revision_20261203_units/serialization_adapter.py",
+      "sha256": "5b225e6185c9f900ca1e53a61bb485f22d165480f3e36a6f2687de52293f5b20",
+      "bytes": 10603,
+      "role": "byte_identical_formal_review_archive_requires_full_author_archive",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "research_archive/code/consensus_suite_20261202/audit_runner.py",
+      "origin": "code/consensus_suite_20261202/audit_runner.py",
+      "sha256": "49036073c2aff4826f7aef1aa2c0856d4b08fb72ae8f1b97270b44a721a5a1ef",
+      "bytes": 22023,
+      "role": "byte_identical_formal_review_archive_requires_full_author_archive",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "research_archive/code/supplemental_20261030/audit.py",
+      "origin": "code/supplemental_20261030/audit.py",
+      "sha256": "bd4ae42db88f0498c6d776b005198e1239c4e95c809347e20a66fe49787eb0fd",
+      "bytes": 34732,
+      "role": "byte_identical_formal_review_archive_requires_full_author_archive",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "research_archive/code/model_improvement_20261202/nrmse_v5/newconsensus.py",
+      "origin": "code/model_improvement_20261202/nrmse_v5/newconsensus.py",
+      "sha256": "8d47734e7fd97295cb2fbca587708d0ed984734bce48c9ae7eba1750393af6d6",
+      "bytes": 3681,
+      "role": "byte_identical_formal_review_archive_requires_full_author_archive",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "metadata/units/unit_metadata_manifest.json",
+      "origin": "outputs/unit_provenance_20261203/percent_inventory/unit_metadata_manifest.json",
+      "sha256": "e30438e809d797d355409303c070dc6d2b6d17d3508a18a7b9e92ed804e00a4c",
+      "bytes": 136414,
+      "role": "static_unit_metadata_not_training_results",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "metadata/units/percent_cells.csv",
+      "origin": "outputs/unit_provenance_20261203/percent_inventory/percent_cells.csv",
+      "sha256": "d35199245191d18cf6343fc5daaa4c358452e788faf56b104147eeb0dce5e1ed",
+      "bytes": 2505451,
+      "role": "static_unit_metadata_not_training_results",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "metadata/units/factor_table.csv",
+      "origin": "outputs/unit_provenance_20261203/percent_inventory/factor_table.csv",
+      "sha256": "26f82fa157311f6a6d1fc3c4e04a2a1d928ae211c90047636bfecc1b9512afac",
+      "bytes": 7458472,
+      "role": "static_unit_metadata_not_training_results",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "metadata/units/inventory_verification.json",
+      "origin": "outputs/unit_provenance_20261203/percent_inventory/inventory_verification.json",
+      "sha256": "886cbd91b76c4618b243707ef36ea903e991c8de95d8f0e561f78c8afb9f4f92",
+      "bytes": 1436979,
+      "role": "static_unit_metadata_not_training_results",
+      "original_bytes_preserved": true
+    },
+    {
+      "path": "LICENSE",
+      "origin": "els-cas-templates/editorial/precision_revision_20261203/repository_update/payload/LICENSE",
+      "sha256": "4b6ec7349852d82069a46ce86a30134be2e30345b90d4f3a7436a252816adee6",
+      "bytes": 1105,
+      "role": "previously_authorized_MIT_project_license",
+      "original_bytes_preserved": true
+    }
+  ],
+  "core_source_files": 18,
+  "archive_files": 6,
+  "new_scientific_parameters": false,
+  "omitted_development_drivers_and_results": true,
+  "real_model_fits_during_packaging": 0,
+  "planning_source_sha256": "bdef586a508fadb10f7a165d05f3461b0db5f1be22f988ca500970c87b329546"
+}

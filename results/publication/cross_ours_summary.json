@@ -1,0 +1,31 @@
+{
+  "method": "Ours",
+  "selected_internal_model": "semantic_joint_router",
+  "scope": "Six separately registered canonical-unit/canonical-mask settings, five matched seeds each; partial row-targeted OOS, not completely unseen cities.",
+  "metrics": {
+    "method": "Ours",
+    "combined_all_two_metric_12_setting_rank": 1.3333333333333333,
+    "all_nmae_mean_of_six_setting_means": 0.7321835027084435,
+    "all_nmae_mean_setting_rank": 1.3333333333333333,
+    "all_nmae_strict_setting_wins": 4,
+    "all_nmae_equal_or_better_setting_wins": 4,
+    "all_nrmse_mean_of_six_setting_means": 4.434086892794008,
+    "all_nrmse_mean_setting_rank": 1.3333333333333333,
+    "all_nrmse_strict_setting_wins": 4,
+    "all_nrmse_equal_or_better_setting_wins": 4,
+    "continuous_nmae_mean_of_six_setting_means": 1.257242069733276,
+    "continuous_nmae_mean_setting_rank": 1.3333333333333333,
+    "continuous_nmae_strict_setting_wins": 5,
+    "continuous_nmae_equal_or_better_setting_wins": 5,
+    "continuous_nrmse_mean_of_six_setting_means": 6.960971888213536,
+    "continuous_nrmse_mean_setting_rank": 2.1666666666666665,
+    "continuous_nrmse_strict_setting_wins": 2,
+    "continuous_nrmse_equal_or_better_setting_wins": 2
+  },
+  "error_averaging": "Equal mean of six setting-level five-seed metric means. Per-setting sample SD is retained in cross_aggregate.csv.",
+  "combined_rank_averaging": "Equal mean of twelve exact-average-tie ranks: six setting-level all-entry NMAE means and six setting-level all-entry NRMSE means. Continuous-field metric ranks are separate.",
+  "rank_definition": "Rank each setting-mean error across all ten methods; exact ties use average ranks. Strict wins and exact equal-or-better counts are separate.",
+  "old_cross_results_used": false,
+  "audit_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/independent_numeric_audit/audit.json",
+  "audit_sha256": "ea3596747dbb2df02ef991eea0b306e756fadfdf8b426e80238f1a6e84f80503"
+}

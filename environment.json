@@ -1,0 +1,18 @@
+{
+  "reference_environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "clarabel": "0.11.1",
+      "threadpoolctl": "3.7.0"
+    }
+  },
+  "additional_IO_packages": {
+    "openpyxl": "3.1.5"
+  },
+  "scope": "Recorded author environment, not a newly installed or fully cross-platform-tested environment.",
+  "controllable_outputs_and_caches": "Repository-local E drive directories; Python bytecode disabled."
+}

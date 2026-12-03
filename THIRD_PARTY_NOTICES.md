@@ -1,0 +1,5 @@
+# Third-party materials
+
+MIT covers project-authored code under LICENSE. Third-party libraries retain their own licences. The World Bank workbook and source-derived metadata retain the publisher's applicable terms; no grant over third-party data is made here.
+
+No TabImpute checkpoint, DiffPuter model, external data workbook, fitted expert bank, environment binary or upstream neural implementation is redistributed in this update. Original comparison environments and acquisition instructions remain necessary for the full archived comparison.

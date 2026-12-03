@@ -1,0 +1,41 @@
+method,metric,rank
+GAIN-style,all_nmae,9.6666666666666661
+MIWAE-style,all_nmae,6.333333333333333
+VIME-style,all_nmae,8.1666666666666661
+XGBoost-adapter,all_nmae,4.333333333333333
+LightGBM-adapter,all_nmae,4.166666666666667
+NGBoost-adapter,all_nmae,4.5
+DeepForest-style,all_nmae,2
+SAITS-style,all_nmae,5.833333333333333
+TabImpute (2025),all_nmae,8.6666666666666661
+Ours,all_nmae,1.3333333333333333
+GAIN-style,all_nrmse,6.333333333333333
+MIWAE-style,all_nrmse,4.666666666666667
+VIME-style,all_nrmse,5
+XGBoost-adapter,all_nrmse,8.1666666666666661
+LightGBM-adapter,all_nrmse,7.333333333333333
+NGBoost-adapter,all_nrmse,7.666666666666667
+DeepForest-style,all_nrmse,6.5
+SAITS-style,all_nrmse,4.833333333333333
+TabImpute (2025),all_nrmse,3.1666666666666665
+Ours,all_nrmse,1.3333333333333333
+GAIN-style,continuous_nmae,7.833333333333333
+MIWAE-style,continuous_nmae,3.6666666666666665
+VIME-style,continuous_nmae,5.666666666666667
+XGBoost-adapter,continuous_nmae,7.5
+LightGBM-adapter,continuous_nmae,7
+NGBoost-adapter,continuous_nmae,7.5
+DeepForest-style,continuous_nmae,5.333333333333333
+SAITS-style,continuous_nmae,3.6666666666666665
+TabImpute (2025),continuous_nmae,5.5
+Ours,continuous_nmae,1.3333333333333333
+GAIN-style,continuous_nrmse,6.333333333333333
+MIWAE-style,continuous_nrmse,4.833333333333333
+VIME-style,continuous_nrmse,6.666666666666667
+XGBoost-adapter,continuous_nrmse,7.5
+LightGBM-adapter,continuous_nrmse,7
+NGBoost-adapter,continuous_nrmse,6.833333333333333
+DeepForest-style,continuous_nrmse,5.666666666666667
+SAITS-style,continuous_nrmse,4.333333333333333
+TabImpute (2025),continuous_nrmse,3.6666666666666665
+Ours,continuous_nrmse,2.1666666666666665

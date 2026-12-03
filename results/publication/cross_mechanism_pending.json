@@ -1,0 +1,9 @@
+{
+  "status": "complete_independently_audited",
+  "rows": 300,
+  "settings": 6,
+  "methods": 10,
+  "audit_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/independent_numeric_audit/audit.json",
+  "audit_sha256": "ea3596747dbb2df02ef991eea0b306e756fadfdf8b426e80238f1a6e84f80503",
+  "old_cross_or_noncanonical_rows_used": false
+}

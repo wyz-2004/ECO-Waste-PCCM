@@ -1,0 +1,1201 @@
+protocol,seed,method,metric,rank
+MNAR_IS,11,GAIN-style,all_nmae,9
+MNAR_IS,11,MIWAE-style,all_nmae,2
+MNAR_IS,11,VIME-style,all_nmae,8
+MNAR_IS,11,XGBoost-adapter,all_nmae,6
+MNAR_IS,11,LightGBM-adapter,all_nmae,4
+MNAR_IS,11,NGBoost-adapter,all_nmae,5
+MNAR_IS,11,DeepForest-style,all_nmae,3
+MNAR_IS,11,SAITS-style,all_nmae,7
+MNAR_IS,11,TabImpute (2025),all_nmae,10
+MNAR_IS,11,Ours,all_nmae,1
+MNAR_IS,11,GAIN-style,all_nrmse,2
+MNAR_IS,11,MIWAE-style,all_nrmse,3
+MNAR_IS,11,VIME-style,all_nrmse,4
+MNAR_IS,11,XGBoost-adapter,all_nrmse,10
+MNAR_IS,11,LightGBM-adapter,all_nrmse,7
+MNAR_IS,11,NGBoost-adapter,all_nrmse,9
+MNAR_IS,11,DeepForest-style,all_nrmse,8
+MNAR_IS,11,SAITS-style,all_nrmse,5
+MNAR_IS,11,TabImpute (2025),all_nrmse,6
+MNAR_IS,11,Ours,all_nrmse,1
+MNAR_IS,11,GAIN-style,continuous_nmae,5
+MNAR_IS,11,MIWAE-style,continuous_nmae,2
+MNAR_IS,11,VIME-style,continuous_nmae,4
+MNAR_IS,11,XGBoost-adapter,continuous_nmae,9
+MNAR_IS,11,LightGBM-adapter,continuous_nmae,8
+MNAR_IS,11,NGBoost-adapter,continuous_nmae,6
+MNAR_IS,11,DeepForest-style,continuous_nmae,7
+MNAR_IS,11,SAITS-style,continuous_nmae,3
+MNAR_IS,11,TabImpute (2025),continuous_nmae,10
+MNAR_IS,11,Ours,continuous_nmae,1
+MNAR_IS,11,GAIN-style,continuous_nrmse,1
+MNAR_IS,11,MIWAE-style,continuous_nrmse,2
+MNAR_IS,11,VIME-style,continuous_nrmse,4
+MNAR_IS,11,XGBoost-adapter,continuous_nrmse,9
+MNAR_IS,11,LightGBM-adapter,continuous_nrmse,6
+MNAR_IS,11,NGBoost-adapter,continuous_nrmse,8
+MNAR_IS,11,DeepForest-style,continuous_nrmse,7
+MNAR_IS,11,SAITS-style,continuous_nrmse,5
+MNAR_IS,11,TabImpute (2025),continuous_nrmse,10
+MNAR_IS,11,Ours,continuous_nrmse,3
+MNAR_IS,23,GAIN-style,all_nmae,9
+MNAR_IS,23,MIWAE-style,all_nmae,2
+MNAR_IS,23,VIME-style,all_nmae,6
+MNAR_IS,23,XGBoost-adapter,all_nmae,7
+MNAR_IS,23,LightGBM-adapter,all_nmae,5
+MNAR_IS,23,NGBoost-adapter,all_nmae,4
+MNAR_IS,23,DeepForest-style,all_nmae,3
+MNAR_IS,23,SAITS-style,all_nmae,8
+MNAR_IS,23,TabImpute (2025),all_nmae,10
+MNAR_IS,23,Ours,all_nmae,1
+MNAR_IS,23,GAIN-style,all_nrmse,2
+MNAR_IS,23,MIWAE-style,all_nrmse,4
+MNAR_IS,23,VIME-style,all_nrmse,3
+MNAR_IS,23,XGBoost-adapter,all_nrmse,9
+MNAR_IS,23,LightGBM-adapter,all_nrmse,8
+MNAR_IS,23,NGBoost-adapter,all_nrmse,6
+MNAR_IS,23,DeepForest-style,all_nrmse,7
+MNAR_IS,23,SAITS-style,all_nrmse,5
+MNAR_IS,23,TabImpute (2025),all_nrmse,10
+MNAR_IS,23,Ours,all_nrmse,1
+MNAR_IS,23,GAIN-style,continuous_nmae,5
+MNAR_IS,23,MIWAE-style,continuous_nmae,2
+MNAR_IS,23,VIME-style,continuous_nmae,3
+MNAR_IS,23,XGBoost-adapter,continuous_nmae,8
+MNAR_IS,23,LightGBM-adapter,continuous_nmae,6
+MNAR_IS,23,NGBoost-adapter,continuous_nmae,7
+MNAR_IS,23,DeepForest-style,continuous_nmae,9
+MNAR_IS,23,SAITS-style,continuous_nmae,4
+MNAR_IS,23,TabImpute (2025),continuous_nmae,10
+MNAR_IS,23,Ours,continuous_nmae,1
+MNAR_IS,23,GAIN-style,continuous_nrmse,2
+MNAR_IS,23,MIWAE-style,continuous_nrmse,8
+MNAR_IS,23,VIME-style,continuous_nrmse,1
+MNAR_IS,23,XGBoost-adapter,continuous_nrmse,9
+MNAR_IS,23,LightGBM-adapter,continuous_nrmse,6
+MNAR_IS,23,NGBoost-adapter,continuous_nrmse,5
+MNAR_IS,23,DeepForest-style,continuous_nrmse,7
+MNAR_IS,23,SAITS-style,continuous_nrmse,3
+MNAR_IS,23,TabImpute (2025),continuous_nrmse,10
+MNAR_IS,23,Ours,continuous_nrmse,4
+MNAR_IS,37,GAIN-style,all_nmae,9
+MNAR_IS,37,MIWAE-style,all_nmae,2
+MNAR_IS,37,VIME-style,all_nmae,8
+MNAR_IS,37,XGBoost-adapter,all_nmae,6
+MNAR_IS,37,LightGBM-adapter,all_nmae,3
+MNAR_IS,37,NGBoost-adapter,all_nmae,4
+MNAR_IS,37,DeepForest-style,all_nmae,5
+MNAR_IS,37,SAITS-style,all_nmae,7
+MNAR_IS,37,TabImpute (2025),all_nmae,10
+MNAR_IS,37,Ours,all_nmae,1
+MNAR_IS,37,GAIN-style,all_nrmse,3
+MNAR_IS,37,MIWAE-style,all_nrmse,2
+MNAR_IS,37,VIME-style,all_nrmse,4
+MNAR_IS,37,XGBoost-adapter,all_nrmse,10
+MNAR_IS,37,LightGBM-adapter,all_nrmse,8
+MNAR_IS,37,NGBoost-adapter,all_nrmse,9
+MNAR_IS,37,DeepForest-style,all_nrmse,7
+MNAR_IS,37,SAITS-style,all_nrmse,5
+MNAR_IS,37,TabImpute (2025),all_nrmse,6
+MNAR_IS,37,Ours,all_nrmse,1
+MNAR_IS,37,GAIN-style,continuous_nmae,5
+MNAR_IS,37,MIWAE-style,continuous_nmae,2
+MNAR_IS,37,VIME-style,continuous_nmae,3
+MNAR_IS,37,XGBoost-adapter,continuous_nmae,9
+MNAR_IS,37,LightGBM-adapter,continuous_nmae,6
+MNAR_IS,37,NGBoost-adapter,continuous_nmae,7
+MNAR_IS,37,DeepForest-style,continuous_nmae,8
+MNAR_IS,37,SAITS-style,continuous_nmae,4
+MNAR_IS,37,TabImpute (2025),continuous_nmae,10
+MNAR_IS,37,Ours,continuous_nmae,1
+MNAR_IS,37,GAIN-style,continuous_nrmse,2
+MNAR_IS,37,MIWAE-style,continuous_nrmse,5
+MNAR_IS,37,VIME-style,continuous_nrmse,7
+MNAR_IS,37,XGBoost-adapter,continuous_nrmse,8
+MNAR_IS,37,LightGBM-adapter,continuous_nrmse,4
+MNAR_IS,37,NGBoost-adapter,continuous_nrmse,6
+MNAR_IS,37,DeepForest-style,continuous_nrmse,3
+MNAR_IS,37,SAITS-style,continuous_nrmse,9
+MNAR_IS,37,TabImpute (2025),continuous_nrmse,10
+MNAR_IS,37,Ours,continuous_nrmse,1
+MNAR_IS,53,GAIN-style,all_nmae,9
+MNAR_IS,53,MIWAE-style,all_nmae,2
+MNAR_IS,53,VIME-style,all_nmae,3
+MNAR_IS,53,XGBoost-adapter,all_nmae,8
+MNAR_IS,53,LightGBM-adapter,all_nmae,5
+MNAR_IS,53,NGBoost-adapter,all_nmae,7
+MNAR_IS,53,DeepForest-style,all_nmae,4
+MNAR_IS,53,SAITS-style,all_nmae,6
+MNAR_IS,53,TabImpute (2025),all_nmae,10
+MNAR_IS,53,Ours,all_nmae,1
+MNAR_IS,53,GAIN-style,all_nrmse,2
+MNAR_IS,53,MIWAE-style,all_nrmse,3
+MNAR_IS,53,VIME-style,all_nrmse,4
+MNAR_IS,53,XGBoost-adapter,all_nrmse,9
+MNAR_IS,53,LightGBM-adapter,all_nrmse,8
+MNAR_IS,53,NGBoost-adapter,all_nrmse,10
+MNAR_IS,53,DeepForest-style,all_nrmse,6
+MNAR_IS,53,SAITS-style,all_nrmse,5
+MNAR_IS,53,TabImpute (2025),all_nrmse,7
+MNAR_IS,53,Ours,all_nrmse,1
+MNAR_IS,53,GAIN-style,continuous_nmae,3
+MNAR_IS,53,MIWAE-style,continuous_nmae,2
+MNAR_IS,53,VIME-style,continuous_nmae,4
+MNAR_IS,53,XGBoost-adapter,continuous_nmae,9
+MNAR_IS,53,LightGBM-adapter,continuous_nmae,7
+MNAR_IS,53,NGBoost-adapter,continuous_nmae,8
+MNAR_IS,53,DeepForest-style,continuous_nmae,6
+MNAR_IS,53,SAITS-style,continuous_nmae,5
+MNAR_IS,53,TabImpute (2025),continuous_nmae,10
+MNAR_IS,53,Ours,continuous_nmae,1
+MNAR_IS,53,GAIN-style,continuous_nrmse,3
+MNAR_IS,53,MIWAE-style,continuous_nrmse,5
+MNAR_IS,53,VIME-style,continuous_nrmse,2
+MNAR_IS,53,XGBoost-adapter,continuous_nrmse,8
+MNAR_IS,53,LightGBM-adapter,continuous_nrmse,7
+MNAR_IS,53,NGBoost-adapter,continuous_nrmse,9
+MNAR_IS,53,DeepForest-style,continuous_nrmse,4
+MNAR_IS,53,SAITS-style,continuous_nrmse,6
+MNAR_IS,53,TabImpute (2025),continuous_nrmse,10
+MNAR_IS,53,Ours,continuous_nrmse,1
+MNAR_IS,71,GAIN-style,all_nmae,9
+MNAR_IS,71,MIWAE-style,all_nmae,2
+MNAR_IS,71,VIME-style,all_nmae,7
+MNAR_IS,71,XGBoost-adapter,all_nmae,6
+MNAR_IS,71,LightGBM-adapter,all_nmae,5
+MNAR_IS,71,NGBoost-adapter,all_nmae,4
+MNAR_IS,71,DeepForest-style,all_nmae,3
+MNAR_IS,71,SAITS-style,all_nmae,8
+MNAR_IS,71,TabImpute (2025),all_nmae,10
+MNAR_IS,71,Ours,all_nmae,1
+MNAR_IS,71,GAIN-style,all_nrmse,2
+MNAR_IS,71,MIWAE-style,all_nrmse,3
+MNAR_IS,71,VIME-style,all_nrmse,4
+MNAR_IS,71,XGBoost-adapter,all_nrmse,10
+MNAR_IS,71,LightGBM-adapter,all_nrmse,9
+MNAR_IS,71,NGBoost-adapter,all_nrmse,8
+MNAR_IS,71,DeepForest-style,all_nrmse,7
+MNAR_IS,71,SAITS-style,all_nrmse,5
+MNAR_IS,71,TabImpute (2025),all_nrmse,6
+MNAR_IS,71,Ours,all_nrmse,1
+MNAR_IS,71,GAIN-style,continuous_nmae,3
+MNAR_IS,71,MIWAE-style,continuous_nmae,2
+MNAR_IS,71,VIME-style,continuous_nmae,5
+MNAR_IS,71,XGBoost-adapter,continuous_nmae,9
+MNAR_IS,71,LightGBM-adapter,continuous_nmae,7
+MNAR_IS,71,NGBoost-adapter,continuous_nmae,8
+MNAR_IS,71,DeepForest-style,continuous_nmae,6
+MNAR_IS,71,SAITS-style,continuous_nmae,4
+MNAR_IS,71,TabImpute (2025),continuous_nmae,10
+MNAR_IS,71,Ours,continuous_nmae,1
+MNAR_IS,71,GAIN-style,continuous_nrmse,1
+MNAR_IS,71,MIWAE-style,continuous_nrmse,2
+MNAR_IS,71,VIME-style,continuous_nrmse,3
+MNAR_IS,71,XGBoost-adapter,continuous_nrmse,9
+MNAR_IS,71,LightGBM-adapter,continuous_nrmse,7
+MNAR_IS,71,NGBoost-adapter,continuous_nrmse,6
+MNAR_IS,71,DeepForest-style,continuous_nrmse,4
+MNAR_IS,71,SAITS-style,continuous_nrmse,5
+MNAR_IS,71,TabImpute (2025),continuous_nrmse,10
+MNAR_IS,71,Ours,continuous_nrmse,8
+MNAR_OOS,11,GAIN-style,all_nmae,10
+MNAR_OOS,11,MIWAE-style,all_nmae,7
+MNAR_OOS,11,VIME-style,all_nmae,9
+MNAR_OOS,11,XGBoost-adapter,all_nmae,3
+MNAR_OOS,11,LightGBM-adapter,all_nmae,4
+MNAR_OOS,11,NGBoost-adapter,all_nmae,5
+MNAR_OOS,11,DeepForest-style,all_nmae,6
+MNAR_OOS,11,SAITS-style,all_nmae,2
+MNAR_OOS,11,TabImpute (2025),all_nmae,8
+MNAR_OOS,11,Ours,all_nmae,1
+MNAR_OOS,11,GAIN-style,all_nrmse,4
+MNAR_OOS,11,MIWAE-style,all_nrmse,5
+MNAR_OOS,11,VIME-style,all_nrmse,2
+MNAR_OOS,11,XGBoost-adapter,all_nrmse,7
+MNAR_OOS,11,LightGBM-adapter,all_nrmse,9
+MNAR_OOS,11,NGBoost-adapter,all_nrmse,8
+MNAR_OOS,11,DeepForest-style,all_nrmse,10
+MNAR_OOS,11,SAITS-style,all_nrmse,6
+MNAR_OOS,11,TabImpute (2025),all_nrmse,3
+MNAR_OOS,11,Ours,all_nrmse,1
+MNAR_OOS,11,GAIN-style,continuous_nmae,6
+MNAR_OOS,11,MIWAE-style,continuous_nmae,3
+MNAR_OOS,11,VIME-style,continuous_nmae,4
+MNAR_OOS,11,XGBoost-adapter,continuous_nmae,7
+MNAR_OOS,11,LightGBM-adapter,continuous_nmae,8
+MNAR_OOS,11,NGBoost-adapter,continuous_nmae,9
+MNAR_OOS,11,DeepForest-style,continuous_nmae,10
+MNAR_OOS,11,SAITS-style,continuous_nmae,2
+MNAR_OOS,11,TabImpute (2025),continuous_nmae,5
+MNAR_OOS,11,Ours,continuous_nmae,1
+MNAR_OOS,11,GAIN-style,continuous_nrmse,4
+MNAR_OOS,11,MIWAE-style,continuous_nrmse,5
+MNAR_OOS,11,VIME-style,continuous_nrmse,2
+MNAR_OOS,11,XGBoost-adapter,continuous_nrmse,7
+MNAR_OOS,11,LightGBM-adapter,continuous_nrmse,9
+MNAR_OOS,11,NGBoost-adapter,continuous_nrmse,8
+MNAR_OOS,11,DeepForest-style,continuous_nrmse,10
+MNAR_OOS,11,SAITS-style,continuous_nrmse,6
+MNAR_OOS,11,TabImpute (2025),continuous_nrmse,3
+MNAR_OOS,11,Ours,continuous_nrmse,1
+MNAR_OOS,23,GAIN-style,all_nmae,2
+MNAR_OOS,23,MIWAE-style,all_nmae,9
+MNAR_OOS,23,VIME-style,all_nmae,7
+MNAR_OOS,23,XGBoost-adapter,all_nmae,5
+MNAR_OOS,23,LightGBM-adapter,all_nmae,8
+MNAR_OOS,23,NGBoost-adapter,all_nmae,6
+MNAR_OOS,23,DeepForest-style,all_nmae,4
+MNAR_OOS,23,SAITS-style,all_nmae,3
+MNAR_OOS,23,TabImpute (2025),all_nmae,10
+MNAR_OOS,23,Ours,all_nmae,1
+MNAR_OOS,23,GAIN-style,all_nrmse,1
+MNAR_OOS,23,MIWAE-style,all_nrmse,6
+MNAR_OOS,23,VIME-style,all_nrmse,3
+MNAR_OOS,23,XGBoost-adapter,all_nrmse,9
+MNAR_OOS,23,LightGBM-adapter,all_nrmse,10
+MNAR_OOS,23,NGBoost-adapter,all_nrmse,8
+MNAR_OOS,23,DeepForest-style,all_nrmse,7
+MNAR_OOS,23,SAITS-style,all_nrmse,5
+MNAR_OOS,23,TabImpute (2025),all_nrmse,2
+MNAR_OOS,23,Ours,all_nrmse,4
+MNAR_OOS,23,GAIN-style,continuous_nmae,1
+MNAR_OOS,23,MIWAE-style,continuous_nmae,5
+MNAR_OOS,23,VIME-style,continuous_nmae,3
+MNAR_OOS,23,XGBoost-adapter,continuous_nmae,7
+MNAR_OOS,23,LightGBM-adapter,continuous_nmae,10
+MNAR_OOS,23,NGBoost-adapter,continuous_nmae,8
+MNAR_OOS,23,DeepForest-style,continuous_nmae,6
+MNAR_OOS,23,SAITS-style,continuous_nmae,2
+MNAR_OOS,23,TabImpute (2025),continuous_nmae,9
+MNAR_OOS,23,Ours,continuous_nmae,4
+MNAR_OOS,23,GAIN-style,continuous_nrmse,1
+MNAR_OOS,23,MIWAE-style,continuous_nrmse,6
+MNAR_OOS,23,VIME-style,continuous_nrmse,3
+MNAR_OOS,23,XGBoost-adapter,continuous_nrmse,9
+MNAR_OOS,23,LightGBM-adapter,continuous_nrmse,10
+MNAR_OOS,23,NGBoost-adapter,continuous_nrmse,8
+MNAR_OOS,23,DeepForest-style,continuous_nrmse,7
+MNAR_OOS,23,SAITS-style,continuous_nrmse,5
+MNAR_OOS,23,TabImpute (2025),continuous_nrmse,2
+MNAR_OOS,23,Ours,continuous_nrmse,4
+MNAR_OOS,37,GAIN-style,all_nmae,8
+MNAR_OOS,37,MIWAE-style,all_nmae,10
+MNAR_OOS,37,VIME-style,all_nmae,9
+MNAR_OOS,37,XGBoost-adapter,all_nmae,5
+MNAR_OOS,37,LightGBM-adapter,all_nmae,6
+MNAR_OOS,37,NGBoost-adapter,all_nmae,7
+MNAR_OOS,37,DeepForest-style,all_nmae,4
+MNAR_OOS,37,SAITS-style,all_nmae,2
+MNAR_OOS,37,TabImpute (2025),all_nmae,3
+MNAR_OOS,37,Ours,all_nmae,1
+MNAR_OOS,37,GAIN-style,all_nrmse,10
+MNAR_OOS,37,MIWAE-style,all_nrmse,4
+MNAR_OOS,37,VIME-style,all_nrmse,9
+MNAR_OOS,37,XGBoost-adapter,all_nrmse,6
+MNAR_OOS,37,LightGBM-adapter,all_nrmse,7
+MNAR_OOS,37,NGBoost-adapter,all_nrmse,8
+MNAR_OOS,37,DeepForest-style,all_nrmse,5
+MNAR_OOS,37,SAITS-style,all_nrmse,3
+MNAR_OOS,37,TabImpute (2025),all_nrmse,2
+MNAR_OOS,37,Ours,all_nrmse,1
+MNAR_OOS,37,GAIN-style,continuous_nmae,3
+MNAR_OOS,37,MIWAE-style,continuous_nmae,5
+MNAR_OOS,37,VIME-style,continuous_nmae,6
+MNAR_OOS,37,XGBoost-adapter,continuous_nmae,8
+MNAR_OOS,37,LightGBM-adapter,continuous_nmae,9
+MNAR_OOS,37,NGBoost-adapter,continuous_nmae,10
+MNAR_OOS,37,DeepForest-style,continuous_nmae,7
+MNAR_OOS,37,SAITS-style,continuous_nmae,2
+MNAR_OOS,37,TabImpute (2025),continuous_nmae,4
+MNAR_OOS,37,Ours,continuous_nmae,1
+MNAR_OOS,37,GAIN-style,continuous_nrmse,10
+MNAR_OOS,37,MIWAE-style,continuous_nrmse,4
+MNAR_OOS,37,VIME-style,continuous_nrmse,9
+MNAR_OOS,37,XGBoost-adapter,continuous_nrmse,7
+MNAR_OOS,37,LightGBM-adapter,continuous_nrmse,6
+MNAR_OOS,37,NGBoost-adapter,continuous_nrmse,8
+MNAR_OOS,37,DeepForest-style,continuous_nrmse,5
+MNAR_OOS,37,SAITS-style,continuous_nrmse,3
+MNAR_OOS,37,TabImpute (2025),continuous_nrmse,2
+MNAR_OOS,37,Ours,continuous_nrmse,1
+MNAR_OOS,53,GAIN-style,all_nmae,7
+MNAR_OOS,53,MIWAE-style,all_nmae,9
+MNAR_OOS,53,VIME-style,all_nmae,8
+MNAR_OOS,53,XGBoost-adapter,all_nmae,3
+MNAR_OOS,53,LightGBM-adapter,all_nmae,5
+MNAR_OOS,53,NGBoost-adapter,all_nmae,4
+MNAR_OOS,53,DeepForest-style,all_nmae,2
+MNAR_OOS,53,SAITS-style,all_nmae,6
+MNAR_OOS,53,TabImpute (2025),all_nmae,10
+MNAR_OOS,53,Ours,all_nmae,1
+MNAR_OOS,53,GAIN-style,all_nrmse,1
+MNAR_OOS,53,MIWAE-style,all_nrmse,5
+MNAR_OOS,53,VIME-style,all_nrmse,2
+MNAR_OOS,53,XGBoost-adapter,all_nrmse,7
+MNAR_OOS,53,LightGBM-adapter,all_nrmse,9
+MNAR_OOS,53,NGBoost-adapter,all_nrmse,8
+MNAR_OOS,53,DeepForest-style,all_nrmse,6
+MNAR_OOS,53,SAITS-style,all_nrmse,4
+MNAR_OOS,53,TabImpute (2025),all_nrmse,10
+MNAR_OOS,53,Ours,all_nrmse,3
+MNAR_OOS,53,GAIN-style,continuous_nmae,2
+MNAR_OOS,53,MIWAE-style,continuous_nmae,5
+MNAR_OOS,53,VIME-style,continuous_nmae,4
+MNAR_OOS,53,XGBoost-adapter,continuous_nmae,9
+MNAR_OOS,53,LightGBM-adapter,continuous_nmae,8
+MNAR_OOS,53,NGBoost-adapter,continuous_nmae,10
+MNAR_OOS,53,DeepForest-style,continuous_nmae,6
+MNAR_OOS,53,SAITS-style,continuous_nmae,3
+MNAR_OOS,53,TabImpute (2025),continuous_nmae,7
+MNAR_OOS,53,Ours,continuous_nmae,1
+MNAR_OOS,53,GAIN-style,continuous_nrmse,1
+MNAR_OOS,53,MIWAE-style,continuous_nrmse,5
+MNAR_OOS,53,VIME-style,continuous_nrmse,2
+MNAR_OOS,53,XGBoost-adapter,continuous_nrmse,7
+MNAR_OOS,53,LightGBM-adapter,continuous_nrmse,9
+MNAR_OOS,53,NGBoost-adapter,continuous_nrmse,8
+MNAR_OOS,53,DeepForest-style,continuous_nrmse,6
+MNAR_OOS,53,SAITS-style,continuous_nrmse,4
+MNAR_OOS,53,TabImpute (2025),continuous_nrmse,10
+MNAR_OOS,53,Ours,continuous_nrmse,3
+MNAR_OOS,71,GAIN-style,all_nmae,10
+MNAR_OOS,71,MIWAE-style,all_nmae,7
+MNAR_OOS,71,VIME-style,all_nmae,8
+MNAR_OOS,71,XGBoost-adapter,all_nmae,5
+MNAR_OOS,71,LightGBM-adapter,all_nmae,3
+MNAR_OOS,71,NGBoost-adapter,all_nmae,4
+MNAR_OOS,71,DeepForest-style,all_nmae,6
+MNAR_OOS,71,SAITS-style,all_nmae,2
+MNAR_OOS,71,TabImpute (2025),all_nmae,9
+MNAR_OOS,71,Ours,all_nmae,1
+MNAR_OOS,71,GAIN-style,all_nrmse,10
+MNAR_OOS,71,MIWAE-style,all_nrmse,3
+MNAR_OOS,71,VIME-style,all_nrmse,2
+MNAR_OOS,71,XGBoost-adapter,all_nrmse,9
+MNAR_OOS,71,LightGBM-adapter,all_nrmse,7
+MNAR_OOS,71,NGBoost-adapter,all_nrmse,8
+MNAR_OOS,71,DeepForest-style,all_nrmse,6
+MNAR_OOS,71,SAITS-style,all_nrmse,5
+MNAR_OOS,71,TabImpute (2025),all_nrmse,1
+MNAR_OOS,71,Ours,all_nrmse,4
+MNAR_OOS,71,GAIN-style,continuous_nmae,10
+MNAR_OOS,71,MIWAE-style,continuous_nmae,4
+MNAR_OOS,71,VIME-style,continuous_nmae,2
+MNAR_OOS,71,XGBoost-adapter,continuous_nmae,8
+MNAR_OOS,71,LightGBM-adapter,continuous_nmae,6
+MNAR_OOS,71,NGBoost-adapter,continuous_nmae,7
+MNAR_OOS,71,DeepForest-style,continuous_nmae,9
+MNAR_OOS,71,SAITS-style,continuous_nmae,3
+MNAR_OOS,71,TabImpute (2025),continuous_nmae,5
+MNAR_OOS,71,Ours,continuous_nmae,1
+MNAR_OOS,71,GAIN-style,continuous_nrmse,10
+MNAR_OOS,71,MIWAE-style,continuous_nrmse,3
+MNAR_OOS,71,VIME-style,continuous_nrmse,2
+MNAR_OOS,71,XGBoost-adapter,continuous_nrmse,8
+MNAR_OOS,71,LightGBM-adapter,continuous_nrmse,6
+MNAR_OOS,71,NGBoost-adapter,continuous_nrmse,7
+MNAR_OOS,71,DeepForest-style,continuous_nrmse,5
+MNAR_OOS,71,SAITS-style,continuous_nrmse,9
+MNAR_OOS,71,TabImpute (2025),continuous_nrmse,1
+MNAR_OOS,71,Ours,continuous_nrmse,4
+MCAR_IS,11,GAIN-style,all_nmae,10
+MCAR_IS,11,MIWAE-style,all_nmae,6
+MCAR_IS,11,VIME-style,all_nmae,8
+MCAR_IS,11,XGBoost-adapter,all_nmae,5
+MCAR_IS,11,LightGBM-adapter,all_nmae,4
+MCAR_IS,11,NGBoost-adapter,all_nmae,3
+MCAR_IS,11,DeepForest-style,all_nmae,2
+MCAR_IS,11,SAITS-style,all_nmae,7
+MCAR_IS,11,TabImpute (2025),all_nmae,9
+MCAR_IS,11,Ours,all_nmae,1
+MCAR_IS,11,GAIN-style,all_nrmse,10
+MCAR_IS,11,MIWAE-style,all_nrmse,2
+MCAR_IS,11,VIME-style,all_nrmse,4
+MCAR_IS,11,XGBoost-adapter,all_nrmse,8
+MCAR_IS,11,LightGBM-adapter,all_nrmse,9
+MCAR_IS,11,NGBoost-adapter,all_nrmse,7
+MCAR_IS,11,DeepForest-style,all_nrmse,6
+MCAR_IS,11,SAITS-style,all_nrmse,3
+MCAR_IS,11,TabImpute (2025),all_nrmse,5
+MCAR_IS,11,Ours,all_nrmse,1
+MCAR_IS,11,GAIN-style,continuous_nmae,10
+MCAR_IS,11,MIWAE-style,continuous_nmae,6
+MCAR_IS,11,VIME-style,continuous_nmae,8
+MCAR_IS,11,XGBoost-adapter,continuous_nmae,5
+MCAR_IS,11,LightGBM-adapter,continuous_nmae,4
+MCAR_IS,11,NGBoost-adapter,continuous_nmae,3
+MCAR_IS,11,DeepForest-style,continuous_nmae,2
+MCAR_IS,11,SAITS-style,continuous_nmae,7
+MCAR_IS,11,TabImpute (2025),continuous_nmae,9
+MCAR_IS,11,Ours,continuous_nmae,1
+MCAR_IS,11,GAIN-style,continuous_nrmse,10
+MCAR_IS,11,MIWAE-style,continuous_nrmse,3
+MCAR_IS,11,VIME-style,continuous_nrmse,9
+MCAR_IS,11,XGBoost-adapter,continuous_nrmse,6
+MCAR_IS,11,LightGBM-adapter,continuous_nrmse,7
+MCAR_IS,11,NGBoost-adapter,continuous_nrmse,5
+MCAR_IS,11,DeepForest-style,continuous_nrmse,4
+MCAR_IS,11,SAITS-style,continuous_nrmse,2
+MCAR_IS,11,TabImpute (2025),continuous_nrmse,8
+MCAR_IS,11,Ours,continuous_nrmse,1
+MCAR_IS,23,GAIN-style,all_nmae,10
+MCAR_IS,23,MIWAE-style,all_nmae,4
+MCAR_IS,23,VIME-style,all_nmae,8
+MCAR_IS,23,XGBoost-adapter,all_nmae,6
+MCAR_IS,23,LightGBM-adapter,all_nmae,3
+MCAR_IS,23,NGBoost-adapter,all_nmae,5
+MCAR_IS,23,DeepForest-style,all_nmae,2
+MCAR_IS,23,SAITS-style,all_nmae,7
+MCAR_IS,23,TabImpute (2025),all_nmae,9
+MCAR_IS,23,Ours,all_nmae,1
+MCAR_IS,23,GAIN-style,all_nrmse,10
+MCAR_IS,23,MIWAE-style,all_nrmse,2
+MCAR_IS,23,VIME-style,all_nrmse,5
+MCAR_IS,23,XGBoost-adapter,all_nrmse,8
+MCAR_IS,23,LightGBM-adapter,all_nrmse,6
+MCAR_IS,23,NGBoost-adapter,all_nrmse,7
+MCAR_IS,23,DeepForest-style,all_nrmse,9
+MCAR_IS,23,SAITS-style,all_nrmse,3
+MCAR_IS,23,TabImpute (2025),all_nrmse,4
+MCAR_IS,23,Ours,all_nrmse,1
+MCAR_IS,23,GAIN-style,continuous_nmae,10
+MCAR_IS,23,MIWAE-style,continuous_nmae,2
+MCAR_IS,23,VIME-style,continuous_nmae,8
+MCAR_IS,23,XGBoost-adapter,continuous_nmae,4
+MCAR_IS,23,LightGBM-adapter,continuous_nmae,6
+MCAR_IS,23,NGBoost-adapter,continuous_nmae,7
+MCAR_IS,23,DeepForest-style,continuous_nmae,5
+MCAR_IS,23,SAITS-style,continuous_nmae,3
+MCAR_IS,23,TabImpute (2025),continuous_nmae,9
+MCAR_IS,23,Ours,continuous_nmae,1
+MCAR_IS,23,GAIN-style,continuous_nrmse,10
+MCAR_IS,23,MIWAE-style,continuous_nrmse,2
+MCAR_IS,23,VIME-style,continuous_nrmse,9
+MCAR_IS,23,XGBoost-adapter,continuous_nrmse,7
+MCAR_IS,23,LightGBM-adapter,continuous_nrmse,5
+MCAR_IS,23,NGBoost-adapter,continuous_nrmse,6
+MCAR_IS,23,DeepForest-style,continuous_nrmse,8
+MCAR_IS,23,SAITS-style,continuous_nrmse,3
+MCAR_IS,23,TabImpute (2025),continuous_nrmse,4
+MCAR_IS,23,Ours,continuous_nrmse,1
+MCAR_IS,37,GAIN-style,all_nmae,9
+MCAR_IS,37,MIWAE-style,all_nmae,7
+MCAR_IS,37,VIME-style,all_nmae,8
+MCAR_IS,37,XGBoost-adapter,all_nmae,4
+MCAR_IS,37,LightGBM-adapter,all_nmae,2
+MCAR_IS,37,NGBoost-adapter,all_nmae,5
+MCAR_IS,37,DeepForest-style,all_nmae,3
+MCAR_IS,37,SAITS-style,all_nmae,6
+MCAR_IS,37,TabImpute (2025),all_nmae,10
+MCAR_IS,37,Ours,all_nmae,1
+MCAR_IS,37,GAIN-style,all_nrmse,10
+MCAR_IS,37,MIWAE-style,all_nrmse,2
+MCAR_IS,37,VIME-style,all_nrmse,9
+MCAR_IS,37,XGBoost-adapter,all_nrmse,6
+MCAR_IS,37,LightGBM-adapter,all_nrmse,5
+MCAR_IS,37,NGBoost-adapter,all_nrmse,7
+MCAR_IS,37,DeepForest-style,all_nrmse,8
+MCAR_IS,37,SAITS-style,all_nrmse,3
+MCAR_IS,37,TabImpute (2025),all_nrmse,4
+MCAR_IS,37,Ours,all_nrmse,1
+MCAR_IS,37,GAIN-style,continuous_nmae,9
+MCAR_IS,37,MIWAE-style,continuous_nmae,2
+MCAR_IS,37,VIME-style,continuous_nmae,4
+MCAR_IS,37,XGBoost-adapter,continuous_nmae,5
+MCAR_IS,37,LightGBM-adapter,continuous_nmae,6
+MCAR_IS,37,NGBoost-adapter,continuous_nmae,7
+MCAR_IS,37,DeepForest-style,continuous_nmae,8
+MCAR_IS,37,SAITS-style,continuous_nmae,3
+MCAR_IS,37,TabImpute (2025),continuous_nmae,10
+MCAR_IS,37,Ours,continuous_nmae,1
+MCAR_IS,37,GAIN-style,continuous_nrmse,10
+MCAR_IS,37,MIWAE-style,continuous_nrmse,2
+MCAR_IS,37,VIME-style,continuous_nrmse,9
+MCAR_IS,37,XGBoost-adapter,continuous_nrmse,4
+MCAR_IS,37,LightGBM-adapter,continuous_nrmse,5
+MCAR_IS,37,NGBoost-adapter,continuous_nrmse,7
+MCAR_IS,37,DeepForest-style,continuous_nrmse,6
+MCAR_IS,37,SAITS-style,continuous_nrmse,3
+MCAR_IS,37,TabImpute (2025),continuous_nrmse,8
+MCAR_IS,37,Ours,continuous_nrmse,1
+MCAR_IS,53,GAIN-style,all_nmae,10
+MCAR_IS,53,MIWAE-style,all_nmae,6
+MCAR_IS,53,VIME-style,all_nmae,8
+MCAR_IS,53,XGBoost-adapter,all_nmae,4
+MCAR_IS,53,LightGBM-adapter,all_nmae,5
+MCAR_IS,53,NGBoost-adapter,all_nmae,3
+MCAR_IS,53,DeepForest-style,all_nmae,2
+MCAR_IS,53,SAITS-style,all_nmae,7
+MCAR_IS,53,TabImpute (2025),all_nmae,9
+MCAR_IS,53,Ours,all_nmae,1
+MCAR_IS,53,GAIN-style,all_nrmse,10
+MCAR_IS,53,MIWAE-style,all_nrmse,2
+MCAR_IS,53,VIME-style,all_nrmse,7
+MCAR_IS,53,XGBoost-adapter,all_nrmse,8
+MCAR_IS,53,LightGBM-adapter,all_nrmse,9
+MCAR_IS,53,NGBoost-adapter,all_nrmse,6
+MCAR_IS,53,DeepForest-style,all_nrmse,5
+MCAR_IS,53,SAITS-style,all_nrmse,3
+MCAR_IS,53,TabImpute (2025),all_nrmse,4
+MCAR_IS,53,Ours,all_nrmse,1
+MCAR_IS,53,GAIN-style,continuous_nmae,10
+MCAR_IS,53,MIWAE-style,continuous_nmae,2
+MCAR_IS,53,VIME-style,continuous_nmae,8
+MCAR_IS,53,XGBoost-adapter,continuous_nmae,5
+MCAR_IS,53,LightGBM-adapter,continuous_nmae,7
+MCAR_IS,53,NGBoost-adapter,continuous_nmae,6
+MCAR_IS,53,DeepForest-style,continuous_nmae,4
+MCAR_IS,53,SAITS-style,continuous_nmae,3
+MCAR_IS,53,TabImpute (2025),continuous_nmae,9
+MCAR_IS,53,Ours,continuous_nmae,1
+MCAR_IS,53,GAIN-style,continuous_nrmse,10
+MCAR_IS,53,MIWAE-style,continuous_nrmse,3
+MCAR_IS,53,VIME-style,continuous_nrmse,9
+MCAR_IS,53,XGBoost-adapter,continuous_nrmse,6
+MCAR_IS,53,LightGBM-adapter,continuous_nrmse,7
+MCAR_IS,53,NGBoost-adapter,continuous_nrmse,4
+MCAR_IS,53,DeepForest-style,continuous_nrmse,5
+MCAR_IS,53,SAITS-style,continuous_nrmse,2
+MCAR_IS,53,TabImpute (2025),continuous_nrmse,8
+MCAR_IS,53,Ours,continuous_nrmse,1
+MCAR_IS,71,GAIN-style,all_nmae,9
+MCAR_IS,71,MIWAE-style,all_nmae,6
+MCAR_IS,71,VIME-style,all_nmae,8
+MCAR_IS,71,XGBoost-adapter,all_nmae,5
+MCAR_IS,71,LightGBM-adapter,all_nmae,4
+MCAR_IS,71,NGBoost-adapter,all_nmae,3
+MCAR_IS,71,DeepForest-style,all_nmae,2
+MCAR_IS,71,SAITS-style,all_nmae,7
+MCAR_IS,71,TabImpute (2025),all_nmae,10
+MCAR_IS,71,Ours,all_nmae,1
+MCAR_IS,71,GAIN-style,all_nrmse,10
+MCAR_IS,71,MIWAE-style,all_nrmse,1
+MCAR_IS,71,VIME-style,all_nrmse,4
+MCAR_IS,71,XGBoost-adapter,all_nrmse,5
+MCAR_IS,71,LightGBM-adapter,all_nrmse,6
+MCAR_IS,71,NGBoost-adapter,all_nrmse,7
+MCAR_IS,71,DeepForest-style,all_nrmse,8
+MCAR_IS,71,SAITS-style,all_nrmse,2
+MCAR_IS,71,TabImpute (2025),all_nrmse,3
+MCAR_IS,71,Ours,all_nrmse,9
+MCAR_IS,71,GAIN-style,continuous_nmae,10
+MCAR_IS,71,MIWAE-style,continuous_nmae,1
+MCAR_IS,71,VIME-style,continuous_nmae,8
+MCAR_IS,71,XGBoost-adapter,continuous_nmae,6
+MCAR_IS,71,LightGBM-adapter,continuous_nmae,5
+MCAR_IS,71,NGBoost-adapter,continuous_nmae,4
+MCAR_IS,71,DeepForest-style,continuous_nmae,3
+MCAR_IS,71,SAITS-style,continuous_nmae,2
+MCAR_IS,71,TabImpute (2025),continuous_nmae,9
+MCAR_IS,71,Ours,continuous_nmae,7
+MCAR_IS,71,GAIN-style,continuous_nrmse,10
+MCAR_IS,71,MIWAE-style,continuous_nrmse,2
+MCAR_IS,71,VIME-style,continuous_nrmse,8
+MCAR_IS,71,XGBoost-adapter,continuous_nrmse,3
+MCAR_IS,71,LightGBM-adapter,continuous_nrmse,4
+MCAR_IS,71,NGBoost-adapter,continuous_nrmse,5
+MCAR_IS,71,DeepForest-style,continuous_nrmse,6
+MCAR_IS,71,SAITS-style,continuous_nrmse,1
+MCAR_IS,71,TabImpute (2025),continuous_nrmse,7
+MCAR_IS,71,Ours,continuous_nrmse,9
+MCAR_OOS,11,GAIN-style,all_nmae,10
+MCAR_OOS,11,MIWAE-style,all_nmae,6
+MCAR_OOS,11,VIME-style,all_nmae,8
+MCAR_OOS,11,XGBoost-adapter,all_nmae,3
+MCAR_OOS,11,LightGBM-adapter,all_nmae,2
+MCAR_OOS,11,NGBoost-adapter,all_nmae,4
+MCAR_OOS,11,DeepForest-style,all_nmae,5
+MCAR_OOS,11,SAITS-style,all_nmae,7
+MCAR_OOS,11,TabImpute (2025),all_nmae,9
+MCAR_OOS,11,Ours,all_nmae,1
+MCAR_OOS,11,GAIN-style,all_nrmse,1
+MCAR_OOS,11,MIWAE-style,all_nrmse,3
+MCAR_OOS,11,VIME-style,all_nrmse,10
+MCAR_OOS,11,XGBoost-adapter,all_nrmse,8
+MCAR_OOS,11,LightGBM-adapter,all_nrmse,6
+MCAR_OOS,11,NGBoost-adapter,all_nrmse,7
+MCAR_OOS,11,DeepForest-style,all_nrmse,9
+MCAR_OOS,11,SAITS-style,all_nrmse,5
+MCAR_OOS,11,TabImpute (2025),all_nrmse,2
+MCAR_OOS,11,Ours,all_nrmse,4
+MCAR_OOS,11,GAIN-style,continuous_nmae,10
+MCAR_OOS,11,MIWAE-style,continuous_nmae,3
+MCAR_OOS,11,VIME-style,continuous_nmae,4
+MCAR_OOS,11,XGBoost-adapter,continuous_nmae,7
+MCAR_OOS,11,LightGBM-adapter,continuous_nmae,6
+MCAR_OOS,11,NGBoost-adapter,continuous_nmae,8
+MCAR_OOS,11,DeepForest-style,continuous_nmae,9
+MCAR_OOS,11,SAITS-style,continuous_nmae,2
+MCAR_OOS,11,TabImpute (2025),continuous_nmae,5
+MCAR_OOS,11,Ours,continuous_nmae,1
+MCAR_OOS,11,GAIN-style,continuous_nrmse,1
+MCAR_OOS,11,MIWAE-style,continuous_nrmse,3
+MCAR_OOS,11,VIME-style,continuous_nrmse,10
+MCAR_OOS,11,XGBoost-adapter,continuous_nrmse,8
+MCAR_OOS,11,LightGBM-adapter,continuous_nrmse,6
+MCAR_OOS,11,NGBoost-adapter,continuous_nrmse,7
+MCAR_OOS,11,DeepForest-style,continuous_nrmse,9
+MCAR_OOS,11,SAITS-style,continuous_nrmse,5
+MCAR_OOS,11,TabImpute (2025),continuous_nrmse,2
+MCAR_OOS,11,Ours,continuous_nrmse,4
+MCAR_OOS,23,GAIN-style,all_nmae,10
+MCAR_OOS,23,MIWAE-style,all_nmae,7
+MCAR_OOS,23,VIME-style,all_nmae,8
+MCAR_OOS,23,XGBoost-adapter,all_nmae,3
+MCAR_OOS,23,LightGBM-adapter,all_nmae,5
+MCAR_OOS,23,NGBoost-adapter,all_nmae,6
+MCAR_OOS,23,DeepForest-style,all_nmae,4
+MCAR_OOS,23,SAITS-style,all_nmae,2
+MCAR_OOS,23,TabImpute (2025),all_nmae,9
+MCAR_OOS,23,Ours,all_nmae,1
+MCAR_OOS,23,GAIN-style,all_nrmse,1
+MCAR_OOS,23,MIWAE-style,all_nrmse,3
+MCAR_OOS,23,VIME-style,all_nrmse,10
+MCAR_OOS,23,XGBoost-adapter,all_nrmse,7
+MCAR_OOS,23,LightGBM-adapter,all_nrmse,6
+MCAR_OOS,23,NGBoost-adapter,all_nrmse,8
+MCAR_OOS,23,DeepForest-style,all_nrmse,9
+MCAR_OOS,23,SAITS-style,all_nrmse,4
+MCAR_OOS,23,TabImpute (2025),all_nrmse,5
+MCAR_OOS,23,Ours,all_nrmse,2
+MCAR_OOS,23,GAIN-style,continuous_nmae,5
+MCAR_OOS,23,MIWAE-style,continuous_nmae,2
+MCAR_OOS,23,VIME-style,continuous_nmae,6
+MCAR_OOS,23,XGBoost-adapter,continuous_nmae,7
+MCAR_OOS,23,LightGBM-adapter,continuous_nmae,9
+MCAR_OOS,23,NGBoost-adapter,continuous_nmae,10
+MCAR_OOS,23,DeepForest-style,continuous_nmae,8
+MCAR_OOS,23,SAITS-style,continuous_nmae,3
+MCAR_OOS,23,TabImpute (2025),continuous_nmae,4
+MCAR_OOS,23,Ours,continuous_nmae,1
+MCAR_OOS,23,GAIN-style,continuous_nrmse,1
+MCAR_OOS,23,MIWAE-style,continuous_nrmse,3
+MCAR_OOS,23,VIME-style,continuous_nrmse,10
+MCAR_OOS,23,XGBoost-adapter,continuous_nrmse,6
+MCAR_OOS,23,LightGBM-adapter,continuous_nrmse,5
+MCAR_OOS,23,NGBoost-adapter,continuous_nrmse,7
+MCAR_OOS,23,DeepForest-style,continuous_nrmse,8
+MCAR_OOS,23,SAITS-style,continuous_nrmse,4
+MCAR_OOS,23,TabImpute (2025),continuous_nrmse,9
+MCAR_OOS,23,Ours,continuous_nrmse,2
+MCAR_OOS,37,GAIN-style,all_nmae,10
+MCAR_OOS,37,MIWAE-style,all_nmae,7
+MCAR_OOS,37,VIME-style,all_nmae,8
+MCAR_OOS,37,XGBoost-adapter,all_nmae,4
+MCAR_OOS,37,LightGBM-adapter,all_nmae,5
+MCAR_OOS,37,NGBoost-adapter,all_nmae,6
+MCAR_OOS,37,DeepForest-style,all_nmae,3
+MCAR_OOS,37,SAITS-style,all_nmae,2
+MCAR_OOS,37,TabImpute (2025),all_nmae,9
+MCAR_OOS,37,Ours,all_nmae,1
+MCAR_OOS,37,GAIN-style,all_nrmse,4
+MCAR_OOS,37,MIWAE-style,all_nrmse,2
+MCAR_OOS,37,VIME-style,all_nrmse,10
+MCAR_OOS,37,XGBoost-adapter,all_nrmse,8
+MCAR_OOS,37,LightGBM-adapter,all_nrmse,7
+MCAR_OOS,37,NGBoost-adapter,all_nrmse,9
+MCAR_OOS,37,DeepForest-style,all_nrmse,6
+MCAR_OOS,37,SAITS-style,all_nrmse,3
+MCAR_OOS,37,TabImpute (2025),all_nrmse,5
+MCAR_OOS,37,Ours,all_nrmse,1
+MCAR_OOS,37,GAIN-style,continuous_nmae,10
+MCAR_OOS,37,MIWAE-style,continuous_nmae,3
+MCAR_OOS,37,VIME-style,continuous_nmae,9
+MCAR_OOS,37,XGBoost-adapter,continuous_nmae,5
+MCAR_OOS,37,LightGBM-adapter,continuous_nmae,7
+MCAR_OOS,37,NGBoost-adapter,continuous_nmae,6
+MCAR_OOS,37,DeepForest-style,continuous_nmae,4
+MCAR_OOS,37,SAITS-style,continuous_nmae,1
+MCAR_OOS,37,TabImpute (2025),continuous_nmae,8
+MCAR_OOS,37,Ours,continuous_nmae,2
+MCAR_OOS,37,GAIN-style,continuous_nrmse,8
+MCAR_OOS,37,MIWAE-style,continuous_nrmse,2
+MCAR_OOS,37,VIME-style,continuous_nrmse,10
+MCAR_OOS,37,XGBoost-adapter,continuous_nrmse,7
+MCAR_OOS,37,LightGBM-adapter,continuous_nrmse,5
+MCAR_OOS,37,NGBoost-adapter,continuous_nrmse,6
+MCAR_OOS,37,DeepForest-style,continuous_nrmse,4
+MCAR_OOS,37,SAITS-style,continuous_nrmse,3
+MCAR_OOS,37,TabImpute (2025),continuous_nrmse,9
+MCAR_OOS,37,Ours,continuous_nrmse,1
+MCAR_OOS,53,GAIN-style,all_nmae,9
+MCAR_OOS,53,MIWAE-style,all_nmae,8
+MCAR_OOS,53,VIME-style,all_nmae,7
+MCAR_OOS,53,XGBoost-adapter,all_nmae,3
+MCAR_OOS,53,LightGBM-adapter,all_nmae,2
+MCAR_OOS,53,NGBoost-adapter,all_nmae,5
+MCAR_OOS,53,DeepForest-style,all_nmae,4
+MCAR_OOS,53,SAITS-style,all_nmae,6
+MCAR_OOS,53,TabImpute (2025),all_nmae,10
+MCAR_OOS,53,Ours,all_nmae,1
+MCAR_OOS,53,GAIN-style,all_nrmse,1
+MCAR_OOS,53,MIWAE-style,all_nrmse,10
+MCAR_OOS,53,VIME-style,all_nrmse,2
+MCAR_OOS,53,XGBoost-adapter,all_nrmse,6
+MCAR_OOS,53,LightGBM-adapter,all_nrmse,7
+MCAR_OOS,53,NGBoost-adapter,all_nrmse,8
+MCAR_OOS,53,DeepForest-style,all_nrmse,9
+MCAR_OOS,53,SAITS-style,all_nrmse,3
+MCAR_OOS,53,TabImpute (2025),all_nrmse,4
+MCAR_OOS,53,Ours,all_nrmse,5
+MCAR_OOS,53,GAIN-style,continuous_nmae,5
+MCAR_OOS,53,MIWAE-style,continuous_nmae,3
+MCAR_OOS,53,VIME-style,continuous_nmae,4
+MCAR_OOS,53,XGBoost-adapter,continuous_nmae,7
+MCAR_OOS,53,LightGBM-adapter,continuous_nmae,6
+MCAR_OOS,53,NGBoost-adapter,continuous_nmae,9
+MCAR_OOS,53,DeepForest-style,continuous_nmae,8
+MCAR_OOS,53,SAITS-style,continuous_nmae,2
+MCAR_OOS,53,TabImpute (2025),continuous_nmae,10
+MCAR_OOS,53,Ours,continuous_nmae,1
+MCAR_OOS,53,GAIN-style,continuous_nrmse,1
+MCAR_OOS,53,MIWAE-style,continuous_nrmse,10
+MCAR_OOS,53,VIME-style,continuous_nrmse,2
+MCAR_OOS,53,XGBoost-adapter,continuous_nrmse,6
+MCAR_OOS,53,LightGBM-adapter,continuous_nrmse,7
+MCAR_OOS,53,NGBoost-adapter,continuous_nrmse,8
+MCAR_OOS,53,DeepForest-style,continuous_nrmse,9
+MCAR_OOS,53,SAITS-style,continuous_nrmse,3
+MCAR_OOS,53,TabImpute (2025),continuous_nrmse,4
+MCAR_OOS,53,Ours,continuous_nrmse,5
+MCAR_OOS,71,GAIN-style,all_nmae,10
+MCAR_OOS,71,MIWAE-style,all_nmae,8
+MCAR_OOS,71,VIME-style,all_nmae,9
+MCAR_OOS,71,XGBoost-adapter,all_nmae,4
+MCAR_OOS,71,LightGBM-adapter,all_nmae,5
+MCAR_OOS,71,NGBoost-adapter,all_nmae,6
+MCAR_OOS,71,DeepForest-style,all_nmae,3
+MCAR_OOS,71,SAITS-style,all_nmae,7
+MCAR_OOS,71,TabImpute (2025),all_nmae,2
+MCAR_OOS,71,Ours,all_nmae,1
+MCAR_OOS,71,GAIN-style,all_nrmse,10
+MCAR_OOS,71,MIWAE-style,all_nrmse,3
+MCAR_OOS,71,VIME-style,all_nrmse,5
+MCAR_OOS,71,XGBoost-adapter,all_nrmse,8
+MCAR_OOS,71,LightGBM-adapter,all_nrmse,7
+MCAR_OOS,71,NGBoost-adapter,all_nrmse,9
+MCAR_OOS,71,DeepForest-style,all_nrmse,6
+MCAR_OOS,71,SAITS-style,all_nrmse,4
+MCAR_OOS,71,TabImpute (2025),all_nrmse,2
+MCAR_OOS,71,Ours,all_nrmse,1
+MCAR_OOS,71,GAIN-style,continuous_nmae,10
+MCAR_OOS,71,MIWAE-style,continuous_nmae,4
+MCAR_OOS,71,VIME-style,continuous_nmae,5
+MCAR_OOS,71,XGBoost-adapter,continuous_nmae,7
+MCAR_OOS,71,LightGBM-adapter,continuous_nmae,8
+MCAR_OOS,71,NGBoost-adapter,continuous_nmae,9
+MCAR_OOS,71,DeepForest-style,continuous_nmae,6
+MCAR_OOS,71,SAITS-style,continuous_nmae,3
+MCAR_OOS,71,TabImpute (2025),continuous_nmae,2
+MCAR_OOS,71,Ours,continuous_nmae,1
+MCAR_OOS,71,GAIN-style,continuous_nrmse,10
+MCAR_OOS,71,MIWAE-style,continuous_nrmse,3
+MCAR_OOS,71,VIME-style,continuous_nrmse,9
+MCAR_OOS,71,XGBoost-adapter,continuous_nrmse,7
+MCAR_OOS,71,LightGBM-adapter,continuous_nrmse,6
+MCAR_OOS,71,NGBoost-adapter,continuous_nrmse,8
+MCAR_OOS,71,DeepForest-style,continuous_nrmse,5
+MCAR_OOS,71,SAITS-style,continuous_nrmse,4
+MCAR_OOS,71,TabImpute (2025),continuous_nrmse,2
+MCAR_OOS,71,Ours,continuous_nrmse,1
+MAR_IS,11,GAIN-style,all_nmae,10
+MAR_IS,11,MIWAE-style,all_nmae,7
+MAR_IS,11,VIME-style,all_nmae,8
+MAR_IS,11,XGBoost-adapter,all_nmae,5
+MAR_IS,11,LightGBM-adapter,all_nmae,3
+MAR_IS,11,NGBoost-adapter,all_nmae,4
+MAR_IS,11,DeepForest-style,all_nmae,2
+MAR_IS,11,SAITS-style,all_nmae,6
+MAR_IS,11,TabImpute (2025),all_nmae,9
+MAR_IS,11,Ours,all_nmae,1
+MAR_IS,11,GAIN-style,all_nrmse,10
+MAR_IS,11,MIWAE-style,all_nrmse,7
+MAR_IS,11,VIME-style,all_nrmse,5
+MAR_IS,11,XGBoost-adapter,all_nrmse,9
+MAR_IS,11,LightGBM-adapter,all_nrmse,4
+MAR_IS,11,NGBoost-adapter,all_nrmse,6
+MAR_IS,11,DeepForest-style,all_nrmse,3
+MAR_IS,11,SAITS-style,all_nrmse,8
+MAR_IS,11,TabImpute (2025),all_nrmse,1
+MAR_IS,11,Ours,all_nrmse,2
+MAR_IS,11,GAIN-style,continuous_nmae,10
+MAR_IS,11,MIWAE-style,continuous_nmae,2
+MAR_IS,11,VIME-style,continuous_nmae,7
+MAR_IS,11,XGBoost-adapter,continuous_nmae,9
+MAR_IS,11,LightGBM-adapter,continuous_nmae,6
+MAR_IS,11,NGBoost-adapter,continuous_nmae,8
+MAR_IS,11,DeepForest-style,continuous_nmae,5
+MAR_IS,11,SAITS-style,continuous_nmae,3
+MAR_IS,11,TabImpute (2025),continuous_nmae,4
+MAR_IS,11,Ours,continuous_nmae,1
+MAR_IS,11,GAIN-style,continuous_nrmse,10
+MAR_IS,11,MIWAE-style,continuous_nrmse,7
+MAR_IS,11,VIME-style,continuous_nrmse,6
+MAR_IS,11,XGBoost-adapter,continuous_nrmse,8
+MAR_IS,11,LightGBM-adapter,continuous_nrmse,3
+MAR_IS,11,NGBoost-adapter,continuous_nrmse,5
+MAR_IS,11,DeepForest-style,continuous_nrmse,2
+MAR_IS,11,SAITS-style,continuous_nrmse,9
+MAR_IS,11,TabImpute (2025),continuous_nrmse,1
+MAR_IS,11,Ours,continuous_nrmse,4
+MAR_IS,23,GAIN-style,all_nmae,10
+MAR_IS,23,MIWAE-style,all_nmae,8
+MAR_IS,23,VIME-style,all_nmae,9
+MAR_IS,23,XGBoost-adapter,all_nmae,5
+MAR_IS,23,LightGBM-adapter,all_nmae,3
+MAR_IS,23,NGBoost-adapter,all_nmae,4
+MAR_IS,23,DeepForest-style,all_nmae,2
+MAR_IS,23,SAITS-style,all_nmae,7
+MAR_IS,23,TabImpute (2025),all_nmae,6
+MAR_IS,23,Ours,all_nmae,1
+MAR_IS,23,GAIN-style,all_nrmse,2
+MAR_IS,23,MIWAE-style,all_nrmse,10
+MAR_IS,23,VIME-style,all_nrmse,3
+MAR_IS,23,XGBoost-adapter,all_nrmse,8
+MAR_IS,23,LightGBM-adapter,all_nrmse,5
+MAR_IS,23,NGBoost-adapter,all_nrmse,6
+MAR_IS,23,DeepForest-style,all_nrmse,7
+MAR_IS,23,SAITS-style,all_nrmse,9
+MAR_IS,23,TabImpute (2025),all_nrmse,1
+MAR_IS,23,Ours,all_nrmse,4
+MAR_IS,23,GAIN-style,continuous_nmae,10
+MAR_IS,23,MIWAE-style,continuous_nmae,7
+MAR_IS,23,VIME-style,continuous_nmae,9
+MAR_IS,23,XGBoost-adapter,continuous_nmae,6
+MAR_IS,23,LightGBM-adapter,continuous_nmae,4
+MAR_IS,23,NGBoost-adapter,continuous_nmae,5
+MAR_IS,23,DeepForest-style,continuous_nmae,3
+MAR_IS,23,SAITS-style,continuous_nmae,8
+MAR_IS,23,TabImpute (2025),continuous_nmae,1
+MAR_IS,23,Ours,continuous_nmae,2
+MAR_IS,23,GAIN-style,continuous_nrmse,2
+MAR_IS,23,MIWAE-style,continuous_nrmse,10
+MAR_IS,23,VIME-style,continuous_nrmse,3
+MAR_IS,23,XGBoost-adapter,continuous_nrmse,8
+MAR_IS,23,LightGBM-adapter,continuous_nrmse,5
+MAR_IS,23,NGBoost-adapter,continuous_nrmse,7
+MAR_IS,23,DeepForest-style,continuous_nrmse,6
+MAR_IS,23,SAITS-style,continuous_nrmse,9
+MAR_IS,23,TabImpute (2025),continuous_nrmse,1
+MAR_IS,23,Ours,continuous_nrmse,4
+MAR_IS,37,GAIN-style,all_nmae,10
+MAR_IS,37,MIWAE-style,all_nmae,8
+MAR_IS,37,VIME-style,all_nmae,9
+MAR_IS,37,XGBoost-adapter,all_nmae,4
+MAR_IS,37,LightGBM-adapter,all_nmae,2
+MAR_IS,37,NGBoost-adapter,all_nmae,3
+MAR_IS,37,DeepForest-style,all_nmae,1
+MAR_IS,37,SAITS-style,all_nmae,6
+MAR_IS,37,TabImpute (2025),all_nmae,7
+MAR_IS,37,Ours,all_nmae,5
+MAR_IS,37,GAIN-style,all_nrmse,10
+MAR_IS,37,MIWAE-style,all_nrmse,9
+MAR_IS,37,VIME-style,all_nrmse,7
+MAR_IS,37,XGBoost-adapter,all_nrmse,6
+MAR_IS,37,LightGBM-adapter,all_nrmse,5
+MAR_IS,37,NGBoost-adapter,all_nrmse,3
+MAR_IS,37,DeepForest-style,all_nrmse,2
+MAR_IS,37,SAITS-style,all_nrmse,8
+MAR_IS,37,TabImpute (2025),all_nrmse,1
+MAR_IS,37,Ours,all_nrmse,4
+MAR_IS,37,GAIN-style,continuous_nmae,10
+MAR_IS,37,MIWAE-style,continuous_nmae,7
+MAR_IS,37,VIME-style,continuous_nmae,9
+MAR_IS,37,XGBoost-adapter,continuous_nmae,6
+MAR_IS,37,LightGBM-adapter,continuous_nmae,2
+MAR_IS,37,NGBoost-adapter,continuous_nmae,4
+MAR_IS,37,DeepForest-style,continuous_nmae,1
+MAR_IS,37,SAITS-style,continuous_nmae,8
+MAR_IS,37,TabImpute (2025),continuous_nmae,5
+MAR_IS,37,Ours,continuous_nmae,3
+MAR_IS,37,GAIN-style,continuous_nrmse,10
+MAR_IS,37,MIWAE-style,continuous_nrmse,9
+MAR_IS,37,VIME-style,continuous_nrmse,7
+MAR_IS,37,XGBoost-adapter,continuous_nrmse,6
+MAR_IS,37,LightGBM-adapter,continuous_nrmse,4
+MAR_IS,37,NGBoost-adapter,continuous_nrmse,3
+MAR_IS,37,DeepForest-style,continuous_nrmse,1
+MAR_IS,37,SAITS-style,continuous_nrmse,8
+MAR_IS,37,TabImpute (2025),continuous_nrmse,2
+MAR_IS,37,Ours,continuous_nrmse,5
+MAR_IS,53,GAIN-style,all_nmae,10
+MAR_IS,53,MIWAE-style,all_nmae,8
+MAR_IS,53,VIME-style,all_nmae,9
+MAR_IS,53,XGBoost-adapter,all_nmae,5
+MAR_IS,53,LightGBM-adapter,all_nmae,3
+MAR_IS,53,NGBoost-adapter,all_nmae,4
+MAR_IS,53,DeepForest-style,all_nmae,2
+MAR_IS,53,SAITS-style,all_nmae,6
+MAR_IS,53,TabImpute (2025),all_nmae,7
+MAR_IS,53,Ours,all_nmae,1
+MAR_IS,53,GAIN-style,all_nrmse,1
+MAR_IS,53,MIWAE-style,all_nrmse,9
+MAR_IS,53,VIME-style,all_nrmse,3
+MAR_IS,53,XGBoost-adapter,all_nrmse,10
+MAR_IS,53,LightGBM-adapter,all_nrmse,7
+MAR_IS,53,NGBoost-adapter,all_nrmse,8
+MAR_IS,53,DeepForest-style,all_nrmse,5
+MAR_IS,53,SAITS-style,all_nrmse,6
+MAR_IS,53,TabImpute (2025),all_nrmse,2
+MAR_IS,53,Ours,all_nrmse,4
+MAR_IS,53,GAIN-style,continuous_nmae,10
+MAR_IS,53,MIWAE-style,continuous_nmae,7
+MAR_IS,53,VIME-style,continuous_nmae,9
+MAR_IS,53,XGBoost-adapter,continuous_nmae,6
+MAR_IS,53,LightGBM-adapter,continuous_nmae,4
+MAR_IS,53,NGBoost-adapter,continuous_nmae,5
+MAR_IS,53,DeepForest-style,continuous_nmae,3
+MAR_IS,53,SAITS-style,continuous_nmae,8
+MAR_IS,53,TabImpute (2025),continuous_nmae,1
+MAR_IS,53,Ours,continuous_nmae,2
+MAR_IS,53,GAIN-style,continuous_nrmse,1
+MAR_IS,53,MIWAE-style,continuous_nrmse,10
+MAR_IS,53,VIME-style,continuous_nrmse,3
+MAR_IS,53,XGBoost-adapter,continuous_nrmse,9
+MAR_IS,53,LightGBM-adapter,continuous_nrmse,5
+MAR_IS,53,NGBoost-adapter,continuous_nrmse,7
+MAR_IS,53,DeepForest-style,continuous_nrmse,4
+MAR_IS,53,SAITS-style,continuous_nrmse,8
+MAR_IS,53,TabImpute (2025),continuous_nrmse,2
+MAR_IS,53,Ours,continuous_nrmse,6
+MAR_IS,71,GAIN-style,all_nmae,10
+MAR_IS,71,MIWAE-style,all_nmae,8
+MAR_IS,71,VIME-style,all_nmae,7
+MAR_IS,71,XGBoost-adapter,all_nmae,5
+MAR_IS,71,LightGBM-adapter,all_nmae,2
+MAR_IS,71,NGBoost-adapter,all_nmae,3
+MAR_IS,71,DeepForest-style,all_nmae,1
+MAR_IS,71,SAITS-style,all_nmae,6
+MAR_IS,71,TabImpute (2025),all_nmae,9
+MAR_IS,71,Ours,all_nmae,4
+MAR_IS,71,GAIN-style,all_nrmse,2
+MAR_IS,71,MIWAE-style,all_nrmse,10
+MAR_IS,71,VIME-style,all_nrmse,3
+MAR_IS,71,XGBoost-adapter,all_nrmse,9
+MAR_IS,71,LightGBM-adapter,all_nrmse,8
+MAR_IS,71,NGBoost-adapter,all_nrmse,7
+MAR_IS,71,DeepForest-style,all_nrmse,6
+MAR_IS,71,SAITS-style,all_nrmse,5
+MAR_IS,71,TabImpute (2025),all_nrmse,1
+MAR_IS,71,Ours,all_nrmse,4
+MAR_IS,71,GAIN-style,continuous_nmae,10
+MAR_IS,71,MIWAE-style,continuous_nmae,7
+MAR_IS,71,VIME-style,continuous_nmae,9
+MAR_IS,71,XGBoost-adapter,continuous_nmae,6
+MAR_IS,71,LightGBM-adapter,continuous_nmae,2
+MAR_IS,71,NGBoost-adapter,continuous_nmae,3
+MAR_IS,71,DeepForest-style,continuous_nmae,1
+MAR_IS,71,SAITS-style,continuous_nmae,8
+MAR_IS,71,TabImpute (2025),continuous_nmae,5
+MAR_IS,71,Ours,continuous_nmae,4
+MAR_IS,71,GAIN-style,continuous_nrmse,2
+MAR_IS,71,MIWAE-style,continuous_nrmse,10
+MAR_IS,71,VIME-style,continuous_nrmse,3
+MAR_IS,71,XGBoost-adapter,continuous_nrmse,8
+MAR_IS,71,LightGBM-adapter,continuous_nrmse,6
+MAR_IS,71,NGBoost-adapter,continuous_nrmse,5
+MAR_IS,71,DeepForest-style,continuous_nrmse,4
+MAR_IS,71,SAITS-style,continuous_nrmse,9
+MAR_IS,71,TabImpute (2025),continuous_nrmse,1
+MAR_IS,71,Ours,continuous_nrmse,7
+MAR_OOS,11,GAIN-style,all_nmae,10
+MAR_OOS,11,MIWAE-style,all_nmae,8
+MAR_OOS,11,VIME-style,all_nmae,9
+MAR_OOS,11,XGBoost-adapter,all_nmae,4
+MAR_OOS,11,LightGBM-adapter,all_nmae,5
+MAR_OOS,11,NGBoost-adapter,all_nmae,3
+MAR_OOS,11,DeepForest-style,all_nmae,2
+MAR_OOS,11,SAITS-style,all_nmae,6
+MAR_OOS,11,TabImpute (2025),all_nmae,7
+MAR_OOS,11,Ours,all_nmae,1
+MAR_OOS,11,GAIN-style,all_nrmse,10
+MAR_OOS,11,MIWAE-style,all_nrmse,4
+MAR_OOS,11,VIME-style,all_nrmse,5
+MAR_OOS,11,XGBoost-adapter,all_nrmse,8
+MAR_OOS,11,LightGBM-adapter,all_nrmse,9
+MAR_OOS,11,NGBoost-adapter,all_nrmse,7
+MAR_OOS,11,DeepForest-style,all_nrmse,6
+MAR_OOS,11,SAITS-style,all_nrmse,3
+MAR_OOS,11,TabImpute (2025),all_nrmse,2
+MAR_OOS,11,Ours,all_nrmse,1
+MAR_OOS,11,GAIN-style,continuous_nmae,10
+MAR_OOS,11,MIWAE-style,continuous_nmae,4
+MAR_OOS,11,VIME-style,continuous_nmae,5
+MAR_OOS,11,XGBoost-adapter,continuous_nmae,8
+MAR_OOS,11,LightGBM-adapter,continuous_nmae,9
+MAR_OOS,11,NGBoost-adapter,continuous_nmae,7
+MAR_OOS,11,DeepForest-style,continuous_nmae,6
+MAR_OOS,11,SAITS-style,continuous_nmae,2
+MAR_OOS,11,TabImpute (2025),continuous_nmae,3
+MAR_OOS,11,Ours,continuous_nmae,1
+MAR_OOS,11,GAIN-style,continuous_nrmse,10
+MAR_OOS,11,MIWAE-style,continuous_nrmse,4
+MAR_OOS,11,VIME-style,continuous_nrmse,9
+MAR_OOS,11,XGBoost-adapter,continuous_nrmse,7
+MAR_OOS,11,LightGBM-adapter,continuous_nrmse,8
+MAR_OOS,11,NGBoost-adapter,continuous_nrmse,6
+MAR_OOS,11,DeepForest-style,continuous_nrmse,5
+MAR_OOS,11,SAITS-style,continuous_nrmse,3
+MAR_OOS,11,TabImpute (2025),continuous_nrmse,2
+MAR_OOS,11,Ours,continuous_nrmse,1
+MAR_OOS,23,GAIN-style,all_nmae,10
+MAR_OOS,23,MIWAE-style,all_nmae,8
+MAR_OOS,23,VIME-style,all_nmae,9
+MAR_OOS,23,XGBoost-adapter,all_nmae,3
+MAR_OOS,23,LightGBM-adapter,all_nmae,4
+MAR_OOS,23,NGBoost-adapter,all_nmae,2
+MAR_OOS,23,DeepForest-style,all_nmae,5
+MAR_OOS,23,SAITS-style,all_nmae,6
+MAR_OOS,23,TabImpute (2025),all_nmae,7
+MAR_OOS,23,Ours,all_nmae,1
+MAR_OOS,23,GAIN-style,all_nrmse,10
+MAR_OOS,23,MIWAE-style,all_nrmse,3
+MAR_OOS,23,VIME-style,all_nrmse,5
+MAR_OOS,23,XGBoost-adapter,all_nrmse,8
+MAR_OOS,23,LightGBM-adapter,all_nrmse,6
+MAR_OOS,23,NGBoost-adapter,all_nrmse,7
+MAR_OOS,23,DeepForest-style,all_nrmse,9
+MAR_OOS,23,SAITS-style,all_nrmse,4
+MAR_OOS,23,TabImpute (2025),all_nrmse,1
+MAR_OOS,23,Ours,all_nrmse,2
+MAR_OOS,23,GAIN-style,continuous_nmae,10
+MAR_OOS,23,MIWAE-style,continuous_nmae,4
+MAR_OOS,23,VIME-style,continuous_nmae,5
+MAR_OOS,23,XGBoost-adapter,continuous_nmae,7
+MAR_OOS,23,LightGBM-adapter,continuous_nmae,8
+MAR_OOS,23,NGBoost-adapter,continuous_nmae,6
+MAR_OOS,23,DeepForest-style,continuous_nmae,9
+MAR_OOS,23,SAITS-style,continuous_nmae,1
+MAR_OOS,23,TabImpute (2025),continuous_nmae,3
+MAR_OOS,23,Ours,continuous_nmae,2
+MAR_OOS,23,GAIN-style,continuous_nrmse,10
+MAR_OOS,23,MIWAE-style,continuous_nrmse,4
+MAR_OOS,23,VIME-style,continuous_nrmse,9
+MAR_OOS,23,XGBoost-adapter,continuous_nrmse,7
+MAR_OOS,23,LightGBM-adapter,continuous_nrmse,5
+MAR_OOS,23,NGBoost-adapter,continuous_nrmse,6
+MAR_OOS,23,DeepForest-style,continuous_nrmse,8
+MAR_OOS,23,SAITS-style,continuous_nrmse,2
+MAR_OOS,23,TabImpute (2025),continuous_nrmse,1
+MAR_OOS,23,Ours,continuous_nrmse,3
+MAR_OOS,37,GAIN-style,all_nmae,10
+MAR_OOS,37,MIWAE-style,all_nmae,8
+MAR_OOS,37,VIME-style,all_nmae,9
+MAR_OOS,37,XGBoost-adapter,all_nmae,5
+MAR_OOS,37,LightGBM-adapter,all_nmae,7
+MAR_OOS,37,NGBoost-adapter,all_nmae,6
+MAR_OOS,37,DeepForest-style,all_nmae,4
+MAR_OOS,37,SAITS-style,all_nmae,3
+MAR_OOS,37,TabImpute (2025),all_nmae,1
+MAR_OOS,37,Ours,all_nmae,2
+MAR_OOS,37,GAIN-style,all_nrmse,1
+MAR_OOS,37,MIWAE-style,all_nrmse,5
+MAR_OOS,37,VIME-style,all_nrmse,10
+MAR_OOS,37,XGBoost-adapter,all_nrmse,6
+MAR_OOS,37,LightGBM-adapter,all_nrmse,9
+MAR_OOS,37,NGBoost-adapter,all_nrmse,7
+MAR_OOS,37,DeepForest-style,all_nrmse,8
+MAR_OOS,37,SAITS-style,all_nrmse,4
+MAR_OOS,37,TabImpute (2025),all_nrmse,3
+MAR_OOS,37,Ours,all_nrmse,2
+MAR_OOS,37,GAIN-style,continuous_nmae,6
+MAR_OOS,37,MIWAE-style,continuous_nmae,4
+MAR_OOS,37,VIME-style,continuous_nmae,5
+MAR_OOS,37,XGBoost-adapter,continuous_nmae,8
+MAR_OOS,37,LightGBM-adapter,continuous_nmae,10
+MAR_OOS,37,NGBoost-adapter,continuous_nmae,9
+MAR_OOS,37,DeepForest-style,continuous_nmae,7
+MAR_OOS,37,SAITS-style,continuous_nmae,2
+MAR_OOS,37,TabImpute (2025),continuous_nmae,1
+MAR_OOS,37,Ours,continuous_nmae,3
+MAR_OOS,37,GAIN-style,continuous_nrmse,1
+MAR_OOS,37,MIWAE-style,continuous_nrmse,5
+MAR_OOS,37,VIME-style,continuous_nrmse,10
+MAR_OOS,37,XGBoost-adapter,continuous_nrmse,6
+MAR_OOS,37,LightGBM-adapter,continuous_nrmse,9
+MAR_OOS,37,NGBoost-adapter,continuous_nrmse,7
+MAR_OOS,37,DeepForest-style,continuous_nrmse,8
+MAR_OOS,37,SAITS-style,continuous_nrmse,4
+MAR_OOS,37,TabImpute (2025),continuous_nrmse,3
+MAR_OOS,37,Ours,continuous_nrmse,2
+MAR_OOS,53,GAIN-style,all_nmae,10
+MAR_OOS,53,MIWAE-style,all_nmae,8
+MAR_OOS,53,VIME-style,all_nmae,6
+MAR_OOS,53,XGBoost-adapter,all_nmae,2
+MAR_OOS,53,LightGBM-adapter,all_nmae,4
+MAR_OOS,53,NGBoost-adapter,all_nmae,1
+MAR_OOS,53,DeepForest-style,all_nmae,3
+MAR_OOS,53,SAITS-style,all_nmae,5
+MAR_OOS,53,TabImpute (2025),all_nmae,7
+MAR_OOS,53,Ours,all_nmae,9
+MAR_OOS,53,GAIN-style,all_nrmse,10
+MAR_OOS,53,MIWAE-style,all_nrmse,4
+MAR_OOS,53,VIME-style,all_nrmse,1
+MAR_OOS,53,XGBoost-adapter,all_nrmse,7
+MAR_OOS,53,LightGBM-adapter,all_nrmse,8
+MAR_OOS,53,NGBoost-adapter,all_nrmse,6
+MAR_OOS,53,DeepForest-style,all_nrmse,9
+MAR_OOS,53,SAITS-style,all_nrmse,5
+MAR_OOS,53,TabImpute (2025),all_nrmse,3
+MAR_OOS,53,Ours,all_nrmse,2
+MAR_OOS,53,GAIN-style,continuous_nmae,10
+MAR_OOS,53,MIWAE-style,continuous_nmae,4
+MAR_OOS,53,VIME-style,continuous_nmae,3
+MAR_OOS,53,XGBoost-adapter,continuous_nmae,6
+MAR_OOS,53,LightGBM-adapter,continuous_nmae,8
+MAR_OOS,53,NGBoost-adapter,continuous_nmae,5
+MAR_OOS,53,DeepForest-style,continuous_nmae,7
+MAR_OOS,53,SAITS-style,continuous_nmae,2
+MAR_OOS,53,TabImpute (2025),continuous_nmae,1
+MAR_OOS,53,Ours,continuous_nmae,9
+MAR_OOS,53,GAIN-style,continuous_nrmse,10
+MAR_OOS,53,MIWAE-style,continuous_nrmse,5
+MAR_OOS,53,VIME-style,continuous_nrmse,1
+MAR_OOS,53,XGBoost-adapter,continuous_nrmse,8
+MAR_OOS,53,LightGBM-adapter,continuous_nrmse,7
+MAR_OOS,53,NGBoost-adapter,continuous_nrmse,6
+MAR_OOS,53,DeepForest-style,continuous_nrmse,9
+MAR_OOS,53,SAITS-style,continuous_nrmse,4
+MAR_OOS,53,TabImpute (2025),continuous_nrmse,2
+MAR_OOS,53,Ours,continuous_nrmse,3
+MAR_OOS,71,GAIN-style,all_nmae,10
+MAR_OOS,71,MIWAE-style,all_nmae,8
+MAR_OOS,71,VIME-style,all_nmae,9
+MAR_OOS,71,XGBoost-adapter,all_nmae,3
+MAR_OOS,71,LightGBM-adapter,all_nmae,4
+MAR_OOS,71,NGBoost-adapter,all_nmae,5
+MAR_OOS,71,DeepForest-style,all_nmae,2
+MAR_OOS,71,SAITS-style,all_nmae,7
+MAR_OOS,71,TabImpute (2025),all_nmae,1
+MAR_OOS,71,Ours,all_nmae,6
+MAR_OOS,71,GAIN-style,all_nrmse,10
+MAR_OOS,71,MIWAE-style,all_nrmse,3
+MAR_OOS,71,VIME-style,all_nrmse,5
+MAR_OOS,71,XGBoost-adapter,all_nrmse,7
+MAR_OOS,71,LightGBM-adapter,all_nrmse,8
+MAR_OOS,71,NGBoost-adapter,all_nrmse,9
+MAR_OOS,71,DeepForest-style,all_nrmse,6
+MAR_OOS,71,SAITS-style,all_nrmse,4
+MAR_OOS,71,TabImpute (2025),all_nrmse,1
+MAR_OOS,71,Ours,all_nrmse,2
+MAR_OOS,71,GAIN-style,continuous_nmae,10
+MAR_OOS,71,MIWAE-style,continuous_nmae,4
+MAR_OOS,71,VIME-style,continuous_nmae,5
+MAR_OOS,71,XGBoost-adapter,continuous_nmae,7
+MAR_OOS,71,LightGBM-adapter,continuous_nmae,8
+MAR_OOS,71,NGBoost-adapter,continuous_nmae,9
+MAR_OOS,71,DeepForest-style,continuous_nmae,6
+MAR_OOS,71,SAITS-style,continuous_nmae,2
+MAR_OOS,71,TabImpute (2025),continuous_nmae,1
+MAR_OOS,71,Ours,continuous_nmae,3
+MAR_OOS,71,GAIN-style,continuous_nrmse,10
+MAR_OOS,71,MIWAE-style,continuous_nrmse,4
+MAR_OOS,71,VIME-style,continuous_nrmse,5
+MAR_OOS,71,XGBoost-adapter,continuous_nrmse,7
+MAR_OOS,71,LightGBM-adapter,continuous_nrmse,8
+MAR_OOS,71,NGBoost-adapter,continuous_nrmse,9
+MAR_OOS,71,DeepForest-style,continuous_nrmse,6
+MAR_OOS,71,SAITS-style,continuous_nrmse,3
+MAR_OOS,71,TabImpute (2025),continuous_nrmse,2
+MAR_OOS,71,Ours,continuous_nrmse,1

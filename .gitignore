@@ -1,11 +1,18 @@
-# Generated results, environments and caches
-outputs/
 tmp/
+outputs/
+generated/
 .venv/
 __pycache__/
 *.pyc
-generated/
-tools/
-# Acquire third-party data from its publisher; do not add new raw files here.
+*.pt
+*.pkl
+*.npz
 data/raw/*
 !data/raw/.gitkeep
+
+# Locally expanded, SHA-verified frozen metadata
+/metadata/units/factor_table.csv
+/metadata/units/canonical_codec_document.json
+/metadata/units/percent_cells.csv
+/metadata/units/inventory_verification.json
+/metadata/units/unit_metadata_manifest.json

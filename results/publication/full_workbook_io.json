@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "scope": "Independent full-workbook IO, fixed-source, canonical/native/encoded and fresh-state lineage verification; no accuracy evaluation",
+  "selected": "semantic_joint_router",
+  "shape": [
+    262,
+    231
+  ],
+  "observed_model_entries": 19447,
+  "imputed_model_entries": 41075,
+  "test_entries": 0,
+  "accuracy_metrics_computed": false,
+  "unknown_ground_truth_available": false,
+  "source_fixed_float_bytes_exact": true,
+  "native": {
+    "feasible_groups": 762,
+    "infeasible_groups": 24,
+    "failed_feasible_groups": 0,
+    "maximum_feasible_closure_residual": 1.1102230246251565e-15
+  },
+  "encoded": {
+    "encoded_violating_source_rows": 0,
+    "fixed_source_rows_for_review": 0,
+    "sum_equals_one_required": false,
+    "fixed_values_repaired": false
+  },
+  "encoded_family_row_checks": 6550,
+  "xlsx": {
+    "Completed data": {
+      "numeric_cells_byteexact": 60522,
+      "missing_cells_preserved": 0,
+      "row_ids_verified": 262,
+      "feature_headers_verified": 231
+    },
+    "Original entries": {
+      "numeric_cells_byteexact": 19447,
+      "missing_cells_preserved": 41075,
+      "row_ids_verified": 262,
+      "feature_headers_verified": 231
+    },
+    "Entry origin": {
+      "numeric_cells_byteexact": 0,
+      "missing_cells_preserved": 0,
+      "row_ids_verified": 262,
+      "feature_headers_verified": 231
+    }
+  },
+  "factor_exception": [
+    {
+      "row_index": 261,
+      "row_id": "valp",
+      "feature_index": 23,
+      "feature": "waste_collection_coverage_total_percent_of_population",
+      "original_source_cell": "City dataset!AF263",
+      "completed_sheet_cell": "Y263",
+      "raw_per_canonical_divisor": 100.0,
+      "original_source_value": 94.6
+    }
+  ],
+  "fresh_original_bank_batches": 3,
+  "old_fitted_cache_reused": false,
+  "source_workbook_unchanged": true
+}

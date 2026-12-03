@@ -1,19 +1,14 @@
-# Project Manifest
+# Final manuscript source and results manifest
 
-## Core Files
+| Material | Location | Integrity record |
+|---|---|---|
+| Final production model and canonical callbacks | `code/`, `config/final_model.json` | `SOURCE_MANIFEST.json` |
+| Compatibility entry points and final defaults | `run.py`, `run_consensus.py`, `config/` | `RELEASE_MANIFEST.json` |
+| Frozen unit metadata | `metadata/units/frozen_metadata.zip` | `prepare_metadata.py` verifies five expanded file SHAs |
+| Complete publication numbers | `results/publication/` | `publication_numbers_manifest.json` and `RELEASE_VERIFICATION.json` |
+| Final workflow | `assets/figures/workflow.pdf`, `workflow.png` | `RELEASE_VERIFICATION.json` |
+| Formal research implementations | `research_archive/` | Original-byte source manifest; full author archive required for experiment execution |
+| Expanded source/results tree | this repository after metadata preparation | `RELEASE_MANIFEST.json` |
+| Compressed Git transport tree | this repository before metadata preparation | `GIT_PAYLOAD_MANIFEST.json` |
 
-- `run.py`
-- `config/default.json`
-- `assets/figures/ecowaste_pccm_overview.jpeg`
-- `src/ecowaste_pccm/data.py`
-- `src/ecowaste_pccm/model.py`
-- `src/ecowaste_pccm/constraints.py`
-- `src/ecowaste_pccm/metrics.py`
-- `src/ecowaste_pccm/pipeline.py`
-- `data/raw/What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx`
-- `requirements.txt`
-
-## Scope
-
-Running `python run.py` produces the completed workbook, split-safe holdout
-metrics, feature dictionary, and ranked audit queue.
+First run `python -B prepare_metadata.py`, then `python -B run_final.py --preflight`. This checks source/metadata integrity and imports; it does not fit the model or regenerate the experiment tables. Publisher inputs, fitted expert banks and optional comparison environments are separate from this compact release. Dataset and third-party terms remain separate from the project MIT licence.

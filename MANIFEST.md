@@ -5,7 +5,8 @@
 | Final production model and canonical callbacks | `code/`, `config/final_model.json` | `SOURCE_MANIFEST.json` |
 | Compatibility entry points and final defaults | `run.py`, `run_consensus.py`, `config/` | `RELEASE_MANIFEST.json` |
 | Frozen unit metadata | `metadata/units/frozen_metadata.zip` | `prepare_metadata.py` verifies five expanded file SHAs |
-| Complete publication numbers | `results/publication/` | `publication_numbers_manifest.json` and `RELEASE_VERIFICATION.json` |
+| Historical publication snapshot | `results/publication/` | Original 86b1 manifest and preserved legacy release proof |
+| Current reference-comparator supplement | `results/comparator_validity_20261204/` | `SUMMARY_MANIFEST.json` and compact independent audits |
 | Final workflow | `assets/figures/workflow.pdf`, `workflow.png` | `RELEASE_VERIFICATION.json` |
 | Formal research implementations | `research_archive/` | Original-byte source manifest; full author archive required for experiment execution |
 | Expanded source/results tree | this repository after metadata preparation | `RELEASE_MANIFEST.json` |

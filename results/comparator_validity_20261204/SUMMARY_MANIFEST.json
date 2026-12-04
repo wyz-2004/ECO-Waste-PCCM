@@ -1,0 +1,313 @@
+{
+  "status": "prepared_verified_summary_overlay",
+  "parent_commit": "d7073e3d2b75b1328a67735402c502ec84d72135",
+  "scope": "Prespecified reference and matched comparisons, full historical retention, no original-algorithm claims for legacy constructions.",
+  "files": [
+    {
+      "path": "results/comparator_validity_20261204/additional_unchanged_aggregate.csv",
+      "bytes": 1328,
+      "sha256": "10115c3568b3ddada94e029de719f1324c95e53b16d936e7ba9219d311564153"
+    },
+    {
+      "path": "results/comparator_validity_20261204/additional_unchanged_by_seed.csv",
+      "bytes": 6092,
+      "sha256": "5f171f377927674ac88c14025f55c95a7ffafd76b411716cbaba32955d9da56a"
+    },
+    {
+      "path": "results/comparator_validity_20261204/cross_all_by_seed.csv",
+      "bytes": 91237,
+      "sha256": "f046cbe28d28544c53265d14fe213e2128f5ce3cec83d0a901c7e8560e486537"
+    },
+    {
+      "path": "results/comparator_validity_20261204/cross_reference_aggregate.csv",
+      "bytes": 7457,
+      "sha256": "4c7c7268615b8a417c95d0861d8c6d025d8deabf1a0a29988de5ae0703a2b5d3"
+    },
+    {
+      "path": "results/comparator_validity_20261204/cross_reference_by_seed.csv",
+      "bytes": 45412,
+      "sha256": "24f6e99f9a8fe59a062b688ebefc9ce2b974edb51a49601dfc389d4b5b79868b"
+    },
+    {
+      "path": "results/comparator_validity_20261204/cross_reference_overall.csv",
+      "bytes": 641,
+      "sha256": "6bb6a058387cab53c8fc7328ada9903eba68bd67838224c9bf43bc4020e32bc4"
+    },
+    {
+      "path": "results/comparator_validity_20261204/diffputer/diagnosis.json",
+      "bytes": 7735,
+      "sha256": "5e8b1757fc9826b7914d3f34469c7e96db4e5fad2a14c73268bb9bc34f39d084"
+    },
+    {
+      "path": "results/comparator_validity_20261204/diffputer/diagnostic_group_distributions.csv",
+      "bytes": 2177,
+      "sha256": "8ef7201596df4d4b79275c400976ffd38f8eca1ba21690ad38bb3b572adc133e"
+    },
+    {
+      "path": "results/comparator_validity_20261204/diffputer/per_em_diagnostics.csv",
+      "bytes": 38911,
+      "sha256": "ed1f0805fe5131382bd2aec9067340a3360088e134028a93739aa1d2be40fed5"
+    },
+    {
+      "path": "results/comparator_validity_20261204/diffputer/per_seed_diagnostics.csv",
+      "bytes": 7995,
+      "sha256": "55933d7fe73a99699acb461bc1e0fe9f9a83787650b52f76dbf4daf72fc67280"
+    },
+    {
+      "path": "results/comparator_validity_20261204/method_identity_map.json",
+      "bytes": 3617,
+      "sha256": "86752b31052b62f2ee1c3eb7414e5f59aeac976604ee8445e8952241be3d2c5b"
+    },
+    {
+      "path": "results/comparator_validity_20261204/paired_continuous_20000.csv",
+      "bytes": 2225,
+      "sha256": "e50a049c074b76bfb0dad9c4734598fbb7d2dde3f76dab884b01020f3135e030"
+    },
+    {
+      "path": "results/comparator_validity_20261204/pcat_aggregate.csv",
+      "bytes": 1779,
+      "sha256": "1c3bdb9da76f1b6d8a40c7d26789ba0e8b3e99269c2c2fed06adc8689d0c33a9"
+    },
+    {
+      "path": "results/comparator_validity_20261204/pcat_by_seed.csv",
+      "bytes": 22853,
+      "sha256": "68ab37d1746de1f7b609b5438217ab4574ce39d8c5f43ed21316350e9033a908"
+    },
+    {
+      "path": "results/comparator_validity_20261204/prespecified_display_policy.json",
+      "bytes": 4045,
+      "sha256": "590b05c457708a1171ab98f92368d7be2569275123ecff68c1959ae5fb0a186d"
+    },
+    {
+      "path": "results/comparator_validity_20261204/primary_all_by_seed.csv",
+      "bytes": 124871,
+      "sha256": "8d8af02293eb6a41a6d3d9950edcd8e98a3869e346aa559b28a1d593f706323f"
+    },
+    {
+      "path": "results/comparator_validity_20261204/primary_reference_aggregate.csv",
+      "bytes": 4696,
+      "sha256": "1dc95d5e566cac1a3ab92291d6b1955635bd2fea4e134337c92feb3c983e6ed7"
+    },
+    {
+      "path": "results/comparator_validity_20261204/primary_reference_by_seed.csv",
+      "bytes": 58768,
+      "sha256": "3192b95bd43faa5ca5160dcae6e05b2b2c4b14d419d895c325f82e2740b540f7"
+    },
+    {
+      "path": "results/comparator_validity_20261204/README.md",
+      "bytes": 3844,
+      "sha256": "a271ceab1db2a9127ff8a6129e7fdd7161cc0aab1db3e5b8d3809d1d80c7671f"
+    },
+    {
+      "path": "results/comparator_validity_20261204/reference_protocol.json",
+      "bytes": 55035,
+      "sha256": "3562af1c2c326740ba7f0c702b8866b330cabc0fbaa01dab7e20d9287bf50412"
+    },
+    {
+      "path": "results/comparator_validity_20261204/reference_registry.json",
+      "bytes": 7788,
+      "sha256": "e39449748fe1423e65b9b0b940cc508aff7d1c41594b16761528cf57ea2c685a"
+    },
+    {
+      "path": "results/comparator_validity_20261204/tabimpute_context_scope.json",
+      "bytes": 916,
+      "sha256": "55e9f8195e6f6aba359a20bade8d672090b8633f526b3ca0ab642d675272bdba"
+    },
+    {
+      "path": "results/comparator_validity_20261204/third_party_reference_sources.json",
+      "bytes": 11975,
+      "sha256": "e36eae6c29ef615814ec9731533924a8d9112f273b12adee602829544ad33677"
+    },
+    {
+      "path": "results/comparator_validity_20261204/verification/cdf80.json",
+      "bytes": 1456,
+      "sha256": "dd20b7a77a9cfaa347407f183f845ad6237f25d1acf2601878a4cc0e65cc53e8"
+    },
+    {
+      "path": "results/comparator_validity_20261204/verification/pcat80.json",
+      "bytes": 1332,
+      "sha256": "15b64f3d7d8e587cdf2e5fbaca7c5233b6576e4dd73534c83de46ae61405a880"
+    },
+    {
+      "path": "results/comparator_validity_20261204/verification/reference200.json",
+      "bytes": 1915,
+      "sha256": "38d7ec5170040cd5c5a7311773440f4e870fa48cfce5b726a93c16940fe937b2"
+    },
+    {
+      "path": "results/comparator_validity_20261204/verification/tables.json",
+      "bytes": 42269,
+      "sha256": "24be2654255fce8f3bfbda16465d95dea5284025380ccfc84da6a5f8d2883ca2"
+    }
+  ],
+  "source_columns_removed": {
+    "results/comparator_validity_20261204/primary_all_by_seed.csv": [
+      "source_CSV",
+      "record"
+    ],
+    "results/comparator_validity_20261204/primary_reference_by_seed.csv": [
+      "source_CSV",
+      "record"
+    ],
+    "results/comparator_validity_20261204/primary_reference_aggregate.csv": [],
+    "results/comparator_validity_20261204/cross_all_by_seed.csv": [
+      "source_CSV",
+      "record"
+    ],
+    "results/comparator_validity_20261204/cross_reference_by_seed.csv": [
+      "source_CSV",
+      "record"
+    ],
+    "results/comparator_validity_20261204/cross_reference_aggregate.csv": [],
+    "results/comparator_validity_20261204/cross_reference_overall.csv": [],
+    "results/comparator_validity_20261204/paired_continuous_20000.csv": [],
+    "results/comparator_validity_20261204/additional_unchanged_by_seed.csv": [
+      "source_CSV"
+    ],
+    "results/comparator_validity_20261204/additional_unchanged_aggregate.csv": [],
+    "results/comparator_validity_20261204/pcat_by_seed.csv": [
+      "source_CSV"
+    ],
+    "results/comparator_validity_20261204/pcat_aggregate.csv": [],
+    "results/comparator_validity_20261204/diffputer/per_seed_diagnostics.csv": [
+      "source_CSV",
+      "workdir",
+      "worker_log"
+    ],
+    "results/comparator_validity_20261204/diffputer/per_em_diagnostics.csv": [],
+    "results/comparator_validity_20261204/diffputer/diagnostic_group_distributions.csv": []
+  },
+  "author_source_sha256": {
+    "results/comparator_validity_20261204/primary_all_by_seed.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/primary_all_by_seed.csv",
+      "sha256": "7404e808f7e4f72936cd4e2d960d17c04a47ad576f11cd332af6bd4ce36bb9e2",
+      "row_count": 540
+    },
+    "results/comparator_validity_20261204/primary_reference_by_seed.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/primary_reference_by_seed.csv",
+      "sha256": "e278d76767ae6f8915239d4b044ad4ce160c062b236b96d1a98b0e24c93a951a",
+      "row_count": 220
+    },
+    "results/comparator_validity_20261204/primary_reference_aggregate.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/primary_reference_aggregate.csv",
+      "sha256": "90a3a794e7fd9416b009f54b07686221b1819e934c2bdcbec1d72c2cb7b20301",
+      "row_count": 22
+    },
+    "results/comparator_validity_20261204/cross_all_by_seed.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/cross_all_by_seed.csv",
+      "sha256": "979374ed4af91807ca51f335a7b806bbcbcef788b876c4142bd706d42430449b",
+      "row_count": 420
+    },
+    "results/comparator_validity_20261204/cross_reference_by_seed.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/cross_reference_by_seed.csv",
+      "sha256": "55564dcc8a588ecc3100ef25f0caebda8084880a424760bdca21087bf6a576a2",
+      "row_count": 180
+    },
+    "results/comparator_validity_20261204/cross_reference_aggregate.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/cross_reference_aggregate.csv",
+      "sha256": "f7a7bb2dfc5b5328c2ce985fe4ba51610745144419ba75fcbeb9bf80676c9d3b",
+      "row_count": 36
+    },
+    "results/comparator_validity_20261204/cross_reference_overall.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/cross_reference_overall.csv",
+      "sha256": "85a8b878e441aaa5fcef7f4fc16ea008c41b4d90b803bb8acb608a6f8d08c8fd",
+      "row_count": 6
+    },
+    "results/comparator_validity_20261204/paired_continuous_20000.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/paired_continuous_20000.csv",
+      "sha256": "2a27765842c044b67bdd611ce9a2e55af38d98b908438963614a082a8c019f34",
+      "row_count": 12
+    },
+    "results/comparator_validity_20261204/additional_unchanged_by_seed.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/additional_unchanged_by_seed.csv",
+      "sha256": "93cf360837a1aa983cc1b8a99c03e0c1faeebc9360b459bdf08f1dc60439ba6a",
+      "row_count": 30
+    },
+    "results/comparator_validity_20261204/additional_unchanged_aggregate.csv": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/additional_unchanged_aggregate.csv",
+      "sha256": "134b6bc9191f35d5195d97f0d40c91ab8b37d76e47c26706714950d50533125e",
+      "row_count": 6
+    },
+    "results/comparator_validity_20261204/pcat_by_seed.csv": {
+      "path": "outputs/comparator_validity_20261204/primary_pcat/by_seed.csv",
+      "sha256": "d71656081755f659b66ebed8f89c155b05acd96ceb5ed6a194dc28fa1d735c2e",
+      "row_count": 80
+    },
+    "results/comparator_validity_20261204/pcat_aggregate.csv": {
+      "path": "outputs/comparator_validity_20261204/primary_pcat/aggregate.csv",
+      "sha256": "3a6b9ea6e5c9e2b56e429306b29956343c640183881a22403fcea34a728dfdd5",
+      "row_count": 8
+    },
+    "results/comparator_validity_20261204/diffputer/per_seed_diagnostics.csv": {
+      "path": "outputs/comparator_validity_20261204/diffputer/per_seed_diagnostics.csv",
+      "sha256": "75da6ade098efe8acc8b6ae90d7798400a56058172c21ed3b00d181cb820c83f",
+      "row_count": 20
+    },
+    "results/comparator_validity_20261204/diffputer/per_em_diagnostics.csv": {
+      "path": "outputs/comparator_validity_20261204/diffputer/per_em_diagnostics.csv",
+      "sha256": "a5ab5cfc8e14e3a128ea8202fd1af81af32024c503692026217a24f5a775c81a",
+      "row_count": 200
+    },
+    "results/comparator_validity_20261204/diffputer/diagnostic_group_distributions.csv": {
+      "path": "outputs/comparator_validity_20261204/diffputer/diagnostic_group_distributions.csv",
+      "sha256": "3991642779b0fb5bc5b0cf6b7112e2a4c7f012d7c4aa49c6624d8c6c44874c11",
+      "row_count": 16
+    },
+    "results/comparator_validity_20261204/reference_protocol.json": {
+      "path": "outputs/comparator_validity_20261204/reference_protocol.json",
+      "sha256": "3562af1c2c326740ba7f0c702b8866b330cabc0fbaa01dab7e20d9287bf50412"
+    },
+    "results/comparator_validity_20261204/reference_registry.json": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/reference_registry.json",
+      "sha256": "e39449748fe1423e65b9b0b940cc508aff7d1c41594b16761528cf57ea2c685a"
+    },
+    "results/comparator_validity_20261204/prespecified_display_policy.json": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/overrides/reproducibility/comparator_validity/prespecified_display_policy.json",
+      "sha256": "590b05c457708a1171ab98f92368d7be2569275123ecff68c1959ae5fb0a186d"
+    },
+    "code/comparator_validity_20261204/standard_adapters.py": {
+      "path": "code/comparator_validity_20261204/standard_adapters.py",
+      "sha256": "1f8528240ab3190e28fd824603075e7083041bc51a17dd2127299360370faaac"
+    },
+    "code/comparator_validity_20261204/reference_runner.py": {
+      "path": "code/comparator_validity_20261204/reference_runner.py",
+      "sha256": "420ba593d11221563e3cdea162a15f05275d17e0cb3682549c454f9987ba16a7"
+    },
+    "code/comparator_validity_20261204/reference_io_continuation.py": {
+      "path": "code/comparator_validity_20261204/reference_io_continuation.py",
+      "sha256": "ad3ccca5c22b851d12dd10874805b4176fdc047234bf3134f4375c7b57ea33ca"
+    },
+    "code/comparator_validity_20261204/processing_controls_and_cdf.py": {
+      "path": "code/comparator_validity_20261204/processing_controls_and_cdf.py",
+      "sha256": "623d4f7b367e3289285d7e0e03e243962693c29507eefa9f2c26187b9c15259e"
+    },
+    "code/comparator_validity_20261204/test_standard_adapters.py": {
+      "path": "code/comparator_validity_20261204/test_standard_adapters.py",
+      "sha256": "8e28d771908faa6298f66b16f15292badbb13310bd39a9e9f85a85b30e7c8eb2"
+    },
+    "code/comparator_validity_20261204/test_reference_runner.py": {
+      "path": "code/comparator_validity_20261204/test_reference_runner.py",
+      "sha256": "29a6ffdd9e88c8c2e2ef38bb331aef9a03c366213d914129e0e002265e465919"
+    },
+    "tools/comparator_validity_20261204/fetch_official_packages.py": {
+      "path": "tools/comparator_validity_20261204/fetch_official_packages.py",
+      "sha256": "9b1383ec92e7b9febb1d365c66a6ef0e8c8e4b9dc417bdc6b226f4123aee6b64"
+    },
+    "results/comparator_validity_20261204/verification/reference200.json": {
+      "path": "outputs/comparator_validity_20261204/independent_numeric_audit/audit.json",
+      "sha256": "b25ecfe8319a9cc55140e286ef612d58e0f8167c03d683706571c7089167eb28"
+    },
+    "results/comparator_validity_20261204/verification/pcat80.json": {
+      "path": "outputs/comparator_validity_20261204/primary_pcat/independent_numeric_audit/audit.json",
+      "sha256": "6a16da6cd87e793ca71d7b6d9a410a23ce2851c8fcb2cc84d653960195657ef6"
+    },
+    "results/comparator_validity_20261204/verification/cdf80.json": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/figure_work/qa/independent_data_check.json",
+      "sha256": "4b0ef9fbf2cdbc760aaa21bfa2b06bb9dc09421028c6a67ba627bab1c11475ec"
+    },
+    "results/comparator_validity_20261204/verification/tables.json": {
+      "path": "els-cas-templates/editorial/comparator_validity_20261204/qa/table_numeric_independent.json",
+      "sha256": "3e9c9ebb655e2ef0235d31e4ca2ba1d0263250c3fd2d12d4f6a8e603a0b4e43e"
+    }
+  },
+  "core_model_sha256": "370a9baf4b6ac22c2b423c3c2a6b66442a860dddf9d45678b8265b649fe18893"
+}

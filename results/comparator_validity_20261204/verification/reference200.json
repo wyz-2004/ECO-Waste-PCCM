@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "tasks_verified": 50,
+  "method_rows_independently_recomputed": 200,
+  "primary_rows": 80,
+  "cross_rows": 120,
+  "maximum_run_metric_difference": 0.0,
+  "maximum_aggregate_mean_SD_difference": 1.7763568394002505e-15,
+  "native_validation": "Independent primal closure/bounds/fixed and weighted-projection KKT dual-interval certificate at original1e-10 tolerance; no repeated original projection or solver call. Nonclosure cells independently checked under parent log/affine inverse and original bound rules.",
+  "checks": [
+    {
+      "name": "exact_frozen_50x4_completion_before_truth_load",
+      "passed": true
+    },
+    {
+      "name": "fresh_fit_receipts_and_immutable_raw_U",
+      "passed": true
+    },
+    {
+      "name": "independent_fit_only_canonical_transform_reconstruction",
+      "passed": true
+    },
+    {
+      "name": "same_masks_source17g_fixed_bytes_and_all_target_denominators",
+      "passed": true
+    },
+    {
+      "name": "all_four_source_readback_metrics_recomputed",
+      "passed": true
+    },
+    {
+      "name": "independent_native_primal_and_KKT_objective_check",
+      "passed": true
+    },
+    {
+      "name": "both_protocol_perseed_means_and_sampleSDs",
+      "passed": true
+    },
+    {
+      "name": "reference_library_identity_no_old_local_substitution",
+      "passed": true
+    },
+    {
+      "name": "original_unit_tag_amendment_and_newstudy_registration_separate",
+      "passed": true
+    }
+  ],
+  "script_sha256": "1f97172b0e1a72f7c92fafd4348a3f6955d59af692e442975f42ae8365d68682",
+  "scope": "Independent numerical verification of the new references only. Does not rerun Ours/old controls or select parameters from test results.",
+  "author_evidence_sha256": "b25ecfe8319a9cc55140e286ef612d58e0f8167c03d683706571c7089167eb28",
+  "author_evidence_role": "Read-only audit evidence. Not a portable full-experiment reproduction certificate."
+}

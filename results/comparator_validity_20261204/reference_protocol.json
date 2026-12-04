@@ -1,0 +1,1150 @@
+{
+  "status": "preregistered_before_synthetic_smoke_or_reference_fit",
+  "study_id": "faithful-reference-comparators-20261204-v1",
+  "methods": [
+    "Reference-MissForest",
+    "Reference-SoftImpute-r18",
+    "Reference-SoftImpute-r30",
+    "Reference-IterativeExtraTrees"
+  ],
+  "tasks": [
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_11",
+      "protocol": "legacy_cells",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_11_masks.npz",
+      "mask_file_sha256": "9ce8537e4038b70be7460e5d3054529aeac2d5161ab232ab10571dd26675e857",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "2b8e9dcc21a1d9e8e8e4b590d7b87d87902e0e540d1a4abafc1e505da39cd3be",
+      "fixed_array_sha256_bytes": "5f3667250a3d3e8cab929fdb8549732b1d2f53e141a4436d459274ecdb19e385",
+      "test_array_sha256_typed": "e382ba7d08f51f70bf6611ce2abfd7dd83649d24593715bc2c3be71df9611b83",
+      "fixed_array_sha256_typed": "729ada0ea12d3d8147f0ee43853440f9d309a7db246b5700d9e5c48d1611398d",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3772,
+      "continuous_test_cells": 1181,
+      "fixed_cells": 15675,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_11_preprocessing.csv",
+        "sha256": "4dbb3ad20c97a7fe040632d7cd1d288d457909e874cd79cb64f213e1a4cd3c18",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_23",
+      "protocol": "legacy_cells",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_23_masks.npz",
+      "mask_file_sha256": "4e59cfcdea629caab97fb4abf18254860f2268b8de9af8d0a06f815b6be9adc9",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "c11922aa0266a8c7bf2d5369cf324783eb6b3985abf341f41dd39336f899f45c",
+      "fixed_array_sha256_bytes": "017d080b62e8bd252083ee0efdd5ed0fa01c2f6256b9ea94ba1e230e5b8776fa",
+      "test_array_sha256_typed": "eb54ee7bfcada682581e9a94edd5a3af2b8dc97b47707e8c4a86725a06f1f22c",
+      "fixed_array_sha256_typed": "9743ac2925d2ed4bfd30ec5800a9f5c533ee293a5f7866671681f334e7f6979c",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3876,
+      "continuous_test_cells": 1173,
+      "fixed_cells": 15571,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_23_preprocessing.csv",
+        "sha256": "af13c218c6445f2101c1d3ad976b326f532bfe24c3bbd11dd63e5c7f9c3dc96a",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_37",
+      "protocol": "legacy_cells",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_37_masks.npz",
+      "mask_file_sha256": "10a2db90a998c3f8a2d6696b06d4a773cfeaf2e4484d5554fc46ab98001d3b98",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "9347cc2c98bb4ba8baf98666a66ca93995e928efc90ff12ac428a66016d0cabc",
+      "fixed_array_sha256_bytes": "8830839db0b1e8d80b0d61e8495a2f31d4302ae46377a44462d4e78526e55d36",
+      "test_array_sha256_typed": "4dac9573ad5ab2ab1f538a958000238bdcbc9a1bf707930e3b7b4c6654563905",
+      "fixed_array_sha256_typed": "68b5da8eddbea0bb94b2f78b126c2fbf6030ec705604e365a2055b1ccd5cfc2c",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3774,
+      "continuous_test_cells": 1153,
+      "fixed_cells": 15673,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_37_preprocessing.csv",
+        "sha256": "95b1d9f6a2dd42aef89c3d35de7267ac54e8e9e704e8a2cc1e05b0ba1407481c",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_53",
+      "protocol": "legacy_cells",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_53_masks.npz",
+      "mask_file_sha256": "49640e2309f089c3aacf6455d64c3a85c5bfa1acaaf303f4b9f4d7e6e72ddfdf",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "d8e07f44e9487113b027e1a0a3b323ece17e4d8fe7f1eae1f273e39363f05406",
+      "fixed_array_sha256_bytes": "e2020c2ee0a116ef8853249127ce053222b45cae80fb30cc234c3fd307fbe20b",
+      "test_array_sha256_typed": "23401deea2c1ed27e7e9c2d867c825aacfab5f9f7725117a6b6cb9a1599d372c",
+      "fixed_array_sha256_typed": "de68858cdbdb8d98d49a08c309db4549db2b9894f4b9a37696a3b8fc20c3590e",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3720,
+      "continuous_test_cells": 1111,
+      "fixed_cells": 15727,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_53_preprocessing.csv",
+        "sha256": "8a448a8422466f5290e3ed5997de3ac70acd0d8b94ea029ed07a5903d16a228d",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_71",
+      "protocol": "legacy_cells",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_71_masks.npz",
+      "mask_file_sha256": "8803afc53c24c012973f19190513117ba6e3c868e5c0a6a561ce2201010f8a19",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "619ae1e70687fbc1d1d5f03b243fd498fa9ef7b6ad69b6cd669ddffb4f691eb0",
+      "fixed_array_sha256_bytes": "80de2384bdb8c28d715c8a770a0402723d7cc9a641b6815e790636cbda68a90b",
+      "test_array_sha256_typed": "395ba4854c0c2cc397a343362c7d85a73fd4ac7bef0465e8b97c8a825fb422fa",
+      "fixed_array_sha256_typed": "ab24839d90e2570d52e494b957969304adb4368c34deaf0e2521c344b9bc28ff",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3868,
+      "continuous_test_cells": 1164,
+      "fixed_cells": 15579,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_71_preprocessing.csv",
+        "sha256": "2c9b21855181f1c17dfaa849ca524f742d05c543339c61d1abd9a8da334e3567",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_89",
+      "protocol": "legacy_cells",
+      "seed": 89,
+      "model_seed": 106,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_89_masks.npz",
+      "mask_file_sha256": "04b90d5f684a9457bb802bb197bd4ba4939796ed037b24588d05eea8aedbd170",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "b33ceee58821c8e45df56fb440e6155bcb9ba45e25374cdea3411be378205e4b",
+      "fixed_array_sha256_bytes": "767738e9a27dc801cd2e50e31a94069cf5286d7fc11f72f8bf23b0d532683ab9",
+      "test_array_sha256_typed": "6464bba91048d3b20ddfece352593b840375033c05bcb2b583736e381513a9f2",
+      "fixed_array_sha256_typed": "215c16bb74854b1fe071c7c56e20e372b1a168d3a52f8a4274b307ac95af4843",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3801,
+      "continuous_test_cells": 1159,
+      "fixed_cells": 15646,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_89_preprocessing.csv",
+        "sha256": "a06b531da891a848dc28423ad07c0b4d913751df08a1b5d471a9cbfaba15e737",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_107",
+      "protocol": "legacy_cells",
+      "seed": 107,
+      "model_seed": 124,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_107_masks.npz",
+      "mask_file_sha256": "d2f93cd7715d16d676c6983817588d5cdcd25d580faad76713f0407a453d994d",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "125d636d0ff460754e3e67e9ea5d3074a47e32e654d52c93a88d8f224034994a",
+      "fixed_array_sha256_bytes": "50907f5fe04ece4598c2f06ad5029623ab413799121f5e9f68ea7b3f3659c9cd",
+      "test_array_sha256_typed": "e4f0ab652548bb54c5f640b863053173955d2f8ac5b23b8c7d1dae9fde98d9a3",
+      "fixed_array_sha256_typed": "36b22e47c04fa097c5ec5cc25c1ddd526ec586c743f54abf44a8910251c96253",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3820,
+      "continuous_test_cells": 1190,
+      "fixed_cells": 15627,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_107_preprocessing.csv",
+        "sha256": "866cf2a1b2e0e7d6e5cf3db7eb0ce723d94862376911dfb54c7305a68df47f19",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_131",
+      "protocol": "legacy_cells",
+      "seed": 131,
+      "model_seed": 148,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_131_masks.npz",
+      "mask_file_sha256": "653e9e8ce51565c99d06b8fd7e6d65ac525140c527d5a935640a593055b726c0",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "5806fa65562fc043578c4f2727cf8aeaf932456c406a33e345490b76f1b92ff6",
+      "fixed_array_sha256_bytes": "5ca000ee4b86302b89335cf3702edad9618f3943786bd71d0d42a15c09a3cd17",
+      "test_array_sha256_typed": "69f546b521a633dfcd75358df029bf03cbd141b1829c3fc4c0150949aa021230",
+      "fixed_array_sha256_typed": "d2585e7e6172d5fe06a3d966ffab07b20f9a253abab9a719c4c0aa42d91458bd",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3784,
+      "continuous_test_cells": 1134,
+      "fixed_cells": 15663,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_131_preprocessing.csv",
+        "sha256": "d93e09bb1252f274d69d57ee0ebbd03d496b5804b0f695aa9940bbcbddffbb2e",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_149",
+      "protocol": "legacy_cells",
+      "seed": 149,
+      "model_seed": 166,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_149_masks.npz",
+      "mask_file_sha256": "75065cc32d43cd9147def2daeaf9ff691958b69e47b6131937ee451faa00a49f",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "69cec46777198318caf3f52b90df7283ed89a7a60e50e80460b24241bb647735",
+      "fixed_array_sha256_bytes": "d38b41d673ae5a140322588ec21dfd335e6ab42875232bea0f8f2c57ef8e8f88",
+      "test_array_sha256_typed": "7919a0d6a35774bb5a6b5a8d96262fe84f8c4fad67d31ba160565552226e1385",
+      "fixed_array_sha256_typed": "61304d5a0a8c7d9353a37d95ff0db13a5fb1aecdfc61a1a5c391160a78ac687b",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3731,
+      "continuous_test_cells": 1130,
+      "fixed_cells": 15716,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_149_preprocessing.csv",
+        "sha256": "0760fd0dc8fbf8652089ce85ee37eb5362f98fd84e47b9e28a105ee5714fc0de",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "legacy_cells_173",
+      "protocol": "legacy_cells",
+      "seed": 173,
+      "model_seed": 190,
+      "mask_path": "outputs/supplemental_20261030/protocol/legacy_cells_173_masks.npz",
+      "mask_file_sha256": "1e55bc653063ba8c8736d522f67d8e871d533f81d6725ad201d750039cc33bed",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "443e4fdb8f2d5269123b1a7c9c46cfb02d551e5782cc8212db0b8b4c618c6b30",
+      "fixed_array_sha256_bytes": "2a9694ca41364d1adbc913651e6f2f4fc240ffd05b5aeb00cecbcf6f542bc5f5",
+      "test_array_sha256_typed": "dc13607467c74ec348460303eee946b3e218527cf6ea34385bddaca504a2863f",
+      "fixed_array_sha256_typed": "1ba230ce3e2b500c58a7335649c5f1d86f80c2790500e80f96ffcd16b2964c96",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3827,
+      "continuous_test_cells": 1155,
+      "fixed_cells": 15620,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/legacy_cells_173_preprocessing.csv",
+        "sha256": "f740d1a00092400dcbbd25dd6db9cf7a11e624a13017d37e97bc08264ca540c4",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_11",
+      "protocol": "source_grouped",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_11_masks.npz",
+      "mask_file_sha256": "c84c55041d0807f87695ea48deebb1ddac9d74276f9f8cd1efce7de323b78ee1",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "3a014913e2db809bf24d44123791d4f4fc10a7028bfb231d1f408170100e8462",
+      "fixed_array_sha256_bytes": "444677e9da5e7147765970906580b21ef937f44a7f76b0c011899bb7b5277bd1",
+      "test_array_sha256_typed": "6713bbe056d84d55a020005e6bf1c7e643f9f7265d3ec001f4b510d6960e511c",
+      "fixed_array_sha256_typed": "556c0a2156afcad8d834ee2e600676d0d5389c1a4dc0d48d6c2d51ac12d54ead",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3955,
+      "continuous_test_cells": 1184,
+      "fixed_cells": 15492,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_11_preprocessing.csv",
+        "sha256": "e653fd4bef890647a3880d2173fdbce801cb33b0ca81ba6d6e7dc2c830ff2f5c",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_23",
+      "protocol": "source_grouped",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_23_masks.npz",
+      "mask_file_sha256": "12307528d129cc9e3b97a6e79c5d8d455dca8e00f4c75824e06d4a4f23ee7b33",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "4de5c3e1be8b140792b3390bd13780e539f58a8c21298e4d9fe20564093bc762",
+      "fixed_array_sha256_bytes": "fbbf587fcb52ec14d6cddbf5a1a5bb0d4282bdfc818965fdc3cdbbb78937a81e",
+      "test_array_sha256_typed": "14bffa5c40d8cd726466ffa7285cfe956e1669f64894f33d086b695fe9bf74f1",
+      "fixed_array_sha256_typed": "582ecb42fffe2a7e831e7ef0ae0582dbc8c896500d7d0aec8709fe5e15391bb3",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3730,
+      "continuous_test_cells": 1141,
+      "fixed_cells": 15717,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_23_preprocessing.csv",
+        "sha256": "98eb0c972ef127bc73e386931ba4f9f7d1c4efe6f30ebd8a6e442dfcc0e0b86d",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_37",
+      "protocol": "source_grouped",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_37_masks.npz",
+      "mask_file_sha256": "3176e113136a568a713b808cbca92069a9b4e78f38a4e56d6270d2141e727ee7",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "2c4a20eb2f9bf9ce5a51c1dee9b34e9c72f2b10394ce679a499249577bc5ee45",
+      "fixed_array_sha256_bytes": "e1ad1cfd02ba4e757a39591054077d7f4484b2199e28dbda45f2aa7e3aa3f40e",
+      "test_array_sha256_typed": "4220ab6c0611caef7db3df0f436871b9c0b441048ff0e28b05316a116b603584",
+      "fixed_array_sha256_typed": "4b52a4f50f37099fa61c74e5fa149c69178667a73d368ece26eb957f9e6d14cd",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3655,
+      "continuous_test_cells": 1137,
+      "fixed_cells": 15792,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_37_preprocessing.csv",
+        "sha256": "efcb28839b4b6783cd344704d7a42b9381c61d2d9929395b4f52f75d40e9b791",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_53",
+      "protocol": "source_grouped",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_53_masks.npz",
+      "mask_file_sha256": "319a403675b2faf3da36c83e3d6111ce006e3bed03bd664177ddec10ee0d7c54",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "9451336af4d5dd747e46550eea363328d1b19ee55a4b04743036234233f2cf8f",
+      "fixed_array_sha256_bytes": "3fc7de6240ae492ef0a6393d7b57fd426c638fb5a8c034296a60a2ddc5fd0c00",
+      "test_array_sha256_typed": "9a7324c993092dc782969eacbcc92aafb2e41a0c6ba24cc9d3da8ea9c14e6bd3",
+      "fixed_array_sha256_typed": "d41b2ce55549a17cdfcfc0a588d434e13a2722ca857f961b6303915fdf419c66",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3761,
+      "continuous_test_cells": 1159,
+      "fixed_cells": 15686,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_53_preprocessing.csv",
+        "sha256": "2dec5975503e3efb8ddc2042a78b7d49017b68e69301a066477b0b625b0b5f24",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_71",
+      "protocol": "source_grouped",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_71_masks.npz",
+      "mask_file_sha256": "65af16b89d940828cd5411723510b2983c8ce46247bba770ce881b4972014c85",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "216ab485c75b6728cb5195cb30330d8ae40b0173e6278443574db9aae270367d",
+      "fixed_array_sha256_bytes": "c50cb86dd18fd0046107a88a19bca9c0aa21193a76579177cac201b8cbeb8046",
+      "test_array_sha256_typed": "64e9e107dec3ac336a408853fc96ecba466eef2599d4029de0e7accac077b2b7",
+      "fixed_array_sha256_typed": "0269c6f61944263ff68c465ac2853a38ade9661d7ce21cbdb2ef884f46d960b1",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3868,
+      "continuous_test_cells": 1216,
+      "fixed_cells": 15579,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_71_preprocessing.csv",
+        "sha256": "bbc26d662a9023a6d22c517f00aff9844206c69fac94398eea3f9b6601de1900",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_89",
+      "protocol": "source_grouped",
+      "seed": 89,
+      "model_seed": 106,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_89_masks.npz",
+      "mask_file_sha256": "dd51a12c0f3687d0d0d005b56a454b7c8ae16d38baf2b00f5d82ddde28255f9b",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "d160e2565e94b13c013e79d476d4ae2b7608ee5f9b3e126601f8f8cbdb4438d9",
+      "fixed_array_sha256_bytes": "46ec69eba79099a0d813e5b2c85d6acd85983127eafbc598d40d776fabc1d9d5",
+      "test_array_sha256_typed": "3673e1b6b0a80d270a3d9b4e9dd909b242a7e91b2b167d5c7e9c251c1230f43d",
+      "fixed_array_sha256_typed": "1c779d9d92ae9b99187416c4dbf4f0f1616c2421d53513f8e8fb73ebcf669de6",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3871,
+      "continuous_test_cells": 1202,
+      "fixed_cells": 15576,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_89_preprocessing.csv",
+        "sha256": "337a3170173b1d3ab49ad4c638035bcc444fa72c8544dfaab21814886b62a15c",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_107",
+      "protocol": "source_grouped",
+      "seed": 107,
+      "model_seed": 124,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_107_masks.npz",
+      "mask_file_sha256": "c37c013864ca112c4cd3dca91dc993c837fbb7cebbdd0dbb673eb6429674391f",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "2c490dc9dde8761d764c0145c1d2a77fb2191b34bea72a1d876c1b94fe43ed2b",
+      "fixed_array_sha256_bytes": "1db1f14ce35789109e49643424307b6b0aab4e3f5eeaeb050167aee37fe925ec",
+      "test_array_sha256_typed": "c49f53f2b197717affc20c0a473807ea7ea39d69653d03e41cb248b139df7022",
+      "fixed_array_sha256_typed": "011859c9ab751cc0de4a70c1147acaee3ba60dd1f8dc87bd3a18da630fa3d946",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3907,
+      "continuous_test_cells": 1147,
+      "fixed_cells": 15540,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_107_preprocessing.csv",
+        "sha256": "4a779967f0139081bbc6ee55c62d0950892d44942866f814c82a012d5e2ddaf8",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_131",
+      "protocol": "source_grouped",
+      "seed": 131,
+      "model_seed": 148,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_131_masks.npz",
+      "mask_file_sha256": "91cef168a1c7323f4535a36c47f3ef7447ef8f214b6cf564b4535244ec526ecd",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "dbf008d44bb300a4c39b34cff9cace4350e813863f81e22a53cf7ef34cb77660",
+      "fixed_array_sha256_bytes": "054e8c2d3f221ad55f1d3eb836073138b5b3a970c97489f1f18fbadc29f25e62",
+      "test_array_sha256_typed": "3aac2d3b04feda280560e71140bc7828018c1a8aef71ccb95b7352598b082985",
+      "fixed_array_sha256_typed": "d4ea1e6496b0baff308870a8276880fa100390382db245e75ee688aa46c08a57",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3655,
+      "continuous_test_cells": 1158,
+      "fixed_cells": 15792,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_131_preprocessing.csv",
+        "sha256": "848fc1c919f05ac89d80f2b80fedba09c95bebb2c13b70a8d61ed895339e4df2",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_149",
+      "protocol": "source_grouped",
+      "seed": 149,
+      "model_seed": 166,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_149_masks.npz",
+      "mask_file_sha256": "6d04d27d666fb31fa12257dade29b190645fa00d1a53c4739840397d89103dac",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "b9b976388e45caf6510cb8c4fe7332928eda34e87572ec1aef5cf88b207bdbe0",
+      "fixed_array_sha256_bytes": "846dbc41c88d7579f1deb748b3a695010639f63ece96c10fad4d27d645ba4976",
+      "test_array_sha256_typed": "17bdb6cfb613eed1f14c9d44f8fc37a99e91d7ee8d52f309733544fb2f15f893",
+      "fixed_array_sha256_typed": "462765529db47eebf2b5a6f80d7d23a7a45cda650a512a2ca6a2ab8fe5f7ee9d",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3758,
+      "continuous_test_cells": 1133,
+      "fixed_cells": 15689,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_149_preprocessing.csv",
+        "sha256": "c7a61741f5773faf830026a36b07e8e2762e1a5e023495b8d8b447935cf07a99",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "primary",
+      "stem": "source_grouped_173",
+      "protocol": "source_grouped",
+      "seed": 173,
+      "model_seed": 190,
+      "mask_path": "outputs/supplemental_20261030/protocol/source_grouped_173_masks.npz",
+      "mask_file_sha256": "cc133acb4b007c9ac7f56f18df230858765729d1e400b0abef5b9858cba70cb8",
+      "mask_archive_keys": [
+        "test",
+        "train"
+      ],
+      "test_array_sha256_bytes": "6340731fe55d3ad5ad497c232f8d34138c980924c280fe8599cf4229f7f5c6a5",
+      "fixed_array_sha256_bytes": "70a8a4a9c19884df1ce07b5a31a1f03897972ea8dae993f28d98fc939c12d6e3",
+      "test_array_sha256_typed": "9d33a1f86a122e7da367cd2327d45272cedce65e4784fa6e2f2c9d101ead933c",
+      "fixed_array_sha256_typed": "65501d6376ab2d3276e2d293fcc15a94c840d15ec811f58b2fd1cf60ea9edb41",
+      "observed_array_sha256_typed": "a257a7fa3deb844cb8fdf7f3c1353cbbcaa5428085c344a29124bb672971f572",
+      "shape": [
+        262,
+        231
+      ],
+      "test_cells": 3768,
+      "continuous_test_cells": 1168,
+      "fixed_cells": 15679,
+      "original_preprocessing_identity_only": {
+        "path": "outputs/supplemental_20261030/protocol/source_grouped_173_preprocessing.csv",
+        "sha256": "3200540ceae20a32ad1df7122e0f8294ee52ef24b51f118b115886f251cba7ee",
+        "new_canonical_transforms_must_be_refitted": true
+      },
+      "new_evaluation": "Same unit canonical schema -> canonical_split(test,fit_mask=fixed) -> canonical_sanitize; never use old fitted centre/scale/divisor."
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_IS_11",
+      "mechanism": "MNAR",
+      "split": "IS",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_IS_11_masks.npz",
+      "mask_file_sha256": "95dffcaf5a43c54b4354358dc7745e8b23edb90d411ebd5b25a00a5afd440f50",
+      "test_array_sha256_typed": "589849d1d739db6404fca57a4cadda2028b066992c5903a144783153da5b89b3",
+      "fixed_array_sha256_typed": "f10aa38d60a3d982f4916fadb889512f9248a1eb40898192258cc997b965251a",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MNAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_OOS_11",
+      "mechanism": "MNAR",
+      "split": "OOS",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_OOS_11_masks.npz",
+      "mask_file_sha256": "525a278a21d3effecbfac5badd0b891ff3ad8be9800e597a7ad5d6978a496f03",
+      "test_array_sha256_typed": "38ae0fd04937a6da047a9825dc3795ea831ec866399930c8dda70fa409b254c3",
+      "fixed_array_sha256_typed": "9eabbad68aa08f207916818ccfeff18420be5eb916161e3c82d7884a965249c3",
+      "test_cells": 763,
+      "fixed_cells": 18684,
+      "protocol": "MNAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_IS_11",
+      "mechanism": "MCAR",
+      "split": "IS",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_IS_11_masks.npz",
+      "mask_file_sha256": "3e6f529d9403a2680ad8cbafb1bd47235deccfbaeaaff351a6a3f9dc887a42ce",
+      "test_array_sha256_typed": "c30fcadd79726f10d7aa1e8da07eece479ad8ad20d0dd980c2e7799e1da98f13",
+      "fixed_array_sha256_typed": "8c17c0383b0bd1e55769049dd85101d6ad564d4612ded38ac36d6fa538c50d9d",
+      "test_cells": 3788,
+      "fixed_cells": 15659,
+      "protocol": "MCAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_OOS_11",
+      "mechanism": "MCAR",
+      "split": "OOS",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_OOS_11_masks.npz",
+      "mask_file_sha256": "613c2f19085a911e80fe127de86c79f75de2bfab46806484ba6dd9fe48d17269",
+      "test_array_sha256_typed": "07def2ca4f618545299b8db1779445884f91b52596cf6579b01069eaf09b94b1",
+      "fixed_array_sha256_typed": "d3b451fc64b1bdc3c9864f5b8e72136db9c81a461d85b89a68e97723bd175198",
+      "test_cells": 754,
+      "fixed_cells": 18693,
+      "protocol": "MCAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_IS_11",
+      "mechanism": "MAR",
+      "split": "IS",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_IS_11_masks.npz",
+      "mask_file_sha256": "ad2dd0892df2e0e648bed36cdb37c8bb7f0ed7abfcafe8e902d9af221967186a",
+      "test_array_sha256_typed": "5841aaf037caeef0f3d16a4be3359241275a7d141ecc25ed34009d11569bed01",
+      "fixed_array_sha256_typed": "ab67a1a171006d9fc9957434e3181a07f7232f65413837a00c51689943e45683",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_OOS_11",
+      "mechanism": "MAR",
+      "split": "OOS",
+      "seed": 11,
+      "model_seed": 28,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_OOS_11_masks.npz",
+      "mask_file_sha256": "e7b596a0c247d716c77d5df226d58eb9dbb59cfa2314600d4c6c26213c64a637",
+      "test_array_sha256_typed": "d6279da73bcdd025753e61d101dd7ae16c7a89659c71b2a05334d46136d5e2f7",
+      "fixed_array_sha256_typed": "692b2d3fe04c5c151f54c088067f4706861791150d4ee3b96b0002b2232cf73e",
+      "test_cells": 763,
+      "fixed_cells": 18684,
+      "protocol": "MAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_IS_23",
+      "mechanism": "MNAR",
+      "split": "IS",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_IS_23_masks.npz",
+      "mask_file_sha256": "f1add26ba58fcaaf94d851f7f27208c22eb21ab56e22fd08d78876bff9374f46",
+      "test_array_sha256_typed": "ed9a9318237dd9e8bcc589b87ab109ae34a5248a8d88b70c3c3d001b8c9be047",
+      "fixed_array_sha256_typed": "fb3f0d62c914c08a841bf14328ace03d6ceb09496e3e058358551020246d0798",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MNAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_OOS_23",
+      "mechanism": "MNAR",
+      "split": "OOS",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_OOS_23_masks.npz",
+      "mask_file_sha256": "07f83aba9b4e1a85e306d8cec6a95c39814d29e7e6b9157760dac138b920997e",
+      "test_array_sha256_typed": "6136d4e0d430c1a9b726d73dc65bcbfdf8c6058586e87dcb8216dd41162c8373",
+      "fixed_array_sha256_typed": "3340e750b9d501066bcd7f7a534dd7e76732483d114d101daf30210a3867e832",
+      "test_cells": 743,
+      "fixed_cells": 18704,
+      "protocol": "MNAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_IS_23",
+      "mechanism": "MCAR",
+      "split": "IS",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_IS_23_masks.npz",
+      "mask_file_sha256": "4a0a659ea585fc0fa0708cb83933a2b8f50947eb39ea5ef770cdd7b8e0e54b71",
+      "test_array_sha256_typed": "239ff8b3b632524c753a25c27e5a3b2ae8e7dfc1aceb0dd968b696f7de0c7da7",
+      "fixed_array_sha256_typed": "3fcd2a528bb9cad52663b837934222714fbab42773663d780fe9157dbe972105",
+      "test_cells": 3892,
+      "fixed_cells": 15555,
+      "protocol": "MCAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_OOS_23",
+      "mechanism": "MCAR",
+      "split": "OOS",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_OOS_23_masks.npz",
+      "mask_file_sha256": "7dcdafb3f29103254bdb12768addc6b6b8fef2b426db24f4f8bac2dc5aeb7689",
+      "test_array_sha256_typed": "d99eb51ad7d21e8b0b710b448d016175fe651bdf6387dd7981178db8aafbe7af",
+      "fixed_array_sha256_typed": "1782665299f2418ce3220a66bc5c9b8caf98c80c0f621309e42e9fd7208f0868",
+      "test_cells": 788,
+      "fixed_cells": 18659,
+      "protocol": "MCAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_IS_23",
+      "mechanism": "MAR",
+      "split": "IS",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_IS_23_masks.npz",
+      "mask_file_sha256": "d0065da5e510ac1387d404cf97a0cbc2a7ae76ebbc3ee216abc39b483e64aada",
+      "test_array_sha256_typed": "c879caf0bce1de076b2039ad235d51992c4c024e0247dd5db813ec3f63a9eb28",
+      "fixed_array_sha256_typed": "200a0f1ff446e92ea63263add75c99df96f6fff0697def403dce7bca3bc305e0",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_OOS_23",
+      "mechanism": "MAR",
+      "split": "OOS",
+      "seed": 23,
+      "model_seed": 40,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_OOS_23_masks.npz",
+      "mask_file_sha256": "4d5adc58c37fa3c1f416db2aa4afdb51b14e11411c37ae0e6213f53e8783e7d9",
+      "test_array_sha256_typed": "46db032bf49b139c92415f7457b5a66f547b4d06ebd95d3c54711e2c64850553",
+      "fixed_array_sha256_typed": "ac7595fecc5337501c7fad2deadbb45e28393c148a2aa13d33044f9b9a282f69",
+      "test_cells": 743,
+      "fixed_cells": 18704,
+      "protocol": "MAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_IS_37",
+      "mechanism": "MNAR",
+      "split": "IS",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_IS_37_masks.npz",
+      "mask_file_sha256": "ee8294183b1d242cfc4d0e3c46b75937bebd315fd111d7e41051aa80d0618dbd",
+      "test_array_sha256_typed": "81dfde8e5b39ab4bc90b7363cf518418197d1221645553240fc78bd78251611e",
+      "fixed_array_sha256_typed": "4e6047dd52a7d636410638ce12bc4d24b54dd42fcea4716125370a7c38ec97d3",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MNAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_OOS_37",
+      "mechanism": "MNAR",
+      "split": "OOS",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_OOS_37_masks.npz",
+      "mask_file_sha256": "461c1a0066bf120b155111ae425908555100931345c0fd70630b852af2d54ff5",
+      "test_array_sha256_typed": "38b54adec687319d2c715b09e0d36df750f2c05a400d9f32b044ec221158a751",
+      "fixed_array_sha256_typed": "63bcaaa8b6cf86d568de482795eb7bdccc8f5d7e421fb20651048ffd825b2a7f",
+      "test_cells": 764,
+      "fixed_cells": 18683,
+      "protocol": "MNAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_IS_37",
+      "mechanism": "MCAR",
+      "split": "IS",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_IS_37_masks.npz",
+      "mask_file_sha256": "b30ca1b57241f19652920231e517d65fc8f12185405e220b983d88a99aa2b1e1",
+      "test_array_sha256_typed": "9bc3756caff09628ed15ab2d97a09f6a87bfe4e74c5ea9f65647b810ef269858",
+      "fixed_array_sha256_typed": "ddef90829e8a3bbe920f01e329358add0d161d47246a23bf7f09f1c3686d49d4",
+      "test_cells": 3792,
+      "fixed_cells": 15655,
+      "protocol": "MCAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_OOS_37",
+      "mechanism": "MCAR",
+      "split": "OOS",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_OOS_37_masks.npz",
+      "mask_file_sha256": "94ebba103536d2bff70baa657a91e19ce8dbb4e35bc7d7b37fee725c211080ba",
+      "test_array_sha256_typed": "b06792d4720acdf45a266f71abc5fb5b10c589bb5629d7921cfeab7c6a189ca9",
+      "fixed_array_sha256_typed": "2b6f79d320d6703160cbf8764e8894e731b6969642bf8fb4e040420d292eb2c6",
+      "test_cells": 742,
+      "fixed_cells": 18705,
+      "protocol": "MCAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_IS_37",
+      "mechanism": "MAR",
+      "split": "IS",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_IS_37_masks.npz",
+      "mask_file_sha256": "1a428177dc3da22dfa427961e154292167ca84ddd57e894e429f29c80467ddd5",
+      "test_array_sha256_typed": "7d5a938a7eba929582f6f7c272c8ddd7a23e6620e94b70e9b89fef5d04a2801d",
+      "fixed_array_sha256_typed": "a735ce6e8190872e0b7ef97304ede0f2ee71e28af72e1ebf4994a8939b2f47d5",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_OOS_37",
+      "mechanism": "MAR",
+      "split": "OOS",
+      "seed": 37,
+      "model_seed": 54,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_OOS_37_masks.npz",
+      "mask_file_sha256": "67ec84a39cd21470f100af9fb86a977221403a5496a84f33c72a14ffcdf0438a",
+      "test_array_sha256_typed": "efca6107136bde0bcf8dae5f609440256258819a095c5f2415ab8b27c91d432c",
+      "fixed_array_sha256_typed": "53a406430308fe55b8abc20259dbb6d363e5b5ff0f285c92122317ec7c391781",
+      "test_cells": 764,
+      "fixed_cells": 18683,
+      "protocol": "MAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_IS_53",
+      "mechanism": "MNAR",
+      "split": "IS",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_IS_53_masks.npz",
+      "mask_file_sha256": "7f2237823814db0e8938be372284eed847ee8899a59751646e068c9064867c85",
+      "test_array_sha256_typed": "79248c22b620cb64fc367284db43e6c59364983435c3e01e0e256f7965b2a61a",
+      "fixed_array_sha256_typed": "e697b7d2098bba7d0247045ba2d10ad31c81ec7cb4dce3097e737ebb88fa37ee",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MNAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_OOS_53",
+      "mechanism": "MNAR",
+      "split": "OOS",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_OOS_53_masks.npz",
+      "mask_file_sha256": "3eee9d28fca5bfa1bc41c483de6e2a8326d2c76fc7d6fbcdb5ab58672a2cba87",
+      "test_array_sha256_typed": "32307ee36c7bf01586bf37b8e0b1f9e7431acbca484a0b25f30d9203d3da8b72",
+      "fixed_array_sha256_typed": "59c73e830644321859d114473e8c16f6d450e9ce95e986d4f45cf3680c0d6ac6",
+      "test_cells": 801,
+      "fixed_cells": 18646,
+      "protocol": "MNAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_IS_53",
+      "mechanism": "MCAR",
+      "split": "IS",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_IS_53_masks.npz",
+      "mask_file_sha256": "00481d78642a5ad5d83e4c1bd2b4c1658415ebe4bf7a7270809fe904fc87c74f",
+      "test_array_sha256_typed": "e57ffac75f18a3d9c77f7139bd54e9a24e0804c974a9f4f63a5788f77738f09e",
+      "fixed_array_sha256_typed": "d671d6c0c3cf8a2f573e837015d547fc4964d9d29866f3331bc31c125c9abfa4",
+      "test_cells": 3736,
+      "fixed_cells": 15711,
+      "protocol": "MCAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_OOS_53",
+      "mechanism": "MCAR",
+      "split": "OOS",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_OOS_53_masks.npz",
+      "mask_file_sha256": "be7a2b368dd948e98db0f981c8b0e62e4eae1c14729b894ba4456430c420353a",
+      "test_array_sha256_typed": "21ae878cbd5c4b19b1b2fd592698d86a7de32010308d942210845b4b1530c303",
+      "fixed_array_sha256_typed": "24444c3e3498cf3f20be477b2dcb2d76387cdca0573125740ccd3922e4140ced",
+      "test_cells": 820,
+      "fixed_cells": 18627,
+      "protocol": "MCAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_IS_53",
+      "mechanism": "MAR",
+      "split": "IS",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_IS_53_masks.npz",
+      "mask_file_sha256": "82d739f29298cfb07a35cb2f4c5c7321d15a399f3fcff4c11d72f18a6b641e2f",
+      "test_array_sha256_typed": "61b4a3933b85fb0903aea9b010d2740f1ef36dee624c59269d471b912154dbe0",
+      "fixed_array_sha256_typed": "c58b6ad7e4872d32dc96b50a2e8ea79c0acd9a964feceb3cd840027c982b54b5",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_OOS_53",
+      "mechanism": "MAR",
+      "split": "OOS",
+      "seed": 53,
+      "model_seed": 70,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_OOS_53_masks.npz",
+      "mask_file_sha256": "053fa9bf8d258cfa4823ed06ec81cac8a06377768d57287face387d296c91d27",
+      "test_array_sha256_typed": "dabe9ff26465e40588d9597185b697260aa5ffa190f2326d73aab711539be692",
+      "fixed_array_sha256_typed": "c6b433f9f4d7a13737de1dce69fa3bef5c3d9bc517ac2b28c55fe62dd215058c",
+      "test_cells": 801,
+      "fixed_cells": 18646,
+      "protocol": "MAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_IS_71",
+      "mechanism": "MNAR",
+      "split": "IS",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_IS_71_masks.npz",
+      "mask_file_sha256": "108c65d363c8943df75787aa0c2082c6f383337ced949af74c55ebed2967226e",
+      "test_array_sha256_typed": "dcf5b40a2da3c78d26c442adbcb1ea29585055a6db8ec7ff8c223b390fea86b7",
+      "fixed_array_sha256_typed": "a9cc89e091d562e5c1bfe266aef8012dac787719a867b90c01dc06cc05d13188",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MNAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MNAR_OOS_71",
+      "mechanism": "MNAR",
+      "split": "OOS",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MNAR_OOS_71_masks.npz",
+      "mask_file_sha256": "173a829df1471d034b50c7cc2c8a11833163c0ea0e594ecf8b42a12556d4c759",
+      "test_array_sha256_typed": "972fdb3fde6f2675ce2ac0a6207a5c66d3ec66174b13f476d8e7661cf2dda4a7",
+      "fixed_array_sha256_typed": "542ac0cfb690d0958fa5331b84f7d5a9fb660443e483ab6ea12e1850d2c3a3fd",
+      "test_cells": 776,
+      "fixed_cells": 18671,
+      "protocol": "MNAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_IS_71",
+      "mechanism": "MCAR",
+      "split": "IS",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_IS_71_masks.npz",
+      "mask_file_sha256": "c46401f8c06eb7e88116583a9f87a6c9a6c9dc35f1d2197d05293e39c776035a",
+      "test_array_sha256_typed": "ab7105ab083f4f5d5d59c2d3141d78eec2629dc4f7089a1fa9ecd3e88ef13059",
+      "fixed_array_sha256_typed": "b69039cbb57a21dfd0cc0f6fb995858a84507e8aa763d889305c49df5774a15b",
+      "test_cells": 3887,
+      "fixed_cells": 15560,
+      "protocol": "MCAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MCAR_OOS_71",
+      "mechanism": "MCAR",
+      "split": "OOS",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MCAR_OOS_71_masks.npz",
+      "mask_file_sha256": "791ed431f21223c90ac83c016bb3f6872f10072ef8587c8dda61383ad1e4fc98",
+      "test_array_sha256_typed": "db3dcf8de6cb250a0395fa9b5193fef1aec120df68815e0bd4e93fcabd37848f",
+      "fixed_array_sha256_typed": "885ede8afdfd7865d67847d1518e8944f50ef953b5304e3dc1c5b9492e55aae3",
+      "test_cells": 785,
+      "fixed_cells": 18662,
+      "protocol": "MCAR_OOS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_IS_71",
+      "mechanism": "MAR",
+      "split": "IS",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_IS_71_masks.npz",
+      "mask_file_sha256": "646f932efeda6eb7c2fb884ca7347ecf9809ed87c8865ef87426cd4d8fa8f415",
+      "test_array_sha256_typed": "b012c267f5d82f1d5c758afbbc5be7adb52814e66ef8268eb4d9064fcd6cc0a9",
+      "fixed_array_sha256_typed": "db9d757e8afcbb87ee82b97a9c6833b770b1d1ad46b87cc5d9d5e8ba47f0d556",
+      "test_cells": 3809,
+      "fixed_cells": 15638,
+      "protocol": "MAR_IS"
+    },
+    {
+      "cohort": "cross_mechanism_canonical_masks",
+      "stem": "MAR_OOS_71",
+      "mechanism": "MAR",
+      "split": "OOS",
+      "seed": 71,
+      "model_seed": 88,
+      "mask_path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/protocol/MAR_OOS_71_masks.npz",
+      "mask_file_sha256": "8f607c3880d590a40e75f9bd898fa2636ac9625ffe0a27d631d2ce9fb4a11866",
+      "test_array_sha256_typed": "57819bb6599802cded9afecd6a738bebc54b90210d7388a93975e363ef50589a",
+      "fixed_array_sha256_typed": "3b18a28a1cdacf34603ce465e71367dee8dfa68f43a58f79d42604cb3ad3aae1",
+      "test_cells": 776,
+      "fixed_cells": 18671,
+      "protocol": "MAR_OOS"
+    }
+  ],
+  "required_rows": 200,
+  "parent_authorities": {
+    "primary": {
+      "path": "outputs/model_revision_20261203_units/formal/primary/execution_plan.json",
+      "sha256": "091dd47e7cad5110acc139ea65522ca8911834a78874dcd09c83088a309b2a79"
+    },
+    "cross": {
+      "path": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/execution_plan.json",
+      "sha256": "0cb3e566cdada3fc429b8a05595988fa36372dbdb188ea1b8de285712b992cb5"
+    }
+  },
+  "model_seed": "exact parent task.model_seed (outer seed+17)",
+  "common_units": "same immutable canonical codec/map and each exact parent fit-only transforms",
+  "context": {
+    "fields": [
+      "region_id",
+      "income_id",
+      "income_id_2022"
+    ],
+    "encoding": "public vocabulary one-hot, missing explicit class, fully observed appended auxiliary columns",
+    "scored": false,
+    "same_availability_as_Ours": true
+  },
+  "MF": {
+    "library": "missingpy",
+    "version": "0.2.0",
+    "n_estimators": 100,
+    "max_iter": 10,
+    "stopping": "unaltered upstream dual-type rule and return previous iterate",
+    "regressor_max_features": 1.0,
+    "classifier_max_features": "sqrt",
+    "damping": false,
+    "clipping": false
+  },
+  "SI": {
+    "library": "fancyimpute",
+    "version": "0.7.0",
+    "max_rank": [
+      18,
+      30
+    ],
+    "max_iters": 100,
+    "tol": 0.001,
+    "lambda": "official default sigma_max(initial zero-filled training matrix)/50",
+    "initial_fill": "zero",
+    "median_blend": false,
+    "clipping": false,
+    "rank_selection": false
+  },
+  "ET": {
+    "name": "Iterative ExtraTrees",
+    "implementation": "same mixed-type chained/stopping wrapper, sklearn ExtraTreesClassifier and ExtraTreesRegressor replacing RF",
+    "n_estimators": 100,
+    "max_iter": 10,
+    "regressor_max_features": 1.0,
+    "classifier_max_features": "sqrt",
+    "bootstrap": false,
+    "damping": false,
+    "clipping": false
+  },
+  "categorical_encoding": "fixed observations only; affine-normalized categories encoded to discrete class indices and decoded back",
+  "all_missing_columns": "explicit zero in pre-existing canonical normalized coordinates; excluded only from estimator fitting, never excluded from scoring",
+  "output": "new immutable raw/U+source17g+native/fixed replay records, no old local controls overwritten",
+  "no_formal_parameter_selection": true,
+  "source_hashes": {
+    "code/comparator_validity_20261204/standard_adapters.py": "1f8528240ab3190e28fd824603075e7083041bc51a17dd2127299360370faaac",
+    "tools/comparator_validity_20261204/download_manifest.json": "83dfc562de2a4af362cfd10bb549ff88fca757151fe0b3e1853db65acd4c57a8"
+  }
+}

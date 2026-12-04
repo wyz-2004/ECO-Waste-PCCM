@@ -10,9 +10,9 @@ Source units follow the frozen Excel-format/Codebook metadata map. Values enter 
 
 The released model uses the final production configuration recorded in [final_model.json](config/final_model.json). Source integrity and the completed numerical evidence are bound by [RELEASE_VERIFICATION.json](RELEASE_VERIFICATION.json).
 
-Across the two primary ten-mask protocols, Ours has lower means in **seven of eight** metric/protocol comparisons against the strongest admitted controls. Across six canonical cross-mechanism settings, its combined all-entry NMAE/NRMSE mean rank is **1.33** over twelve setting/metric rankings. At a review budget of sixty cells, the formal queue captures **34.8** initially high-error cells on average versus **9.8** for random review.
+In the prespecified reference-and-matched-processing comparison (11 configurations), Ours has the lowest mean for both continuous-field metrics under each of the two primary protocols. This is not a best-over-all-540-outcomes claim: historical construction controls remain in the archive and can be lower for individual metrics. Across the six cross-mechanism settings, the four error measures have different leading configurations; no mean-rank headline is used. At a review budget of sixty cells, the unchanged formal queue captures **34.8** initially high-error cells on average versus **9.8** for random review.
 
-The [publication results](results/publication/) retain all per-seed and aggregate comparisons. See [primary controls](results/publication/primary_control_comparisons.json), [cross-mechanism rank scope](results/publication/cross_ours_summary.json), [formal review](results/publication/audit_summary.csv) and the [numerical manifest](results/publication/publication_numbers_manifest.json). Sample SD, matched seed groups and ranking definitions are recorded with the results. Workflow graphics are provided in [PNG](assets/figures/workflow.png) and [PDF](assets/figures/workflow.pdf); this repository overlay does not include the manuscript text or manuscript PDF.
+The [current reference-comparison supplement](results/comparator_validity_20261204/README.md) contains every prespecified seed summary, the matched categorical-processing controls and the comparator-validity diagnostics. The unchanged [earlier publication snapshot](results/publication/) preserves all construction-control outcomes under their original raw IDs; [the implementation-name map](results/comparator_validity_20261204/method_identity_map.json) distinguishes them from the new `Reference-*` configurations. Neither archive is selected by seed performance. Workflow graphics remain available in [PNG](assets/figures/workflow.png) and [PDF](assets/figures/workflow.pdf). This repository contains no manuscript PDF, raw city workbook or per-cell prediction arrays.
 
 ## Production API
 
@@ -38,6 +38,10 @@ python -B run_final.py --show-entrypoint
 `prepare_metadata.py` restores the five frozen unit metadata files from the checked archive without changing their bytes.
 
 Preflight verifies source integrity, the canonical metadata document, dependencies and selected-model/callback imports. It does not run completion or reproduce experiment tables. `run.py` provides the same preflight interface.
+
+## Reference-comparator source supplement
+
+`code/comparator_validity_20261204/` preserves the evaluated adapter/runner sources. MissForest is the **missingpy 0.2.0 Python implementation**, with API compatibility shims; it is not a claim of running the original R package. SoftImpute uses **fancyimpute 0.7.0**, with fixed ranks 18 and 30 and its default singular-value threshold. Iterative ExtraTrees is an **explicit mixed-type iterative learner wrapper**, not a separately published original imputation implementation. The three released context fields are appended as fully observed, unscored auxiliaries; TabImpute retains its bounded numeric-only context. See the [protocol](results/comparator_validity_20261204/reference_protocol.json) and [third-party source hashes](results/comparator_validity_20261204/third_party_reference_sources.json). These source snapshots do not constitute a newly validated portable end-to-end benchmark launcher; full execution still needs the frozen author archive and separately obtained source data.
 
 ## Formal experiment sources
 

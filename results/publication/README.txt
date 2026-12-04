@@ -1,3 +1,6 @@
+HISTORICAL SNAPSHOT — preserved from commit d7073e3d2b75b1328a67735402c502ec84d72135 before the reference-comparator update.
+This directory retains earlier local-construction raw IDs, scopes and results. It is not the current reference comparison, and its rank1.33/7-of-8 summaries must not be presented as current original-algorithm benchmark claims. No historical numeric file is deleted or replaced. Current results are in ../comparator_validity_20261204/.
+
 Publication staging (canonical-unit formal results only)
 
 Rebuild: Python -B publication_delivery/build_publication_data.py, cwd E:/waste.

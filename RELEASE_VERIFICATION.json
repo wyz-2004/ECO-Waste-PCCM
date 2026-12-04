@@ -1,8 +1,9 @@
 {
   "status": "passed",
-  "scope": "Final production sources and completed publication results; source preflight and pre-existing independent numeric evidence, not a new fit or portable full-experiment reproduction.",
   "selected": "semantic_joint_router",
-  "source_integrity_preflight": {
+  "core_model_source_changed": false,
+  "previous_release_verification": "results/publication/legacy_release_snapshot/RELEASE_VERIFICATION.json",
+  "previous_source_preflight": {
     "status": "passed",
     "checks": 13,
     "report_sha256": "c364c85fe8d922e6e45e2a860ae73a9426440e8d51d107c336d2163e6fc2c905",
@@ -10,84 +11,70 @@
     "source_manifest_sha256": "62d869ab040360712af8c10e4e7a0d6e3303829baa8b6b766aab3b3a324b8079",
     "original_scientific_source_bytes_preserved": true
   },
-  "numeric_audits": {
-    "main410": {
-      "status": "passed",
-      "author_archive_report": "outputs/model_revision_20261203_units/formal/independent_numeric_audit_recovery_v3/audit.json",
-      "report_sha256": "7894b9a14218fbd9a17dcb9873c56018d618125c8cfe45a5126d834d51af2603",
-      "reported_scope": {
-        "tasks_verified": 30,
-        "method_rows_verified": 410,
-        "protocol_method_aggregates_verified": 44,
-        "maximum_aggregate_difference": 0.0
-      }
-    },
-    "external495": {
-      "status": "passed",
-      "author_archive_report": "outputs/model_revision_20261203_units/secondary/external/independent_numeric_audit/audit.json",
-      "report_sha256": "f55fffb981e15488ad287c839a54cd1e524935310c791dd8a8f5bcb4e31a15e7",
-      "reported_scope": {
-        "tasks_verified": 50,
-        "rows_independently_recomputed": 495,
-        "protocol_method_aggregates_verified": 87,
-        "maximum_aggregate_difference": 0.0
-      }
-    },
-    "ablation30": {
-      "status": "passed",
-      "author_archive_report": "outputs/model_revision_20261203_units/formal/ablation/independent_numeric_audit_v2/audit.json",
-      "report_sha256": "a493326f81c2f47f0eaa86009b03c09179c6a7ab6464d79decfa4c2739b273b8",
-      "reported_scope": {
-        "tasks_verified": 10,
-        "states_independently_recomputed": 30
-      }
-    },
-    "audit260": {
-      "status": "passed",
-      "author_archive_report": "outputs/model_revision_20261203_units/formal/audit/independent_numeric_audit_v2/audit.json",
-      "report_sha256": "acc81e638386270ff00b7538954cd1bd7c1f5da79fe0c1b007f9651f584f2c77",
-      "reported_scope": {
-        "metric_states_recomputed": 260,
-        "reveal_records_verified": 3900,
-        "maximum_aggregate_difference": 2.220446049250313e-16
-      }
-    },
-    "full_workbook_IO": {
-      "status": "passed",
-      "author_archive_report": "outputs/model_revision_20261203_units/formal/full_workbook/independent_numeric_audit/audit.json",
-      "report_sha256": "7d6abe3c12a879158c0f99cd27ca8ce1e7146af59451be9c365c14e5295a2fe2",
-      "reported_scope": {
-        "test_entries": 0
-      }
-    },
-    "canonical_cross300": {
-      "status": "passed",
-      "author_archive_report": "outputs/model_revision_20261203_units/formal/cross_mechanism_canonical_masks/independent_numeric_audit/audit.json",
-      "report_sha256": "ea3596747dbb2df02ef991eea0b306e756fadfdf8b426e80238f1a6e84f80503",
-      "reported_scope": {
-        "tasks_verified": 30,
-        "method_rows_verified": 300
-      }
-    }
+  "current_numeric_evidence": {
+    "reference200": "b25ecfe8319a9cc55140e286ef612d58e0f8167c03d683706571c7089167eb28",
+    "pcat80": "6a16da6cd87e793ca71d7b6d9a410a23ce2851c8fcb2cc84d653960195657ef6",
+    "cdf80": "4b0ef9fbf2cdbc760aaa21bfa2b06bb9dc09421028c6a67ba627bab1c11475ec",
+    "tables": "3e9c9ebb655e2ef0235d31e4ca2ba1d0263250c3fd2d12d4f6a8e603a0b4e43e"
   },
-  "publication_results": {
-    "manifest": "results/publication/publication_numbers_manifest.json",
-    "sha256": "86b1d19784f0c8fe0adfcd560fd4feaf54166d45e7112b58a40dba8c93e1efb9",
-    "primary_rows": 380,
-    "additional_rows": 30,
-    "external_rows": 495,
-    "ablation_rows": 30,
-    "review_states": 260,
-    "canonical_cross_rows": 300,
-    "full_workbook": "IO and fixed-value integrity; no accuracy evaluation of naturally missing values"
-  },
-  "workflow_assets_sha256": {
-    "assets/figures/workflow.pdf": "1f55ec2dd80bd40bbd6e5f4ed139e95fff1d8e4fc9ebfeb813533821171a44d4",
-    "assets/figures/workflow.png": "f524b73e102d406009300bae4c2ff0591a1d3a53381582cde9edc1ebb4b9af5b"
-  },
-  "new_model_fits": 0,
-  "new_model_applications": 0,
-  "new_numeric_audits": 0,
+  "current_public_summary_manifest": "results/comparator_validity_20261204/SUMMARY_MANIFEST.json",
   "portable_real_end_to_end_validated": false,
-  "full_frozen_record_archive_included": false
+  "full_frozen_record_archive_included": false,
+  "note": "Selected scientific source bytes are unchanged. New-reference source snapshots and prior numerical audit evidence are included; this is not a claim of a newly executed portable full-benchmark run.",
+  "scope": "Verified local checkout source integrity and selected-model import preflight plus separately completed numerical comparator audits. No new model fit/inference or portable full-benchmark execution during packaging.",
+  "source_integrity_preflight": {
+    "status": "passed",
+    "manifest_files_verified": 122,
+    "selected": "semantic_joint_router",
+    "selected_module_imported": true,
+    "canonical_callbacks_imported_from_single_instance": true,
+    "unit_metadata_signature_matches_formal": true,
+    "packaged_dependency_imports": {
+      "common": "code/supplemental_20261030/common.py",
+      "models": "code/supplemental_20261030/models.py",
+      "suite_core": "code/consensus_suite_20261202/suite_core.py",
+      "protocol_guard": "code/model_revision_20261203/protocol_guard.py",
+      "masked_knn": "code/model_revision_20261203/masked_knn.py",
+      "validation": "code/model_revision_20261203_round2/validation.py",
+      "encoded_projection": "code/model_revision_20261203_round2/encoded_projection.py",
+      "expert_bank": "code/model_revision_20261203_round2/expert_bank.py",
+      "encoded_classifier": "code/model_revision_20261203_round2/encoded_classifier.py",
+      "tree_experts": "code/model_improvement_20261202/tree_experts.py",
+      "ecowaste_core": "code/ecowaste_core.py",
+      "run_experiment": "code/run_experiment.py",
+      "run_topvenue_method_comparison": "code/run_topvenue_method_comparison.py",
+      "ablation_controls": "code/consensus_suite_20261202/ablation_controls.py"
+    },
+    "installed_versions": {
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.7.0",
+      "openpyxl": "3.1.5"
+    },
+    "raw_workbook_opened": false,
+    "canonical_values_converted": false,
+    "expert_fits": 0,
+    "scores_computed": 0,
+    "portable_real_end_to_end_validated": false,
+    "report_sha256": "41b704fa51b915eae22e062fd0219560e9a5d4f01f04f2888dcbe4007bd68292",
+    "actual_scratch_expansion_and_imports": true,
+    "source_manifest_sha256": "62d869ab040360712af8c10e4e7a0d6e3303829baa8b6b766aab3b3a324b8079"
+  },
+  "metadata_preparation": {
+    "status": "passed",
+    "files_verified": 5,
+    "created": [
+      "factor_table.csv",
+      "canonical_codec_document.json",
+      "percent_cells.csv",
+      "inventory_verification.json",
+      "unit_metadata_manifest.json"
+    ],
+    "archive_sha256": "1856b3c7c7eb6f880b6d754a5501d8f796efa9648e62b11416840224f64f55b6",
+    "uncompressed_bytes": 16830276,
+    "model_fits": 0,
+    "report_sha256": "e0f47e7ff6e19398ad48275ee6ea1323c789ceff15284f7e6888e843bed2b3d5"
+  }
 }

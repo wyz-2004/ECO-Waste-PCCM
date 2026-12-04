@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "all_tasks_retained": 20,
+  "all_EM_models_retained": 200,
+  "fits_or_inferences_run_by_this_diagnosis": 0,
+  "metric_recomputation_max_difference": 0.0,
+  "primary_diagnostic_flag": {
+    "criterion": "max(abs(em_9/imputed_half[unknown])) > 1000; any-EM excursions are separately recorded, not substituted for the final-state flag",
+    "threshold": 1000.0,
+    "coordinate": "DiffPuter own visible-only mean/std half-normalized latent coordinates, before canonical physical or source export",
+    "purpose": "Descriptive instability flag only; fixed post-hoc diagnostic separated by observed gap; not a production stopping/clipping rule or fairness subset"
+  },
+  "final_flagged_count": 7,
+  "any_EM_excursion_count": 8,
+  "transient_recovered_tasks": [
+    "legacy_cells_53"
+  ],
+  "final_unflagged_internal_range": [
+    0.791297435760498,
+    70.03997039794922
+  ],
+  "final_flagged_internal_range": [
+    3774.171875,
+    65300428.0
+  ],
+  "confirmed_causal_location": "Large finite values are already present in archived E-step imputed_half arrays. They precede internal affine inverse, parent log inverse, native projection and source-factor export. Later M-steps consume those arrays as training input by source code.",
+  "not_established": "The root trigger within the stochastic score network / conditional sampler is not isolated by these saved arrays. No claim attributes it uniquely to optimizer, initialization, CUDA, insufficient convergence, specific features or intrinsic method ability.",
+  "adaptation_checks": {
+    "visible_mask_and_known_only_outer_scaler": "20/20 independently reproduced",
+    "known_only_internal_scaler": "20/20 bit-exact reproduced",
+    "internal_inverse_once": "200/200 arrays bit-exact; half*2*std+mean",
+    "known_values": "Ten-trial float32 mean incurs <=gamma_10 reduction roundoff; final source fixed values byte-exact",
+    "checkpoints": "200/200 best.pt bytes match per-EM stored SHA; event summaries match",
+    "official_core": "Pinned official commit; main/model/diffusion_utils/dataset equal commit except Git CRLF checkout",
+    "source_pins_and_budgets": "Every20 request/result matches execution and current source registry",
+    "parent_source_inverse": "One parent affine/log inverse in common.to_physical, then per-cell source divisor; four-metric readback independently matches publication exactly",
+    "inverse_overflow": "All seven final-flagged tasks have nonfinite expm1 outputs before native guard; all13 final-unflagged have zero. Existing frozen native guard replaces nonfinite physical candidates with the training-median candidate. This is a downstream containment step, not the original cause or a diagnostic modification."
+  },
+  "trajectories": [
+    {
+      "stem": "legacy_cells_53",
+      "first_excursion_EM_zero_based": 8,
+      "first_excursion_half_max": 2729.047607421875,
+      "training_loss_at_first_excursion": 0.7318235039710999,
+      "next_EM_training_best_loss": 0.9105340838432312,
+      "largest_archived_half_magnitude": 2729.047607421875,
+      "final_half_max": 0.791297435760498,
+      "final_flag": false
+    },
+    {
+      "stem": "legacy_cells_107",
+      "first_excursion_EM_zero_based": 3,
+      "first_excursion_half_max": 25445136384.0,
+      "training_loss_at_first_excursion": 0.713604986667633,
+      "next_EM_training_best_loss": 87630184185856.0,
+      "largest_archived_half_magnitude": 25445136384.0,
+      "final_half_max": 65300428.0,
+      "final_flag": true
+    },
+    {
+      "stem": "legacy_cells_131",
+      "first_excursion_EM_zero_based": 8,
+      "first_excursion_half_max": 1958.9193115234373,
+      "training_loss_at_first_excursion": 0.7059135437011718,
+      "next_EM_training_best_loss": 1.7359355688095093,
+      "largest_archived_half_magnitude": 46094792.0,
+      "final_half_max": 46094792.0,
+      "final_flag": true
+    },
+    {
+      "stem": "source_grouped_23",
+      "first_excursion_EM_zero_based": 6,
+      "first_excursion_half_max": 5683.99462890625,
+      "training_loss_at_first_excursion": 0.7324652671813964,
+      "next_EM_training_best_loss": 9.798523902893066,
+      "largest_archived_half_magnitude": 5170940346368.0,
+      "final_half_max": 79538.1796875,
+      "final_flag": true
+    },
+    {
+      "stem": "source_grouped_71",
+      "first_excursion_EM_zero_based": 7,
+      "first_excursion_half_max": 9201.767578125,
+      "training_loss_at_first_excursion": 0.6597223877906799,
+      "next_EM_training_best_loss": 41.1482810974121,
+      "largest_archived_half_magnitude": 10330.9375,
+      "final_half_max": 3774.171875,
+      "final_flag": true
+    },
+    {
+      "stem": "source_grouped_89",
+      "first_excursion_EM_zero_based": 3,
+      "first_excursion_half_max": 317561.46875,
+      "training_loss_at_first_excursion": 0.7848878502845764,
+      "next_EM_training_best_loss": 340.48016357421875,
+      "largest_archived_half_magnitude": 5884336.5,
+      "final_half_max": 369723.3125,
+      "final_flag": true
+    },
+    {
+      "stem": "source_grouped_107",
+      "first_excursion_EM_zero_based": 3,
+      "first_excursion_half_max": 98472.4453125,
+      "training_loss_at_first_excursion": 0.701077401638031,
+      "next_EM_training_best_loss": 3556.68896484375,
+      "largest_archived_half_magnitude": 10608682.0,
+      "final_half_max": 802667.4375,
+      "final_flag": true
+    },
+    {
+      "stem": "source_grouped_131",
+      "first_excursion_EM_zero_based": 8,
+      "first_excursion_half_max": 15022.0390625,
+      "training_loss_at_first_excursion": 0.7181717753410339,
+      "next_EM_training_best_loss": 273.60260009765625,
+      "largest_archived_half_magnitude": 15022.0390625,
+      "final_half_max": 8731.421875,
+      "final_flag": true
+    }
+  ],
+  "official_and_adaptation_scope": {
+    "official_code_url": "https://github.com/hengruizhang98/DiffPuter/tree/2fa55373655b9e910146d94820fc1012da0dfd75",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9e2ad37b8899366767df9319efc6f4de-Paper-Conference.pdf",
+    "paper_support": "Appendix D.4 fixes hidden dimension1024,50 discrete steps,10 samples and Adam learning rate1e-4. Official CLI defaults20 samples; this frozen run follows paper10. Official source uses10 EM iterations by default.",
+    "declared_adaptations": [
+      "Frozen231-column City numeric/retained-indicator schema instead of repository dataset loader/category-code maps.",
+      "Shared study fit-only canonical robust/log coordinates before DiffPuter visible-only standardization. For non-log columns the two affine normalizations algebraically cancel before internal half scaling, subject to float32 roundoff; log columns remain transformed.",
+      "No full-case donor rows or outer/test labels. Genuine missing plus heldout entries are both unknown, approximately74% of the encoded matrix.",
+      "Zero or undefined internal std replaced by1 using visible data; empty mean0.",
+      "Windows num_workers0 and resumable IO; author model/loss/conditional sampler source unchanged."
+    ]
+  },
+  "interpretation_and_action": [
+    "Treat the enormous DiffPuter paired differences as a numerical-stability/adaptation result for this protocol, not a calibrated measure of scientific capability gap.",
+    "Do not delete seven seeds, clip predictions, select an earlier EM checkpoint by test score, or substitute the13 final-unflagged runs as a fair benchmark.",
+    "If manuscript scope is changed, retain all20 raw scores/diagnostic records and disclose the instability; any stabilization rerun must be a separately frozen protocol rather than replacement of current scores."
+  ],
+  "author_report_sha256": "99aa04107281c3d7537e03dc9fd6e368ab7a6c39cfa4ce86ce5fed2511442956"
+}

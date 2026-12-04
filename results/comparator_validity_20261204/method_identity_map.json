@@ -1,0 +1,132 @@
+{
+  "raw_keys_modified": false,
+  "legacy_ids_are_historical_constructions": true,
+  "mapping": [
+    {
+      "raw_id": "Median",
+      "display": "Median",
+      "scope_or_group": "Median"
+    },
+    {
+      "raw_id": "KNN",
+      "display": "Context-weighted neighbours",
+      "scope_or_group": "Context-weighted neighbours",
+      "short_display": "CWN",
+      "short_display_files": [
+        "ems_tables/current_external.tex"
+      ]
+    },
+    {
+      "raw_id": "MICE",
+      "display": "Chained ridge",
+      "scope_or_group": "Chained ridge",
+      "short_display": "CR",
+      "short_display_files": [
+        "ems_tables/current_external.tex"
+      ]
+    },
+    {
+      "raw_id": "MissForest",
+      "display": "Damped forest",
+      "scope_or_group": "Damped forest",
+      "short_display": "DF",
+      "short_display_files": [
+        "ems_tables/current_external.tex"
+      ]
+    },
+    {
+      "raw_id": "ExtraTrees",
+      "display": "Damped ExtraTrees",
+      "scope_or_group": "Damped ExtraTrees"
+    },
+    {
+      "raw_id": "SoftImpute",
+      "display": "Shrunk SVD--median blend",
+      "scope_or_group": "Shrunk SVD--median blend"
+    },
+    {
+      "raw_id": "SoftImpute-rank30",
+      "display": "Shrunk SVD--median blend",
+      "scope_or_group": "Shrunk SVD--median blend"
+    },
+    {
+      "raw_id": "Low-rank SVD",
+      "display": "SVD--median blend",
+      "scope_or_group": "SVD--median blend"
+    },
+    {
+      "raw_id": "Tuned DAE",
+      "display": "Autoencoder control",
+      "scope_or_group": "Autoencoder control"
+    },
+    {
+      "raw_id": "GAIN-style",
+      "display": "Autoencoder--KNN blend",
+      "scope_or_group": "Autoencoder--KNN blend"
+    },
+    {
+      "raw_id": "DeepForest-style",
+      "display": "Tree-cascade control",
+      "scope_or_group": "Tree-cascade control"
+    },
+    {
+      "raw_id": "SAITS-style",
+      "display": "Feature-attention control",
+      "scope_or_group": "Feature-attention control"
+    },
+    {
+      "raw_id": "MIWAE-style",
+      "display": "Perturbed low-rank blend",
+      "scope_or_group": "Perturbed low-rank blend"
+    },
+    {
+      "raw_id": "VIME-style",
+      "display": "Reconstruction--KNN blend",
+      "scope_or_group": "Reconstruction--KNN blend"
+    },
+    {
+      "raw_id": "XGBoost-adapter",
+      "display": "XGBoost",
+      "scope_or_group": "Limited-column regression controls"
+    },
+    {
+      "raw_id": "LightGBM-adapter",
+      "display": "LightGBM",
+      "scope_or_group": "Limited-column regression controls"
+    },
+    {
+      "raw_id": "NGBoost-adapter",
+      "display": "NGBoost",
+      "scope_or_group": "Limited-column regression controls"
+    },
+    {
+      "raw_id": "TabImpute (2025)",
+      "display": "TabImpute",
+      "scope_or_group": "Author-code comparator; blocked context disclosed in Methods"
+    },
+    {
+      "raw_id": "DiffPuter",
+      "display": "DiffPuter",
+      "scope_or_group": "Separate completed20-run/200-EM numerical-stability diagnosis; no seed exclusion or normal-only performance comparison."
+    }
+  ],
+  "new_reference_ids": [
+    "Reference-MissForest",
+    "Reference-SoftImpute-r18",
+    "Reference-SoftImpute-r30",
+    "Reference-IterativeExtraTrees"
+  ],
+  "matched_processing_ids": [
+    "Pcat(Reference-MissForest)",
+    "Pcat(Reference-SoftImpute-r18)",
+    "Pcat(Reference-SoftImpute-r30)",
+    "Pcat(Reference-IterativeExtraTrees)"
+  ],
+  "headline_primary_configurations": 11,
+  "cross_configurations": 6,
+  "reference_rank_order": [
+    18,
+    30
+  ],
+  "source_mapping_sha256": "fef753b04065aa2f936126dd9f66002ec0f309259f897745823d34cc1a7cbea7"
+}

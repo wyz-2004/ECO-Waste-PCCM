@@ -1,0 +1,1404 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "passed_numeric_evidence_independent_numeric_audit",
+      "passed": true
+    },
+    {
+      "name": "passed_numeric_evidence_independent_numeric_audit",
+      "passed": true
+    },
+    {
+      "name": "passed_numeric_evidence_qa",
+      "passed": true
+    },
+    {
+      "name": "generator_results_ready_only_not_used_as_oracle",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_publication_delivery/data/city_by_seed.csv",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_publication_delivery/data/city_aggregate.csv",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_publication_delivery/data/cross_by_seed.csv",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/verification.json",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/revision_plan.json",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/primary_standard/by_seed.csv",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/cross_standard/by_seed.csv",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/primary_pcat/by_seed.csv",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/primary_pcat/completion.json",
+      "passed": true
+    },
+    {
+      "name": "generator_source_pin_outputs/comparator_validity_20261204/diffputer/per_seed_diagnostics.csv",
+      "passed": true
+    },
+    {
+      "name": "primary_and_additional_source_cohorts_separated",
+      "passed": true
+    },
+    {
+      "name": "current_primary_11by20_raw_ID_universe",
+      "passed": true
+    },
+    {
+      "name": "all22_authoritative_aggregate_rows",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Median",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Median_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Median_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Median_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Median_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Ours",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Ours_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Ours_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Ours_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Ours_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Pcat(Reference-IterativeExtraTrees)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-IterativeExtraTrees)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-IterativeExtraTrees)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-IterativeExtraTrees)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-IterativeExtraTrees)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Pcat(Reference-MissForest)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-MissForest)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-MissForest)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-MissForest)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-MissForest)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Pcat(Reference-SoftImpute-r18)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r18)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r18)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r18)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r18)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Pcat(Reference-SoftImpute-r30)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r30)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r30)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r30)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Pcat(Reference-SoftImpute-r30)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Reference-IterativeExtraTrees",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-IterativeExtraTrees_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-IterativeExtraTrees_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-IterativeExtraTrees_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-IterativeExtraTrees_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Reference-MissForest",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-MissForest_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-MissForest_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-MissForest_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-MissForest_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Reference-SoftImpute-r18",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r18_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r18_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r18_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r18_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_Reference-SoftImpute-r30",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r30_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r30_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r30_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_Reference-SoftImpute-r30_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_legacy_cells_TabImpute (2025)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_TabImpute (2025)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_TabImpute (2025)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_TabImpute (2025)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_legacy_cells_TabImpute (2025)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Median",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Median_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Median_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Median_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Median_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Ours",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Ours_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Ours_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Ours_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Ours_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Pcat(Reference-IterativeExtraTrees)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-IterativeExtraTrees)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-IterativeExtraTrees)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-IterativeExtraTrees)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-IterativeExtraTrees)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Pcat(Reference-MissForest)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-MissForest)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-MissForest)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-MissForest)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-MissForest)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Pcat(Reference-SoftImpute-r18)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r18)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r18)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r18)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r18)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Pcat(Reference-SoftImpute-r30)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r30)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r30)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r30)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Pcat(Reference-SoftImpute-r30)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Reference-IterativeExtraTrees",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-IterativeExtraTrees_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-IterativeExtraTrees_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-IterativeExtraTrees_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-IterativeExtraTrees_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Reference-MissForest",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-MissForest_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-MissForest_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-MissForest_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-MissForest_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Reference-SoftImpute-r18",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r18_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r18_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r18_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r18_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_Reference-SoftImpute-r30",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r30_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r30_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r30_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_Reference-SoftImpute-r30_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "ten_shared_seeds_source_grouped_TabImpute (2025)",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_TabImpute (2025)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_TabImpute (2025)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_TabImpute (2025)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "independent_mean_SD_source_grouped_TabImpute (2025)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_11rows_44fullMeanSDcells",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Median_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Median_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Median_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Median_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Median_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-MissForest_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-MissForest_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-MissForest_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-MissForest_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-MissForest_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r18_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r18_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r18_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r18_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r18_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r30_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r30_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r30_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r30_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-SoftImpute-r30_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-IterativeExtraTrees_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-IterativeExtraTrees_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-IterativeExtraTrees_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-IterativeExtraTrees_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Reference-IterativeExtraTrees_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_TabImpute (2025)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_TabImpute (2025)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_TabImpute (2025)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_TabImpute (2025)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_TabImpute (2025)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-MissForest)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-MissForest)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-MissForest)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-MissForest)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-MissForest)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r18)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r18)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r18)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r18)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r18)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r30)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r30)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r30)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r30)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-SoftImpute-r30)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-IterativeExtraTrees)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-IterativeExtraTrees)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-IterativeExtraTrees)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-IterativeExtraTrees)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Pcat(Reference-IterativeExtraTrees)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Ours_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Ours_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Ours_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Ours_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_Ours_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_rank_order_note_no_rank_column",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_11rows_44fullMeanSDcells",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Median_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Median_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Median_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Median_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Median_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-MissForest_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-MissForest_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-MissForest_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-MissForest_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-MissForest_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r18_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r18_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r18_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r18_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r18_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r30_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r30_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r30_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r30_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-SoftImpute-r30_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-IterativeExtraTrees_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-IterativeExtraTrees_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-IterativeExtraTrees_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-IterativeExtraTrees_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Reference-IterativeExtraTrees_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_TabImpute (2025)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_TabImpute (2025)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_TabImpute (2025)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_TabImpute (2025)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_TabImpute (2025)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-MissForest)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-MissForest)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-MissForest)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-MissForest)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-MissForest)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r18)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r18)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r18)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r18)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r18)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r30)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r30)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r30)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r30)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-SoftImpute-r30)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-IterativeExtraTrees)_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-IterativeExtraTrees)_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-IterativeExtraTrees)_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-IterativeExtraTrees)_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Pcat(Reference-IterativeExtraTrees)_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Ours_name_citation_block_order",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Ours_all_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Ours_all_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Ours_continuous_nmae_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_Ours_continuous_nrmse_roundedSD_exactmin_bold",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_rank_order_note_no_rank_column",
+      "passed": true
+    },
+    {
+      "name": "paired_six_rows_not_Diff_extreme_comparison",
+      "passed": true
+    },
+    {
+      "name": "paired_label_Median",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Median_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Median_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Median_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Median_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_label_Reference-MissForest",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-MissForest_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-MissForest_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-MissForest_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-MissForest_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_label_Reference-SoftImpute-r18",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-SoftImpute-r18_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-SoftImpute-r18_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-SoftImpute-r18_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-SoftImpute-r18_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_label_Reference-SoftImpute-r30",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-SoftImpute-r30_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-SoftImpute-r30_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-SoftImpute-r30_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-SoftImpute-r30_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_label_Reference-IterativeExtraTrees",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-IterativeExtraTrees_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-IterativeExtraTrees_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_Reference-IterativeExtraTrees_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_Reference-IterativeExtraTrees_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_label_TabImpute (2025)",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_TabImpute (2025)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_TabImpute (2025)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "paired20k_reset_seed_quantile_TabImpute (2025)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "paired_WLT1e-12_TabImpute (2025)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "Diff_all20_seven_final_flags_preserved",
+      "passed": true
+    },
+    {
+      "name": "Diff_diagnostic4_subsets",
+      "passed": true
+    },
+    {
+      "name": "Diff_count_legacy_cells_False",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_legacy_cells_False_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_legacy_cells_False_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "Diff_count_legacy_cells_True",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_legacy_cells_True_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_legacy_cells_True_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "Diff_count_source_grouped_False",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_source_grouped_False_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_source_grouped_False_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "Diff_count_source_grouped_True",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_source_grouped_True_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "Diff_median_minmax_source_grouped_True_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "cross_180_scores_sixconfigs_sixsettings_fiveseeds",
+      "passed": true
+    },
+    {
+      "name": "T10_sixrows_four_metrics_no_meanrank",
+      "passed": true
+    },
+    {
+      "name": "T10_identity_Reference-MissForest",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-MissForest_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-MissForest_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-MissForest_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-MissForest_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_identity_Reference-SoftImpute-r18",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r18_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r18_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r18_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r18_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_identity_Reference-SoftImpute-r30",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r30_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r30_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r30_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-SoftImpute-r30_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_identity_Reference-IterativeExtraTrees",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-IterativeExtraTrees_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-IterativeExtraTrees_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-IterativeExtraTrees_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Reference-IterativeExtraTrees_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_identity_TabImpute (2025)",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_TabImpute (2025)_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_TabImpute (2025)_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_TabImpute (2025)_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_TabImpute (2025)_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_identity_Ours",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Ours_all_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Ours_all_nrmse",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Ours_continuous_nmae",
+      "passed": true
+    },
+    {
+      "name": "T10_equal6means4dp_exactbold_Ours_continuous_nrmse",
+      "passed": true
+    },
+    {
+      "name": "current_city_main.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "paired_continuous.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "current_city_fields.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "current_city_fields.tex_all_math_digits_SD_precision_bold_macro_calls_exact",
+      "passed": true
+    },
+    {
+      "name": "current_city_fields.tex_citations_and_labels_exact",
+      "passed": true
+    },
+    {
+      "name": "current_city_fields.tex_all_tabular_numeric_tokens_including_plain_counts_exact",
+      "passed": true
+    },
+    {
+      "name": "benchmark_source_grouped.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "consensus_confirmation.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "consensus_confirmation.tex_all_math_digits_SD_precision_bold_macro_calls_exact",
+      "passed": true
+    },
+    {
+      "name": "consensus_confirmation.tex_citations_and_labels_exact",
+      "passed": true
+    },
+    {
+      "name": "consensus_confirmation.tex_all_tabular_numeric_tokens_including_plain_counts_exact",
+      "passed": true
+    },
+    {
+      "name": "current_ablation.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "current_ablation.tex_all_math_digits_SD_precision_bold_macro_calls_exact",
+      "passed": true
+    },
+    {
+      "name": "current_ablation.tex_citations_and_labels_exact",
+      "passed": true
+    },
+    {
+      "name": "current_ablation.tex_all_tabular_numeric_tokens_including_plain_counts_exact",
+      "passed": true
+    },
+    {
+      "name": "current_external.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "current_external.tex_all_math_digits_SD_precision_bold_macro_calls_exact",
+      "passed": true
+    },
+    {
+      "name": "current_external.tex_citations_and_labels_exact",
+      "passed": true
+    },
+    {
+      "name": "current_external.tex_all_tabular_numeric_tokens_including_plain_counts_exact",
+      "passed": true
+    },
+    {
+      "name": "current_queue_fields.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "current_queue_fields.tex_all_math_digits_SD_precision_bold_macro_calls_exact",
+      "passed": true
+    },
+    {
+      "name": "current_queue_fields.tex_citations_and_labels_exact",
+      "passed": true
+    },
+    {
+      "name": "current_queue_fields.tex_all_tabular_numeric_tokens_including_plain_counts_exact",
+      "passed": true
+    },
+    {
+      "name": "audit_dynamic.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "audit_dynamic.tex_all_math_digits_SD_precision_bold_macro_calls_exact",
+      "passed": true
+    },
+    {
+      "name": "audit_dynamic.tex_citations_and_labels_exact",
+      "passed": true
+    },
+    {
+      "name": "audit_dynamic.tex_all_tabular_numeric_tokens_including_plain_counts_exact",
+      "passed": true
+    },
+    {
+      "name": "current_ranking.tex_active_source_still_baseline",
+      "passed": true
+    },
+    {
+      "name": "only_two_live_review_aliases_no_dead_rank_or_Diff_alias",
+      "passed": true
+    }
+  ],
+  "script_sha256": "8e238c3ba7ff3f290304c294b67bd630d118c79dd0b550ba1062727bbbeb4147",
+  "scope": "Independent raw-byseed/authoritative-old-aggregate to TeX oracle. No generator import, estimator, projection or prior-result changes. Exact bold uses authoritative unrounded source means; arithmetic mean/SD are independently checked within1e-10.",
+  "primary_rows_per_table": 11,
+  "primary_mean_SD_cells_per_table": 44,
+  "paired_comparisons": 6,
+  "paired_bootstrap_resamples": 20000,
+  "Diff_diagnostic_subsets": 4,
+  "cross_display_rows": 6,
+  "cross_metric_columns": 4,
+  "author_evidence_sha256": "3e9c9ebb655e2ef0235d31e4ca2ba1d0263250c3fd2d12d4f6a8e603a0b4e43e",
+  "author_evidence_role": "Read-only audit evidence. Not a portable full-experiment reproduction certificate."
+}

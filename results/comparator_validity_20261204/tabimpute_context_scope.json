@@ -1,0 +1,19 @@
+{
+  "type": "resource-limited author-code adaptation",
+  "official_commit": "d5039363df436b947ba8e4631bbd0488bb0d71d3",
+  "public_checkpoint": "tabimpute_001.ckpt",
+  "public_checkpoint_sha256": "b8bacc5f1b8274d2b5f98ef1e2e2ee6771a018dbb72849d9b3a4abaa807a9bb1",
+  "task_count": 50,
+  "rows": 262,
+  "model_fields": 231,
+  "single_call_context_limits": [
+    50,
+    50
+  ],
+  "permutation_passes": 4,
+  "aggregation": "Median statistic inside each pass; arithmetic average of inverse-permuted pass predictions. Overlapping tiles averaged.",
+  "public_metadata_inputs": "Numeric matrix/mask only; region_id, income_id and income_id_2022 are not passed to this comparator.",
+  "interpretation": "Not unrestricted-context TabImpute or TabImpute+. Geometry opportunity counts are not measured accuracy penalties.",
+  "new_fits": 0,
+  "audit_sha256": "c58d7e0a75348323f4b3c660d68587719a16a8f6a841bed57ec609aa7a802895"
+}

@@ -1,0 +1,50 @@
+{
+  "method": "TabImpute",
+  "scope": "Source and configuration provenance for the recorded primary comparison; not a standalone neural execution command.",
+  "official_repository": "https://github.com/jacobf18/tabular",
+  "official_commit": "d5039363df436b947ba8e4631bbd0488bb0d71d3",
+  "checkpoint_download": "https://huggingface.co/Tabimpute/TabImpute/resolve/53c062ee6f9376bf8f346fb3cf0d2231392f8872/tabimpute_001.ckpt",
+  "checkpoint_sha256": "b8bacc5f1b8274d2b5f98ef1e2e2ee6771a018dbb72849d9b3a4abaa807a9bb1",
+  "huggingface_revision": "53c062ee6f9376bf8f346fb3cf0d2231392f8872",
+  "local_checkpoint_path": "tools/recent_models_20261202/tabimpute_weights/tabimpute_001.ckpt",
+  "official_code_path": "tools/recent_models_20261202/tabimpute_official",
+  "source_install": "Check out the official commit; from its mcpfn directory install editable with pip install -e . in the separate optional environment.",
+  "worker_environment": {
+    "Python": "3.11.16",
+    "torch": "2.4.0+cu121",
+    "numpy": "1.26.4",
+    "device": "cuda:0"
+  },
+  "implementation_budget": {
+    "nhead": 2,
+    "entry_wise_features": true,
+    "prediction_stat": "median",
+    "max_num_rows": 50,
+    "max_num_cols": 50,
+    "max_num_chunks": 1,
+    "ensemble": "paper",
+    "checkpoint_sha256": "b8bacc5f1b8274d2b5f98ef1e2e2ee6771a018dbb72849d9b3a4abaa807a9bb1",
+    "official_commit": "d5039363df436b947ba8e4631bbd0488bb0d71d3",
+    "hf_revision": "53c062ee6f9376bf8f346fb3cf0d2231392f8872",
+    "precision": "official entrywise bfloat16"
+  },
+  "preprocessors": [
+    "RandomRowColumnPermutation",
+    "RandomRowColumnPermutation",
+    "RandomRowPermutation",
+    "RandomColumnPermutation"
+  ],
+  "source_files_sha256": {
+    "code/adaptive_revision_20261205/tab_gpu.py": "bdc651911bed7c0946d4966b839dbfa3b6329163c0bf60758095715dc2445f8f",
+    "code/adaptive_revision_20261205/tab_gpu_worker.py": "6f22c7f30b61a1b1f11d99c9bc85945366caa867eb2251cecb9ef08e41791387",
+    "code/model_revision_20261203_units/tabimpute_adapter.py": "34956938240fe854e64d615f4ee11438c27d519c63cbea7597986c927e3f939d",
+    "code/model_revision_20261203_units/tabimpute_worker.py": "66c38592ae3cf1abb2fc2e91e5dbc2dfc97dba729a3065e12771f835f8cf3bc8",
+    "code/model_revision_20261203_units/neural_runtime.py": "c5566f81a0f380354c246d7bcdc57c96029bf47c2a10e44364bcd7ddd2766817",
+    "code/recent_models_20261202/run_tabimpute_official.py": "c38e3078ab19d625f5233ac0139c4dad1153d8de22d605ea0d77691448a6287e",
+    "code/confirmation_20261204/recovery_gpu/worker_gpu.py": "598f0253a6447e8f0e81db95083bb88929a5ab7772cae1e112d48cee70c1b02b",
+    "code/confirmation_20261204/recovery_gpu/gpu_runtime.py": "32f3e90e440ac002fa679e90ae1b50aadf0045ecbd0207342f7c1da172a1f39a"
+  },
+  "checkpoint_or_official_model_code_bundled": false,
+  "minimal_main_cli_executes_this_adapter": false,
+  "original_primary_result_details_sha256": "263d32416b590cba0d913fb6972c290e618e6f5c04289ba51bd48506dd402add"
+}

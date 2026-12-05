@@ -1,18 +1,11 @@
-tmp/
-outputs/
-generated/
-.venv/
 __pycache__/
 *.pyc
-*.pt
-*.pkl
+.venv/
+tmp/
+data/
+outputs/**/tmp/
+outputs/**/main_only/
+outputs/**/final_candidate/
 *.npz
-data/raw/*
-!data/raw/.gitkeep
-
-# Locally expanded, SHA-verified frozen metadata
-/metadata/units/factor_table.csv
-/metadata/units/canonical_codec_document.json
-/metadata/units/percent_cells.csv
-/metadata/units/inventory_verification.json
-/metadata/units/unit_metadata_manifest.json
+*.npy
+*.xlsx

@@ -1,0 +1,8 @@
+method_id,model,measurement_protocol,measurement_seed,resource_repeats,fresh_process_wall_seconds,sampled_peak_process_tree_RSS_bytes,sampled_peak_process_tree_RSS_MiB
+Full,Ours,legacy_cells,1043204465,1,177.57438239996554,455380992,434.28515625
+Median,Median,legacy_cells,1043204465,1,13.434623000037391,226889728,216.37890625
+Reference-IterativeExtraTrees,ExtraTrees,legacy_cells,1043204465,1,145.3859210999799,226799616,216.29296875
+Reference-MissForest,MissForest,legacy_cells,1043204465,1,70.230552299995907,226258944,215.77734375
+Reference-SoftImpute-r18,SoftImpute-r18,legacy_cells,1043204465,1,8.3145332999993116,226844672,216.3359375
+Reference-SoftImpute-r30,SoftImpute-r30,legacy_cells,1043204465,1,8.4162226999760605,226844672,216.3359375
+TabImpute (2025),TabImpute,legacy_cells,1043204465,1,151.5841915999772,1484468224,1415.69921875

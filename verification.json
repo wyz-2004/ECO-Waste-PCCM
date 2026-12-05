@@ -1,0 +1,28 @@
+{
+  "status": "passed_main_only_source_release",
+  "release": "paper-main-v1-20261206",
+  "frozen_model_source_sha256": "8d36224ce5e995c43a05c5ea57febb9a7f2a58a173df5ca999ed706cc4f91002",
+  "scientific_core_files": 21,
+  "all_scientific_core_bytes_unchanged": true,
+  "generated_unit_document_matches_registered_hash": true,
+  "generated_codec_signature": "ea6f73b0b790f42dbbb3877d6dc81195fae4cde931514ae777d0d80d0cb1c7a9",
+  "registered_primary_mask_signatures_verified": 20,
+  "actual_fresh_primary_default_reproduced": true,
+  "actual_model_seed": 1043204482,
+  "actual_task": "legacy_cells_1043204465",
+  "source_CSV_reproduces_registered_sha256": "d0d7a23ee92dfd215c72bf6a277d3b8941074ecccb006877be909c9bf1d3f413",
+  "raw_uncertainty_and_all_metrics_equal_registered": true,
+  "primary_result_rows": 140,
+  "primary_summary_rows": 14,
+  "metrics_per_primary_result": 7,
+  "resource_rows": 7,
+  "dataset_observations_predictions_masks_or_unit_grid_included": false,
+  "manuscript_or_figure_files_included": false,
+  "gitattributes_disables_newline_conversion": true,
+  "verification_scope": "Software reproduction of existing primary results, not additional research evaluation or a new cost sample.",
+  "summary_protocols": [
+    "legacy_cells",
+    "source_grouped"
+  ],
+  "summary_statistic_values_exact": true
+}

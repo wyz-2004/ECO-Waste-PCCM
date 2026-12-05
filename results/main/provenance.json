@@ -1,0 +1,20 @@
+{
+  "scope": "Primary experimental performance only; no source observations or prediction arrays.",
+  "registered_masks": 20,
+  "records": 140,
+  "summary_rows": 14,
+  "metric_count": 7,
+  "means_and_sample_SDs_copied_from_original_aggregate": true,
+  "original_aggregate_sha256": "9b475ed642eec9dd9401ae570ea63faec43952729686d5630b90b81bdb5172cf",
+  "original_per_seed_file_sha256": "4f73b577d831cb6fdc1999ea1f635013fd30e49fd2e19570a7294163665da514",
+  "per_seed_metric_decimal_strings_retained_without_reparsing": true,
+  "resource_rows": 7,
+  "resource_scope": "One supervised fresh-process measurement on fixed individual-cell seed1043204465 per configuration; wall seconds and sampled process-tree RSS. Ten-mask accuracy statistics are separate.",
+  "result_values_changed": false,
+  "original_aggregate_includes_unpublished_country_rows": true,
+  "summary_protocols": [
+    "legacy_cells",
+    "source_grouped"
+  ],
+  "summary_export": "Only the fourteen primary protocol rows; each original decimal string retained without parsing or recomputing statistics."
+}

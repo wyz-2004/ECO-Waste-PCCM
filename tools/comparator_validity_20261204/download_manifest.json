@@ -1,0 +1,38 @@
+{
+  "status": "official_PyPI_artifacts_verified",
+  "files": [
+    {
+      "package": "missingpy",
+      "version": "0.2.0",
+      "artifact": "E:\\waste\\tools\\comparator_validity_20261204\\downloads\\missingpy-0.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b5/be/998d04d27054b58f0974b5f09f8457778a0a72d4355e0b7ae877b6cfb850/missingpy-0.2.0-py3-none-any.whl",
+      "sha256": "d48fabaaf07284aed704c4e78872a58fdd7f161dd6f71de4cb73c1fe5ecca322",
+      "project_urls": {
+        "Homepage": "https://github.com/epsilon-machine/missingpy"
+      },
+      "extracted_members": 15
+    },
+    {
+      "package": "fancyimpute",
+      "version": "0.7.0",
+      "artifact": "E:\\waste\\tools\\comparator_validity_20261204\\downloads\\fancyimpute-0.7.0.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/2b/13/3c0bf07ebf3e7b232a02867d88a1b322095c89d98dfe4a10ba1cace6022b/fancyimpute-0.7.0.tar.gz",
+      "sha256": "76a6919e67ed3ef3364328a6636c86325ca2c9073c40c79df455db12b4285fc9",
+      "project_urls": {
+        "Homepage": "https://github.com/iskandr/fancyimpute"
+      },
+      "extracted_members": 30
+    },
+    {
+      "package": "knnimpute",
+      "version": "0.1.0",
+      "artifact": "E:\\waste\\tools\\comparator_validity_20261204\\downloads\\knnimpute-0.1.0.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/e8/35/e9ab006430d36aed71f623db8d194a723a14d40b52b3405cdd5b94d9de04/knnimpute-0.1.0.tar.gz",
+      "sha256": "4a05857be4b883a6d690c4c9e07e2920b324c30c97b7ed6241e0bdfb0bcb7af0",
+      "project_urls": {
+        "Homepage": "https://github.com/hammerlab/knnimpute"
+      },
+      "extracted_members": 22
+    }
+  ]
+}

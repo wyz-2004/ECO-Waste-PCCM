@@ -1,8 +1,8 @@
-# Third-party materials
+# Third-party source terms
 
-MIT covers project-authored code under LICENSE. Third-party libraries retain their own licences. The World Bank workbook and source-derived metadata retain the publisher's applicable terms; no grant over third-party data is made here.
+Project-authored code is covered by the project MIT licence. Bundled upstream sources retain their own terms; they are not relicensed as MIT.
 
-No TabImpute checkpoint, DiffPuter model, external data workbook, fitted expert bank, environment binary or upstream neural implementation is redistributed in this update. Original comparison environments and acquisition instructions remain necessary for the full archived comparison.
-
-
-Reference-comparator supplement: missingpy 0.2.0 (GPL-3.0), fancyimpute 0.7.0 (Apache-2.0), and knnimpute 0.1.0 (Apache-2.0) remain upstream dependencies, not MIT relicensed project source. The new code loads publisher source through the declared compatibility layer. Package URLs, versions and SHA256 values are in results/comparator_validity_20261204/third_party_reference_sources.json. No dependency source, public model checkpoint or trained City weights are included in this update.
+- missingpy 0.2.0 MissForest: GPLv3, with original LICENSE and METADATA in `tools/comparator_validity_20261204/vendor/missingpy-0.2.0.dist-info/`.
+- fancyimpute 0.7.0: Apache 2.0 source headers and the original vendor Apache LICENSE; upstream package metadata is retained.
+- The exact original-source download URLs and hashes are in `tools/comparator_validity_20261204/download_manifest.json`.
+- Original workbooks and source-derived unit metadata retain their publishers' applicable terms. No raw workbook, environment binary, neural checkpoint or fitted bank is redistributed by this release.

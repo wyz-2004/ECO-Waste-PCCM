@@ -1,56 +1,73 @@
-# ECO-Waste-PCCM — final manuscript sources
+# ECO-Waste-PCCM
 
-The final model, **semantic_joint_router**, combines training-held-out expert banks, learned field routing and a conditional encoded branch, followed by retained-category and native source-preserving delivery. Each point fit uses one full bank and two training-only meta banks.
+Version: `paper-main-v1-20261206`. Main-experiment code and results only.
+Frozen model source SHA-256:
+`8d36224ce5e995c43a05c5ea57febb9a7f2a58a173df5ca999ed706cc4f91002`.
 
-Source units follow the frozen Excel-format/Codebook metadata map. Values enter fit-only preprocessing in canonical coordinates and return to source units during evaluator-owned export. Source unit factors and hidden responses are not predictor inputs.
+## Setup
 
-## Method and verified results
-
-![Final workflow](assets/figures/workflow.png)
-
-The released model uses the final production configuration recorded in [final_model.json](config/final_model.json). Source integrity and the completed numerical evidence are bound by [RELEASE_VERIFICATION.json](RELEASE_VERIFICATION.json).
-
-In the prespecified reference-and-matched-processing comparison (11 configurations), Ours has the lowest mean for both continuous-field metrics under each of the two primary protocols. This is not a best-over-all-540-outcomes claim: historical construction controls remain in the archive and can be lower for individual metrics. Across the six cross-mechanism settings, the four error measures have different leading configurations; no mean-rank headline is used. At a review budget of sixty cells, the unchanged formal queue captures **34.8** initially high-error cells on average versus **9.8** for random review.
-
-The [current reference-comparison supplement](results/comparator_validity_20261204/README.md) contains every prespecified seed summary, the matched categorical-processing controls and the comparator-validity diagnostics. The unchanged [earlier publication snapshot](results/publication/) preserves all construction-control outcomes under their original raw IDs; [the implementation-name map](results/comparator_validity_20261204/method_identity_map.json) distinguishes them from the new `Reference-*` configurations. Neither archive is selected by seed performance. Workflow graphics remain available in [PNG](assets/figures/workflow.png) and [PDF](assets/figures/workflow.pdf). This repository contains no manuscript PDF, raw city workbook or per-cell prediction arrays.
-
-## Production API
-
-The implementation is `code/model_revision_20261203_round2/model.py::predict`, with `candidate='semantic_joint_router'`. `config/final_model.json` records the exact API configuration and unit identity.
-
-The City pipeline uses `projection=None` and three callbacks: `canonical_split`, `canonical_sanitize` and `view_signature`. The first two must come from one shared instance of `code/model_revision_20261203_units/protocol.py`; the signature function comes from `code/model_revision_20261203/protocol_guard.py`. The predictor receives a strictly sanitized Bundle. The source-unit view remains with the evaluator.
-
-## Environment and preflight
-
-Install `requirements.txt` in an E-drive Python environment. `environment.json` records the author environment; optional external-domain and figure dependencies are listed separately.
+Use Python 3.12.16 with `requirements.txt`. Keep the environment and caches in
+the project directory:
 
 ```powershell
-Set-Location E:\path\to\this\repository
+Set-Location E:\path\to\ECO-Waste-PCCM
+New-Item -ItemType Directory -Force .\tmp | Out-Null
 $env:PYTHONDONTWRITEBYTECODE='1'
-$env:TMP="$PWD\tmp"
-$env:TEMP=$env:TMP
-New-Item -ItemType Directory -Force $env:TMP | Out-Null
-python -B prepare_metadata.py
-python -B run_final.py --preflight
-python -B run_final.py --show-entrypoint
+$env:TEMP="$PWD\tmp"
+$env:TMP=$env:TEMP
+$env:PIP_CACHE_DIR="$PWD\tmp\pip"
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -B run.py preflight
 ```
 
-`prepare_metadata.py` restores the five frozen unit metadata files from the checked archive without changing their bytes.
+## Official input
 
-Preflight verifies source integrity, the canonical metadata document, dependencies and selected-model/callback imports. It does not run completion or reproduce experiment tables. `run.py` provides the same preflight interface.
+Download the City workbook from the [World Bank data catalog](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database)
+or its [official City workbook download](https://datacatalogfiles.worldbank.org/ddh-published/0039597/DR0095900/What_a_Waste_3.0_CITY_Dataset_%26_Codebook.xlsx).
+Place it at `data/raw/What_a_Waste_3.0_CITY_Dataset_&_Codebook.xlsx`.
+The required SHA-256 is
+`e714edabb34808985539a368b30638216326a08ae211898a63f16614374e6fc9`.
+A different publisher version is refused explicitly.
 
-## Reference-comparator source supplement
+This repository contains no dataset, observations, predictions, unit-grid dump,
+mask arrays or manuscript. Source-unit metadata is reconstructed locally from
+the exact workbook's formats and Codebook, and checked against its registered
+signature. Masks are regenerated locally from the fixed seed configuration.
 
-`code/comparator_validity_20261204/` preserves the evaluated adapter/runner sources. MissForest is the **missingpy 0.2.0 Python implementation**, with API compatibility shims; it is not a claim of running the original R package. SoftImpute uses **fancyimpute 0.7.0**, with fixed ranks 18 and 30 and its default singular-value threshold. Iterative ExtraTrees is an **explicit mixed-type iterative learner wrapper**, not a separately published original imputation implementation. The three released context fields are appended as fully observed, unscored auxiliaries; TabImpute retains its bounded numeric-only context. See the [protocol](results/comparator_validity_20261204/reference_protocol.json) and [third-party source hashes](results/comparator_validity_20261204/third_party_reference_sources.json). These source snapshots do not constitute a newly validated portable end-to-end benchmark launcher; full execution still needs the frozen author archive and separately obtained source data.
+## Run
 
-## Formal experiment sources
+```powershell
+.\.venv\Scripts\python.exe -B run.py
+.\.venv\Scripts\python.exe -B run.py list
+.\.venv\Scripts\python.exe -B run.py --protocol source-field --seed 1043204465
+```
 
-`research_archive/` preserves the formal point, review and serialization sources without edits. Complete experimental reproduction requires the full author-side frozen archive: publisher inputs, masks, pinned authorities, dependency records and the relevant fitted records. Requirements are described in `research_archive/REQUIREMENTS.md`. This compact source package does not provide a validated standalone full-experiment runner.
+The default runs Ours on individual-cell seed `1043204465`. `run.py list`
+lists the twenty registered tasks. The two protocols are `individual-cell`
+and `source-field`; model seeds equal mask seeds plus 17. All use one CPU
+thread. Outputs and caches remain local under `outputs`.
+Existing output directories are refused; choose a new `--run-id` for a repeat.
 
-The formal review sources retain the four-cue acquisition policy, budgets of 0/20/40/60 cells, five-seed roles, reveal/refit steps and remaining-pool/reference accounting.
+CPU references use `--method Median`, `MissForest`, `SoftImpute-r18`,
+`SoftImpute-r30` or `ExtraTrees`. The stored seven-configuration comparison
+includes TabImpute. This minimal entry does not execute its separate neural
+checkpoint environment or bundle its checkpoint. The original adapter sources
+and pinned upstream commit, installation, weight URL/path and configuration
+are retained in `metadata/tabimpute.json`. `--method TabImpute` provides this
+explicit optional-environment notice.
 
-## Integrity and licensing
+## Files
 
-`SOURCE_MANIFEST.json` records each unchanged source and its original path. `RELEASE_MANIFEST.json` binds this source package. `metadata/units/canonical_codec_document.json` matches the formal unit identity.
+- `metadata/main_protocol.json`: registered seed/configuration and integrity hashes.
+- `results/main/per_seed.csv`: all 140 primary outcomes, with seven metrics.
+- `results/main/summary.csv`: original fourteen mean/sample-SD rows, unchanged.
+- `results/main/resources.csv`: seven wall-time and sampled process-tree RSS measurements.
+- `results/main/provenance.json`: result-source hashes and measurement scope.
+- `RELEASE_MANIFEST.json`: exact distribution file hashes.
 
-Project code uses the MIT licence. Publisher data and third-party materials retain their own terms; see `data/README.md` and `THIRD_PARTY_NOTICES.md`.
+The 21 frozen scientific modules and original selection guard retain their
+bytes. Additional files with domain/review names are integrity dependencies;
+`run.py` exposes only the primary experiment.
+Project-authored code uses MIT. Bundled upstream sources retain their original
+licenses; see `THIRD_PARTY_NOTICES.md`.

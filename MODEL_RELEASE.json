@@ -1,0 +1,21 @@
+{
+  "release": "paper-main-v1-20261206",
+  "model_source_sha256": "8d36224ce5e995c43a05c5ea57febb9a7f2a58a173df5ca999ed706cc4f91002",
+  "selection_sha256": "69b32447ddf60fa96f03705bac61e7aeb6a5dcb0395278ad5d1157b3a29d7da1",
+  "scientific_freeze_sha256": "f8012fca14e6af9ca22776a93385a08fb51c0d41ebb8d86b90512601b95e5290",
+  "scientific_core_files": 21,
+  "main_masks": 20,
+  "stored_primary_rows": 140,
+  "model_configurations": 7,
+  "raw_input_required_sha256": "e714edabb34808985539a368b30638216326a08ae211898a63f16614374e6fc9",
+  "fresh_main_reproduction_verified": true,
+  "public_commit": null,
+  "other_experiment_entrypoints": false,
+  "checkpoint_downloaded_or_uploaded": false,
+  "raw_input_or_unit_grid_or_masks_distributed": false,
+  "source_unit_metadata_generated_locally": true,
+  "fixed_seed_masks_generated_locally": true,
+  "twenty_generated_input_signatures_verified": true,
+  "source_CSV_reproduction_sha256": "d0d7a23ee92dfd215c72bf6a277d3b8941074ecccb006877be909c9bf1d3f413",
+  "source_unit_and_mask_arrays_distributed": false
+}
